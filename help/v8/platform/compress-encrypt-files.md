@@ -126,7 +126,7 @@ Adobe Campaign では、圧縮されたファイルや暗号化されたファ�
 
 このビデオでは、GPG キーを使用してデータを暗号化する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41329?captions=jpn&quality=12)
 
 ## インポート前にファイルを解凍または復号する {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +203,4 @@ Adobe Campaign では、圧縮されたファイルや暗号化されたファ�
 
 このビデオでは、GPG キーを使用してデータを復号化する方法を紹介します。
 
->[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/41360?captions=jpn&quality=12)
