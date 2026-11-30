@@ -79,7 +79,7 @@ CampaignをMicrosoft Dynamics 365およびSalesforce.comと統合する方法に
 
 FDA（Federated Data Access）コネクタを使用すると、Campaign を 1 つ以上の&#x200B;**外部データベース**&#x200B;に接続して、Campaign Cloud データベースのデータに影響を与えることなく、外部データベースに格納された情報を処理できます。
 
-詳しくは、[ キャンペーンと外部データベースの操作（FDA） ](fda.md)を参照してください。
+詳しくは、[&#x200B; キャンペーンと外部データベースの操作（FDA） &#x200B;](fda.md)を参照してください。
 
 ## ソーシャルメディアの操作{#gs-social}
 
@@ -91,6 +91,6 @@ Adobe Campaign を使用して、X（旧 Twitter）経由で顧客や見込み�
 * X アカウントへの投稿
 * 新しい連絡先の収集
 
-[CampaignおよびX （Twitter） ](../connect/ac-tw.md)でのX統合の設定と使用方法について説明します。
+[CampaignおよびX （Twitter） &#x200B;](../connect/ac-tw.md)でのX統合の設定と使用方法について説明します。
 
 X投稿を作成し、フォロワーにダイレクトメッセージを送信する方法については、「[Xにメッセージを投稿する（Twitter）」でAdobe Campaign](../send/twitter.md)をご覧ください。

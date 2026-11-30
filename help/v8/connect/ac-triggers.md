@@ -61,4 +61,4 @@ Experience Cloud トリガーを使用すると、パイプラインを使用し
 
 ## 実装手順 {#implement}
 
-CampaignとExperience Cloud トリガーを実装するには、OAuth プロジェクトを作成し、Adobe Campaignに資格情報を追加してパイプラインを設定します。 設定手順について詳しくは、[ パイプラインの設定](../integrations/configuring-pipeline.md)を参照してください。
+CampaignとExperience Cloud トリガーを実装するには、OAuth プロジェクトを作成し、Adobe Campaignに資格情報を追加してパイプラインを設定します。 設定手順について詳しくは、[&#x200B; パイプラインの設定](../integrations/configuring-pipeline.md)を参照してください。

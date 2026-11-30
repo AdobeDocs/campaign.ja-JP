@@ -68,7 +68,7 @@ ht-degree: 7%
 
 次の手順に従います。
 
-1. **nms:seedMember** スキーマの拡張機能を作成します。 詳しくは、[ スキーマの拡張](../dev/extend-schema.md)を参照してください。
+1. **nms:seedMember** スキーマの拡張機能を作成します。 詳しくは、[&#x200B; スキーマの拡張](../dev/extend-schema.md)を参照してください。
 1. この新しい拡張機能では、次のパラメーターを使用して、**[!UICONTROL seedMember]**&#x200B;のルートに新しい要素を追加します。
 
    ```

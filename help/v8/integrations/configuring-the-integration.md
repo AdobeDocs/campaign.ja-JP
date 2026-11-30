@@ -77,7 +77,7 @@ ht-degree: 93%
 
 Adobe Experience Manager 経由で Adobe Campaign に接続するには、このオペレーターのセキュリティゾーンを設定する必要があります。
 
-セキュリティゾーンを設定し、Adobe Experience Managerがログインとパスワードを使用してAdobeに接続できるようにするには、[Adobe Campaign カスタマーケア ](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html)部門にお問い合わせください。 AEM専用のセキュリティゾーンを作成することをお勧めします。
+セキュリティゾーンを設定し、Adobe Experience Managerがログインとパスワードを使用してAdobeに接続できるようにするには、[Adobe Campaign カスタマーケア &#x200B;](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html)部門にお問い合わせください。 AEM専用のセキュリティゾーンを作成することをお勧めします。
 
 ### 外部アカウントの設定 {#configure-the-external-account}
 
