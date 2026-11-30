@@ -60,7 +60,7 @@ Adobe Campaignでは、圧縮または暗号化されたファイルを書き出
    >
    >Campaign コントロールパネルは、管理者ユーザーのみがアクセスできます。 ユーザーに管理者アクセス権を付与する手順については、[このページ](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=ja#discover-control-panel){target="_blank"}で詳しく説明しています。 [Campaign コントロールパネルの詳細](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=ja){target="_blank"}。
 
-1. 必要なユーティリティ（GPGやGZIPなど）をサーバーにインストールするには、[Adobe カスタマーケア ](https://helpx.adobe.com/jp/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}にお問い合わせください。
+1. 必要なユーティリティ（GPGやGZIPなど）をサーバーにインストールするには、[Adobe カスタマーケア &#x200B;](https://helpx.adobe.com/jp/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}にお問い合わせください。
 
 ## 書き出し前にファイルを圧縮または暗号化する {#zipping-or-encrypting-a-file}
 
