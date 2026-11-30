@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 66%
+source-wordcount: '446'
+ht-degree: 62%
 ---
 # Campaign をお使いのソリューションと接続する{#gs-ac-connectors}
 
@@ -57,9 +57,9 @@ Campaign v8 では、次のアドビソリューションと接続できます�
 
 また、[!DNL CX Enterprise]個のソリューションの&#x200B;**オーディエンス**&#x200B;と&#x200B;**アセット**&#x200B;を、アセット共有機能とオーディエンス共有機能と組み合わせることもできます。
 
-Campaign ソリューションと[!DNL CX Enterprise] ソリューション間の&#x200B;**オーディエンス共有**&#x200B;の詳細については、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=ja#integrating-with-adobe-experience-cloud){target="_blank"}を参照してください。
+Campaign ソリューションと[!DNL CX Enterprise] ソリューションの間での&#x200B;**オーディエンスの共有**&#x200B;の詳細については、[Adobe CX Enterprise ソリューションとのオーディエンスの共有](../start/shared-audiences.md)を参照してください。
 
-Campaign ソリューションと[!DNL CX Enterprise] ソリューション間の&#x200B;**アセット共有**&#x200B;の詳細については、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=ja#integrating-with-adobe-experience-cloud){target="_blank"}を参照してください。
+Campaign ソリューションと[!DNL CX Enterprise] ソリューションの間での&#x200B;**アセットの共有**&#x200B;の詳細については、[Adobe CX Enterpriseとのアセットの共有](../integrations/sharing-assets-with-adobe-experience-cloud.md)を参照してください。
 
 >[!NOTE]
 >

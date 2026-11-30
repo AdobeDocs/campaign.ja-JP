@@ -1,6 +1,6 @@
 ---
-title: プロファイルの基本を学ぶ
-description: プロファイルの基本を学ぶ
+title: 読み込みアシスタントと書き出しアシスタントの使用
+description: インポートおよびエクスポート アシスタントを使用して、Campaignでデータのインポートおよびエクスポートを設定および実行する方法について説明します
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4826'
-ht-degree: 80%
+source-wordcount: '4877'
+ht-degree: 79%
 ---
-# Campaign へのデータの読み込み {#ootb-profiles}
+# 読み込みアシスタントと書き出しアシスタントの使用 {#ootb-profiles}
+
+このページは[&#x200B; データの読み込みと書き出し](../platform/import-and-export-data.md)の一部です。
 
 Campaignは、連絡先をデータベースに追加するのに役立ちます。 ファイルを読み込んだり、複数の連絡先の更新をスケジュールして自動化したり、web でデータを収集したり、プロファイル情報を受信者テーブルに直接入力したりできます。
 
@@ -55,7 +57,7 @@ Adobe Campaign では、テキスト、CSV、TAB、XML のいずれかの形式�
 
 インポートアシスタントでは、インポートを設定し、そのオプション（データ変換など）を定義して、実行を開始できます。 これは、インポートのタイプ（簡易または複数）やオペレーターの権限によって内容の異なる一連の画面です。
 
-インポートアシスタントは、新しいインポートジョブを作成すると表示されます。
+インポートアシスタントは、新しいインポートジョブを作成すると表示されます。 作業した例については、[例の読み込み](../platform/import-operations-samples.md)を参照してください。
 
 ![新しいインポートと新しいエクスポートを表示する作成メニューと、インポートアシスタントの「インポートするファイル」ダイアログが表示されたジョブリスト。](assets/new-import.png)
 
@@ -331,7 +333,7 @@ Adobe Campaign では、テキスト、CSV、TAB、XML のいずれかの形式�
 
 ![開始ボタン、実行ログ、処理済みカウント、100%進行状況バーを含むデータ読み込み実行画面](assets/s_ncs_user_import_wizard06_1.png)
 
-その後、インポートジョブの実行を監視できます（[ワークフロー実行の監視](../../automation/workflow/monitor-workflow-execution.md)を参照）。
+次に、インポートジョブの実行を監視できます（[&#x200B; ジョブ実行の監視](../platform/monitoring-jobs-execution.md)および[&#x200B; ワークフロー実行の監視](../../automation/workflow/monitor-workflow-execution.md)を参照）。
 
 ## データのエクスポート
 
@@ -453,7 +455,7 @@ Adobe Campaign では、テキスト、CSV、TAB、XML のいずれかの形式�
 
 ![開始ボタン、実行ログ、100%進行状況バーを含むデータ書き出し実行画面。](assets/s_ncs_user_export_wizard08.png)
 
-次に、書き出しジョブの実行を監視できます。
+次に、書き出しジョブの実行を監視できます（[&#x200B; ジョブ実行の監視](../platform/monitoring-jobs-execution.md)を参照）。
 
 
 ## Web アプリでのプロファイルの収集
@@ -466,6 +468,8 @@ Web フォームの作成方法については、[Web フォームの基本を�
 
 **関連トピック**
 
+* [インポートとエクスポートのベストプラクティス](../platform/import-export-best-practices.md)
+* [ファイルの圧縮と暗号化](../platform/compress-encrypt-files.md)
 * [オーディエンスの作成](audiences.md)
 * [プロファイルの重複排除](../../automation/workflow/deduplication-merge.md)
 * [プロファイルデータのエンリッチメント](../../automation/workflow/enrich-data.md)

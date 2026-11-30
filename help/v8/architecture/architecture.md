@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1176'
-ht-degree: 63%
+source-wordcount: '1162'
+ht-degree: 62%
 ---
 # Campaign アーキテクチャの基本を学ぶ{#gs-ac-archi}
 
@@ -51,7 +51,7 @@ Campaign は、完全な Campaign 環境を表す各インスタンスを持つ�
 
 ある環境から別の環境へパッケージを書き出したり読み込んだりできます。
 
-パッケージについて詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=ja){target="_blank"}を参照してください
+[&#x200B; データパッケージの操作](../dev/packages.md)のパッケージについて詳しく見る
 
 ## デプロイメントモデル {#ac-deployment}
 

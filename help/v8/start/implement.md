@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 81%
+source-wordcount: '1222'
+ht-degree: 80%
 ---
 # Campaign 実装のガイドライン{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaignには、適用されるデータプライバシー法および受
 
 * **データ獲得**：Adobe Campaign を使用すると、個人情報や機密情報を含め、データを収集できます。 したがって、受信者の同意を得て、管理する必要があります。
 
-  詳細については、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ja#data-acquisition){target="_blank"}を参照してください
+  詳細については、[&#x200B; データ収集](../config/security.md#data-acquisition)を参照してください
 
 * **ユーザーの同意とデータ保持**：ユーザーの同意を得て、ダブルオプトインの購読メカニズムを設定し、オプトアウトを容易にして、データ保持を設定する必要があります。
 
-  詳しくは、[Campaign Classic v7 プライバシードキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ja#consent){target="_blank"}を参照してください
+  詳細については、[同意、保持、役割](../config/security.md#consent)を参照してください。
 
 * **プライバシーとデータ保護に関する規制**: プライバシー要件に関する情報、およびこれらの規制が組織とAdobe Campaignに与える影響については、[Campaign](privacy.md)でのプライバシー要求の管理を参照してください。
 

@@ -24,23 +24,25 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: edaf625cfe93558dcbfa8570646633ab1bbf3adc
+source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 82%
+source-wordcount: '349'
+ht-degree: 62%
 ---
 # [!DNL Adobe CX Enterprise]個のソリューションでオーディエンスを共有{#shared-audiences}
 
 
-オプション 1：AEP ソースと宛先
+>[!CAUTION]
+>
+>Adobe CX Enterprise製品とオーディエンスを共有するには、Adobe Identity Managementシステム（IMS）を導入する必要があります。 [Adobe IDとの連携について詳しく見る](connect.md)。
 
-オプション 2：Adobe People／AAM
+Adobe Campaignでは、Adobe CX Enterpriseのサービスを利用して、オーディエンスとセグメントを共有できます。 次の 2 つのオプションを使用できます。
 
-**Adobe Campaign** と **People コアサービス**&#x200B;または Adobe Audience Manager を統合できます。 次のことが可能になります。
+* **オプション 1: Adobe Experience Platformのソースと宛先。** Adobe Experience Platform セグメントデータを Adobe Campaign に送信します。 この統合を実装するには、Real-Time Customer Data Platform（RTCDP）をCampaignに接続する必要があります。 [詳しくは、この節を参照してください](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ja){target="_blank"}
+* **オプション 2: Adobe People コアサービスまたはAdobe Audience Manager。** **Adobe Campaign**&#x200B;を&#x200B;**人のコアサービス**&#x200B;またはAdobe Audience Managerと統合します。 次のことが可能になります。
 
-* 様々な[!DNL CX Enterprise] ソリューションからAdobe Campaignに共有オーディエンス/セグメントを読み込みます。 オーディエンスは Adobe Campaign のリストを使用してインポートできます。
-
-* [!DNL CX Enterprise]個の共有オーディエンスの形式でリストを書き出します。 これらのオーディエンスは、使用する様々な[!DNL CX Enterprise] ソリューションで使用できます。 オーディエンスは、ワークフローでターゲティングした後、専用の&#x200B;**[!UICONTROL 共有オーディエンスの更新]**&#x200B;アクティビティを使用してエクスポートできます。
+  * 様々な[!DNL CX Enterprise] ソリューションからAdobe Campaignに共有オーディエンス/セグメントを読み込みます。 オーディエンスは Adobe Campaign のリストを使用してインポートできます。
+  * [!DNL CX Enterprise]個の共有オーディエンスの形式でリストを書き出します。 これらのオーディエンスは、使用する様々な[!DNL CX Enterprise] ソリューションで使用できます。 オーディエンスは、ワークフローでターゲティングした後、専用の&#x200B;**[!UICONTROL 共有オーディエンスの更新]**&#x200B;アクティビティを使用してエクスポートできます。
 
 この統合では、2 つのタイプの Adobe Experience Cloud ID をサポートしています。
 

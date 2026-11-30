@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 67%
+source-wordcount: '532'
+ht-degree: 66%
 ---
 # Campaign でのオーディエンスの使用{#gs-ac-audiences}
 
@@ -78,5 +78,5 @@ ht-degree: 67%
 
 Adobe Campaignは、個人情報や機密データを含む大量のデータを収集および処理するための強力なツールです。 Adobe Campaign を使用すると、個人情報や機密情報などのデータを収集できます。 したがって、受信者の同意を得てこれを監視することが重要になります。
 
-プライバシーと同意の管理方法については、[Adobe Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ja){target="_blank"}を参照してください。
+プライバシーと同意を管理する方法については、[Campaign セキュリティのベストプラクティス &#x200B;](../config/security.md#privacy-management)を参照してください。
 

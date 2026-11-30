@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 81%
+source-wordcount: '1776'
+ht-degree: 80%
 ---
 # 最初の配信の作成 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 81%
 1. 受信者を含むファイルを選択します。
 1. 受信者をインポートする場合は、**[!UICONTROL ファイルフォーマットの定義...]** リンクをクリックし、外部ファイルを選択して設定します。
 
-   データのインポートについて詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}を参照してください。
+   データの読み込みについて詳しくは、[読み込みアシスタントと書き出しアシスタントの使用](import.md#step-2---source-file-selection)を参照してください。
 
 1. 「**[!UICONTROL 終了]**」をクリックして、この配信を標準の配信として設定します。
 
@@ -211,7 +211,7 @@ ht-degree: 81%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3447000?captions=jpn&quality=12)
 
-Campaign Classic に関するその他のハウツービデオは[こちら](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=ja)で参照できます。
+Campaign Classic に関するその他のハウツービデオは[こちら](https://experienceleague.ad?lang=obe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=ja)で参照できます。
 
 ## 配信の準備と検証 {#validate-the-delivery}
 

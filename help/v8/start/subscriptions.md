@@ -25,10 +25,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 79%
+source-wordcount: '564'
+ht-degree: 76%
 ---
 # 購読と購読解除の管理 {#optin-optout}
 
@@ -57,9 +57,9 @@ Adobe Campaign を使用すると、ニュースレターなどの情報サー�
 
 * 受信者をインポートして、情報サービスに自動的に購読登録します。 そのためには、インポートウィザードの最後の手順で該当するサービスを選択します。
 
-  詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=ja#step-5---additional-step-when-importing-recipients){target="_blank"}を参照してください。
+  詳細については、[読み込みアシスタントと書き出しアシスタントを使用する](import.md#step-5---additional-step-when-importing-recipients)を参照してください。
 
-* 受信者がサービスの購読を登録できる Web フォームを使用します。
+* 受信者をサービスに購読登録できる Web フォームを使用します。
 
   ![&#x200B; ニュースレター購読web アプリケーションのワークフロー：プリロード、購読、ストレージおよび終了](assets/opt-in-webapp.png)
 

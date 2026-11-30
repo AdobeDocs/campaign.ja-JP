@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '2602'
+source-wordcount: '2585'
 ht-degree: 76%
 ---
 # メールコンテンツの定義 {#defining-the-email-content}
@@ -190,7 +190,7 @@ Campaign オプションのリストについて詳しくは、[Campaign Classic
 
   パブリックリソースには、Adobe Campaign 階層構造の&#x200B;**[!UICONTROL リソース／オンライン]**&#x200B;ノードからアクセスできます。 パブリックリソースは、ライブラリ内でグループ化したり、メールメッセージに含めることができるだけでなく、キャンペーン用、タスク用、コンテンツ管理用に使用することもできます。
 
-* Adobe Experience Cloud と共有されているアセット。 [Campaign Classic ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=ja)を参照してください。
+* Adobe Experience Cloud と共有されているアセット。 [Adobe CX Enterpriseとアセットを共有](../integrations/sharing-assets-with-adobe-experience-cloud.md)を参照してください。
 
 ### 画像の挿入と管理 {#manage-images}
 

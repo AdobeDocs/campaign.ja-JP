@@ -27,10 +27,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1041'
-ht-degree: 75%
+source-wordcount: '1024'
+ht-degree: 76%
 ---
 # ダイレクトメール配信の作成
 
@@ -94,7 +94,7 @@ ht-degree: 75%
 
 >[!NOTE]
 >
->このアシスタントには、Adobe Campaign Classic [&#x200B; ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-export-jobs.html?lang=ja){target="_blank"}で説明されている書き出しアシスタントの手順が含まれます。
+>このアシスタントには、[読み込みアシスタントと書き出しアシスタントの使用](../start/import.md)に記載されている書き出しアシスタントの手順が含まれています。
 
 ## 配信の検証{#validating}
 
