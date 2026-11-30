@@ -47,7 +47,7 @@ Adobe Campaign が提供する[同意管理](../config/security.md#consent)ツ�
 
 >[!IMPORTANT]
 >
->データ主体のリクエストを受け取り、CCPA のリクエスト日を追跡するのは、データ管理者の責任です。 アドビはテクノロジープロバイダーとして、オプトアウトの方法を提供するだけです。 データ管理者としての役割について詳しくは、[個人データとペルソナ ](../config/security.md#personal-data)を参照してください。
+>データ主体のリクエストを受け取り、CCPA のリクエスト日を追跡するのは、データ管理者の責任です。 アドビはテクノロジープロバイダーとして、オプトアウトの方法を提供するだけです。 データ管理者としての役割について詳しくは、[個人データとペルソナ &#x200B;](../config/security.md#personal-data)を参照してください。
 
 ## 前提条件 {#ccpa-prerequisite}
 
@@ -61,13 +61,13 @@ Adobe Campaignでこのフィールドを作成する必要があります。 �
 >
 >スキーマの変更は機密性の高い操作であり、エキスパートユーザーのみが実行する必要があります。
 
-1. **[!UICONTROL ツール]**／**[!UICONTROL 詳細設定]**／**[!UICONTROL 新しいフィールドを追加]**&#x200B;をクリックし、**[!UICONTROL 受信者]**&#x200B;を「**[!UICONTROL ドキュメントタイプ]**」として選択して、「**[!UICONTROL 次へ]**」をクリックします。 テーブルへのフィールドの追加について詳しくは、[ インスタンスのカスタマイズ ](../dev/customize.md)を参照してください。
+1. **[!UICONTROL ツール]**／**[!UICONTROL 詳細設定]**／**[!UICONTROL 新しいフィールドを追加]**&#x200B;をクリックし、**[!UICONTROL 受信者]**&#x200B;を「**[!UICONTROL ドキュメントタイプ]**」として選択して、「**[!UICONTROL 次へ]**」をクリックします。 テーブルへのフィールドの追加について詳しくは、[&#x200B; インスタンスのカスタマイズ &#x200B;](../dev/customize.md)を参照してください。
 
    ![受信者がドキュメントタイプとして選択された新しいフィールドを追加ウィザード。](assets/privacy-ccpa-1.png)
 
 1. 「**[!UICONTROL フィールドタイプ]**」で「**[!UICONTROL SQL フィールド]**」を選択します。 ラベルには、「**[!UICONTROL CCPA のオプトアウト]**」を使用します。 **[!UICONTROL 8 ビット整数（ブール値）]**&#x200B;タイプを選択して、一意の&#x200B;**[!UICONTROL 相対パス]**「@OPTOUTCCPA」を定義します。 「**[!UICONTROL 完了]**」をクリックします。
 
-   CCPA ラベルのオプトアウトと@OPTOUTCCPAの相対パスを含む![ フィールド作成画面。](assets/privacy-ccpa-2.png)
+   CCPA ラベルのオプトアウトと@OPTOUTCCPAの相対パスを含む![&#x200B; フィールド作成画面。](assets/privacy-ccpa-2.png)
 
    これにより、**[!UICONTROL 受信者（cus）]**&#x200B;スキーマが拡張または作成されます。 フィールドが正しく追加されていることを確認するには、これをクリックします。
 
@@ -101,7 +101,7 @@ Adobe Campaignでこのフィールドを作成する必要があります。 �
 
 1. 受信者リストを設定して、オプトアウト列を表示します。 リストの設定方法については、[詳細なドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}を参照してください。
 
-   ![ オプトアウト列が表示された受信者リストの設定。](assets/privacy-ccpa-6.png)
+   ![&#x200B; オプトアウト列が表示された受信者リストの設定。](assets/privacy-ccpa-6.png)
 
 1. 列をクリックすると、オプトアウト情報に従って受信者を並べ替えることができます。 オプトアウトした受信者のみを表示するフィルターを作成することもできます。 フィルターについて詳しくは、[Campaign v8（コンソール）ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/audience/create-filters){target=_blank}を参照してください。
 

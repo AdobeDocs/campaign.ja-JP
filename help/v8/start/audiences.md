@@ -56,7 +56,7 @@ ht-degree: 66%
 
 ターゲティングは、ワークフロー内のグラフィカルシーケンスでクエリを組み合わせて作成できます。 要件に応じてターゲットとなるオーディエンスを作成できます。 ワークフローエディターを表示するには、Campaign ダッシュボードで「**[!UICONTROL ターゲティングとワークフロー]**」タブをクリックします。
 
-[このページ ](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=ja){target="_blank"}のキャンペーンワークフローでオーディエンスを構築する方法について説明します。
+[このページ &#x200B;](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=ja){target="_blank"}のキャンペーンワークフローでオーディエンスを構築する方法について説明します。
 
 
 ## アクティブなプロファイル {#active-profiles}
@@ -78,5 +78,5 @@ ht-degree: 66%
 
 Adobe Campaignは、個人情報や機密データを含む大量のデータを収集および処理するための強力なツールです。 Adobe Campaign を使用すると、個人情報や機密情報などのデータを収集できます。 したがって、受信者の同意を得てこれを監視することが重要になります。
 
-プライバシーと同意を管理する方法については、[Campaign セキュリティのベストプラクティス ](../config/security.md#privacy-management)を参照してください。
+プライバシーと同意を管理する方法については、[Campaign セキュリティのベストプラクティス &#x200B;](../config/security.md#privacy-management)を参照してください。
 
