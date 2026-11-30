@@ -38,10 +38,10 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1224'
-ht-degree: 98%
+source-wordcount: '1210'
+ht-degree: 99%
 ---
 # カスタム実装用のイベントの設定 {#events}
 
@@ -248,7 +248,7 @@ triggerType フィールドは、データの発生元となるトリガーを�
 
 >[!NOTE]
 >
->パイプラインイベントノードはビルトインではなく、追加する必要があります。また、関連フォームも Campaign で作成する必要があります。 これらの操作は、エキスパートユーザーのみに制限されます。 詳しくは、 [フォームの編集](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}を参照してください。
+>パイプラインイベントノードはビルトインではなく、追加する必要があります。また、関連フォームも Campaign で作成する必要があります。 これらの操作は、エキスパートユーザーのみに制限されます。 詳しくは、[ フォームの編集](../configuration/editing-forms.md)を参照してください。
 
 ![](assets/triggers_7.png)
 

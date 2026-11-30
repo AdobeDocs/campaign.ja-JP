@@ -33,26 +33,26 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1154'
-ht-degree: 86%
+source-wordcount: '1062'
+ht-degree: 82%
 ---
 # Campaign でのプライバシーリクエストの管理 {#privacy}
 
 ビジネスの性質と管轄区域に応じて、データ操作は法的プライバシー規制の対象となる場合があります。 多くの場合、これらの規制により、顧客は収集されたデータへのアクセスをリクエストする権利と、保存されたデータの削除をリクエストする権利を得ることができます。 個人データに対するこれらの顧客リクエストは、ドキュメント全体で「プライバシーリクエスト」と呼ばれます。
 
-アドビは、Campaign に保存されているデータに対するプライバシーリクエストの作成と処理を行うためのデータコントローラー用ツールを用意しています。 しかし、要求者であるデータ主体の ID、および要求者に返されるデータがデータ主体に関するものであることの確認は、データコントローラーの責任です。 個人データおよびデータを管理する様々なエンティティについて詳しくは、[Adobe Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ja#personal-data){target="_blank"}を参照してください。
+アドビは、Campaign に保存されているデータに対するプライバシーリクエストの作成と処理を行うためのデータコントローラー用ツールを用意しています。 しかし、要求者であるデータ主体の ID、および要求者に返されるデータがデータ主体に関するものであることの確認は、データコントローラーの責任です。 個人データと、[個人データとペルソナ ](../config/security.md#personal-data)のデータを管理する様々なエンティティについて詳しく説明します。
 
 
 Campaignでプライバシーリクエストを管理するには、まず[名前空間を定義する必要があります](#namespaces)。 その後、プライバシーリクエストを作成および管理できます。 プライバシーリクエストを実行するには、**Adobe Privacy Service** 統合を使用します。 Privacy Serviceからすべての[!DNL Adobe CX Enterprise] ソリューションにプッシュされたプライバシーリクエストは、専用のワークフローを介してCampaignによって自動的に処理されます。 [詳細情報](#create-privacy-request)
 
-**アクセス権**&#x200B;および&#x200B;**忘れられる権利**（削除リクエスト）について詳しくは、[Adobe Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ja#right-access-forgotten){target="_blank"}を参照してください。
+[ プライバシー要求](../config/security.md#privacy-requests)の&#x200B;**アクセス権**&#x200B;と&#x200B;**忘れられる権利** （削除要求）について説明します。
 
 
 >[!NOTE]
 >
->この機能は、Campaign v8.3以降で使用できます。 バージョンを確認するには、[Campaign v8互換性マトリックス &#x200B;](compatibility-matrix.md)を参照してください
+>この機能は、Campaign v8.3以降で使用できます。 バージョンを確認するには、[Campaign v8互換性マトリックス ](compatibility-matrix.md)を参照してください
 
 ## 名前空間を定義 {#namespaces}
 
@@ -75,7 +75,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 
 1. [ID 名前空間サービス](https://developer.adobe.com/experience-platform-apis/references/identity-service/#tag/Identity-Namespace){target="_blank"}で名前空間を作成します。
 
-1. 組織で使用可能なID名前空間[&#128279;](https://developer.adobe.com/experience-platform-apis/references/identity-service/#operation/getIdNamespaces){target="_blank"}を リストアップすると、次のような名前空間の詳細が表示されます。例：
+1. 組織で使用可能なID名前空間](https://developer.adobe.com/experience-platform-apis/references/identity-service/#operation/getIdNamespaces){target="_blank"}を[ リストアップすると、次のような名前空間の詳細が表示されます。例：
 
    ```json
    {
@@ -94,7 +94,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 
 1. Adobe Campaign で、**[!UICONTROL 管理]**／**[!UICONTROL Platform]**／**[!UICONTROL 名前空間]**&#x200B;を参照し、**[!UICONTROL 新規]**&#x200B;を選択します。
 
-   ![&#x200B; エクスプローラーのパス管理/プラットフォーム/名前空間（新しいボタンがハイライト表示されている） &#x200B;](assets/privacy-namespaces-new.png)
+   ![ エクスプローラーのパス管理/プラットフォーム/名前空間（新しいボタンがハイライト表示されている） ](assets/privacy-namespaces-new.png)
 
 1. **[!UICONTROL ラベル]**&#x200B;を入力します。
 
@@ -104,7 +104,7 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
    * **[!UICONTROL 内部名]**&#x200B;は、「code」属性に一致する必要があります。
    * **[!UICONTROL 紐付けキー]**&#x200B;は、「idType」属性に一致する必要があります。
 
-   ![AEC名前空間ID、内部名および紐付けキーフィールドがハイライト表示された新しい名前空間フォーム &#x200B;](assets/privacy-namespaces-details.png)
+   ![AEC名前空間ID、内部名および紐付けキーフィールドがハイライト表示された新しい名前空間フォーム ](assets/privacy-namespaces-details.png)
 
    **[!UICONTROL 紐付けキー]**&#x200B;フィールドは、Adobe Campaign データベースでデータ主体を識別するために使用します。
 
@@ -178,12 +178,10 @@ Adobe Campaign のプライバシーリクエストの様々なステータス�
 * **[!UICONTROL 完了]**：リクエストの処理が終了しました。エラーは発生していません。
 * **[!UICONTROL エラー]**：ワークフローにおいて、エラーが発生しました。 理由は、プライバシーリクエストのリストの「**[!UICONTROL リクエストのステータス]**」列に表示されます。 例えば、「**[!UICONTROL エラー : データが見つかりません]**」は、データ主体の&#x200B;**[!UICONTROL 紐付け値]**&#x200B;と一致する受信者データがデータベースに見つからなかったことを示します。
 
-**Campaign Classic v7 ドキュメントの関連トピック：**
+**関連トピック：**
 
-* [プライバシーと同意](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=ja){target="_blank"}
+* [Campaign セキュリティのベストプラクティス](../config/security.md)
 
-* [プライバシー管理を始めましょう](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ja){target="_blank"}
+* [プライバシー管理に関する規制](../config/security.md#privacy-regulations)（GDPR、CCPA、PDPA、LGPD）
 
-* [プライバシー管理に関する規制](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=ja#privacy-management-regulations){target="_blank"}（GDPR、CCPA、PDPA、LGPD）
-
-* [個人情報の販売に対するオプトアウト](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=ja){target="_blank"}（CCPA に固有）
+* [個人情報の販売に対するオプトアウト](privacy-ccpa.md)（CCPA に固有）
