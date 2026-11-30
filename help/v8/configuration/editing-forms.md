@@ -76,7 +76,7 @@ Formsは`xtk:form` タイプのエンティティです。 入力フォーム構
 
 * コンテンツ管理
 
-  コンテンツ管理にこのフォームタイプを使用します。 この[&#x200B; ユースケース &#x200B;](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}を参照してください。
+  コンテンツ管理にこのフォームタイプを使用します。 この[&#x200B; ユースケース &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}を参照してください。
 
   ![](assets/d_ncs_content_form13.png)
 

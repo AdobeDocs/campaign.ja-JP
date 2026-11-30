@@ -66,7 +66,7 @@ ht-degree: 94%
 
 トリガー統合用の Adobe Developer アカウントトークンを使用して、組織を有効にする必要があります。
 
-アドビのテクニカルアカウントの作成方法については、[このページ](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}を参照してください。 Adobe Developer 資格情報に API を追加する際に、「**[!UICONTROL Adobe Analytics]**」を選択する必要があります。
+アドビのテクニカルアカウントの作成方法については、[このページ](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}を参照してください。 Adobe Developer 資格情報に API を追加する際に、「**[!UICONTROL Adobe Analytics]**」を選択する必要があります。
 
 ## 手順 2：パイプラインオプションを設定 {#configuring-nmspipeline}
 

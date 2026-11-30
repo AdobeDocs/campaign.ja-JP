@@ -248,7 +248,7 @@ triggerType フィールドは、データの発生元となるトリガーを�
 
 >[!NOTE]
 >
->パイプラインイベントノードはビルトインではなく、追加する必要があります。また、関連フォームも Campaign で作成する必要があります。 これらの操作は、エキスパートユーザーのみに制限されます。 詳しくは、 [フォームの編集](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}を参照してください。
+>パイプラインイベントノードはビルトインではなく、追加する必要があります。また、関連フォームも Campaign で作成する必要があります。 これらの操作は、エキスパートユーザーのみに制限されます。 詳しくは、 [フォームの編集](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}を参照してください。
 
 ![](assets/triggers_7.png)
 
