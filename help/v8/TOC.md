@@ -5,17 +5,17 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 88%
+source-wordcount: '1201'
+ht-degree: 84%
 ---
 
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-v8}
 
 + [Campaign v8 ドキュメント](campaign-home.md)
 + リリースノート {#releases}
-  + {hide-from-toc}[早期リリースノート &#x200B;](start/e-release-notes.md)
+  + {hide-from-toc}[早期リリースノート ](start/e-release-notes.md)
   + [バージョンとアップグレード](start/upgrades.md)
   + [最新リリース](start/release-notes.md)
   + 以前のリリース {#previous-rn}
@@ -37,7 +37,7 @@ ht-degree: 88%
   + [Campaign Classic v7 から v8 へ](start/v7-to-v8.md)
   + [Campaign Standard から v8 へ](start/acs-to-v8.md)
   + [よくある質問](start/campaign-faq-comprehensive.md)
-  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス &#x200B;](start/cnil-pixel-tracking.md)
+  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス ](start/cnil-pixel-tracking.md)
 + メッセージ {#send}
   + [メッセージの基本を学ぶ](start/gs-message.md)
   + [最初の配信の作成](start/create-message.md)
@@ -128,6 +128,10 @@ ht-degree: 88%
   + オーディエンスの作成 {#create-audiences}
     + [連絡先のリストの作成](audiences/create-audiences.md)
     + {hide-from-toc}[Adobe ソリューションとオーディエンスを共有](start/shared-audiences.md)
+    + [アドビへのリクエストの送信](integrations/submitting-request-to-adobe.md)
+    + [共有オーディエンス統合の設定](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [オーディエンスのインポートとエクスポート](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[ オーディエンス共有のトラブルシューティング ](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[ベストプラクティス](audiences/audiences-best-practices.md)
   + [購読を管理](start/subscriptions.md)
 + ランディングページとフォーム {#content}
@@ -216,7 +220,14 @@ ht-degree: 88%
     + [クエリエディターの操作](start/query-editor.md)
     + [クエリの設計](start/design-queries.md)
     + [フィルター条件の定義](start/filter-conditions.md)
-  + [データのインポート](start/import.md)
+  + 読み込みと書き出し {#import-export}
+    + [データのインポートとエクスポート](platform/import-and-export-data.md)
+    + [読み込みアシスタントと書き出しアシスタントの使用](start/import.md)
+    + [例の読み込み](platform/import-operations-samples.md)
+    + [ジョブの実行の監視](platform/monitoring-jobs-execution.md)
+    + [ファイルの圧縮と暗号化](platform/compress-encrypt-files.md)
+    + [SFTP サーバーのベストプラクティス](platform/sftp-server-usage.md)
+    + [インポートとエクスポートのベストプラクティス](platform/import-export-best-practices.md)
 + レポートと追跡 {#analytics}
   + メッセージトラッキング {#tracking}
     + [トラッキングの基本を学ぶ](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 88%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign と Analytics の統合](connect/ac-aa.md)
   + [Campaign と Experience Manager の統合](connect/ac-aem.md)
+  + [Adobe Experience Managerとの統合の設定](integrations/configuring-the-integration.md)
+  + [Adobe CX Enterpriseでのアセットの共有](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [Assetsへのアクセス権の設定](integrations/configuring-access-to-assets.md)
   + [Campaign と Target の統合](connect/ac-at.md)
   + [Campaign と Experience Cloud トリガーの統合](connect/ac-triggers.md)
+  + [パイプラインの設定](integrations/configuring-pipeline.md)
+  + [カスタム実装用のイベントの設定](integrations/events.md)
+  + [パイプラインの監視](integrations/pipeline-monitoring.md)
+  + [パイプラインのトラブルシューティング](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[ パイプラインオプション NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign と X（Twitter）の統合](connect/ac-tw.md)
   + [Campaign と外部データベースの統合](connect/fda.md)
@@ -270,8 +289,8 @@ ht-degree: 88%
 + アーキテクチャ {#architecture}
   + [グローバル原則](architecture/general-architecture.md)
   + [アーキテクチャモデル](architecture/architecture.md)
-  + {hide-from-toc}[&#x200B; ビルトインパッケージ &#x200B;](architecture/built-in-packages.md)
-  + {hide-from-toc}[&#x200B; キャンペーンオプション &#x200B;](architecture/campaign-options.md)
+  + {hide-from-toc}[ ビルトインパッケージ ](architecture/built-in-packages.md)
+  + {hide-from-toc}[ キャンペーンオプション ](architecture/campaign-options.md)
   + [Campaign FDA デプロイメント](architecture/fda-deployment.md)
   + エンタープライズ（FFDA）デプロイメント {#ffda}
     + [Campaign FFDA とは](architecture/enterprise-deployment.md)
@@ -289,7 +308,7 @@ ht-degree: 88%
     + [フォルダーとビューの管理](audiences/folders-and-views.md)
     + [列挙の操作](config/enumerations.md)
     + [トランザクションメッセージの設定](config/transactional-msg-settings.md)
-    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ &#x200B;](config/push-config.md)
+    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ ](config/push-config.md)
     + [外部アカウント](config/external-accounts.md)
 + 開発者向けリソース {#developer}
   + [Campaign データモデル](dev/datamodel.md)
@@ -304,11 +323,20 @@ ht-degree: 88%
     + [リンク管理](dev/database-links.md)
     + [PI ビューの制限](dev/restrict-pi-view.md)
     + [カスタム受信者テーブルの使用](dev/custom-recipient.md)
+    + [スキーマの特性](configuration/schema-characteristics.md)
+    + [ターゲットマッピング](configuration/target-mapping.md)
+    + [インターフェイスの設定](configuration/configuring-the-interface.md)
+    + [シードアドレス](configuration/seed-addresses.md)
+    + [フィルターの作成](configuration/creating-filters.md)
+    + [ワークフローを使用したプロファイルリストの作成](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [ワークフローの管理](configuration/managing-workflows.md)
+    + [レポートの管理](configuration/managing-reports.md)
     + [データベースの更新](dev/update-database-structure.md)
     + [入力フォーム](dev/forms.md)
+    + [フォームを編集](configuration/editing-forms.md)
   + [データパッケージの使用](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[queryDefを使用してデータベースをクエリします](dev/query-api.md)
+  + {hide-from-toc}[queryDef](dev/query-api.md)を使用してデータベースをクエリします
   + REST API {#apis}
     + [REST APIの基本を学ぶ](dev/api/get-started-apis.md)
     + [推奨事項と制限事項](dev/api/limitations.md)
@@ -336,7 +364,7 @@ ht-degree: 88%
       + [ワークフローの制御](dev/api/controlling-a-workflow.md)
       + [シグナルアクティビティのトリガー](dev/api/triggering-a-signal-activity.md)
 + API ドキュメント {#api-documentation}
-  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign/campaign-api/home)
+  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + その他のリソース {#resources}
   + [Campaign テクニカルノート >](https://experienceleague.adobe.com/ja/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web ユーザーインターフェイスドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/campaign-web-home)

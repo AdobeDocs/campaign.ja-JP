@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1176'
-ht-degree: 63%
+source-wordcount: '1162'
+ht-degree: 62%
 ---
 # Campaign アーキテクチャの基本を学ぶ{#gs-ac-archi}
 
@@ -51,7 +51,7 @@ Campaign は、完全な Campaign 環境を表す各インスタンスを持つ�
 
 ある環境から別の環境へパッケージを書き出したり読み込んだりできます。
 
-パッケージについて詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=ja){target="_blank"}を参照してください
+[ データパッケージの操作](../dev/packages.md)のパッケージについて詳しく見る
 
 ## デプロイメントモデル {#ac-deployment}
 
@@ -109,11 +109,11 @@ Campaign v8 パッケージに応じて、配信の実行を担当する特定�
 
 1. **[!UICONTROL リソース]**／**[!UICONTROL テンプレート]**／**[!UICONTROL 配信テンプレート]**&#x200B;フォルダーに移動して、目的の配信テンプレートを開きます。 この例では、メール配信テンプレートを編集します。
 
-   ![&#x200B; リソース、テンプレート内の配信テンプレートリスト。メール配信テンプレート（メール）が選択されている](assets/split-default-list.png)
+   ![ リソース、テンプレート内の配信テンプレートリスト。メール配信テンプレート（メール）が選択されている](assets/split-default-list.png)
 
 1. 「**[!UICONTROL プロパティ]**」ボタンをクリックして、ルーティングプロバイダーを対応する分割配信外部アカウントに変更します。
 
-   ![&#x200B; ルーティング フィールドとSplitEmail](assets/split-default-delivery.png)を表示する外部アカウントリストを含む配信プロパティダイアログ
+   ![ ルーティング フィールドとSplitEmail](assets/split-default-delivery.png)を表示する外部アカウントリストを含む配信プロパティダイアログ
 
 1. 変更内容を保存します。 テンプレートを使用して送信されるすべての配信は、デフォルトで分割ルーティングモードを使用するようになりました。
 
@@ -127,7 +127,7 @@ In addition, you can select split external accounts as the default routing provi
 
 トランザクションメッセージ（Message Center）は、トリガーメッセージを管理するために設計された Campaign モジュールです。
 
-[Campaign トランザクションメッセージ &#x200B;](../send/transactional.md)でトランザクションメッセージを送信する方法について説明します。
+[Campaign トランザクションメッセージ ](../send/transactional.md)でトランザクションメッセージを送信する方法について説明します。
 
 Web サイト上の顧客のアクションに応じて、イベントがREST APIを介してCampaignに送信され、メッセージテンプレートにAPI呼び出しを介して提供された情報またはデータが入力され、トランザクションメッセージがリアルタイムで顧客に送信されます。 これらのメッセージはメール、SMS、プッシュ通知などを介して、個別に送信することも、まとめて送信することもできます。
 
@@ -135,7 +135,7 @@ Web サイト上の顧客のアクションに応じて、イベントがREST AP
 
 * **コントロールインスタンス**（またはマーケティングインスタンス）は、マーケターや IT チームがメッセージテンプレートの作成、設定および公開に使用します。 また、イベントの監視と履歴を一元管理できます。
 
-  [Campaign トランザクションメッセージ &#x200B;](../send/transactional.md)でメッセージテンプレートを作成および公開する方法について説明します。
+  [Campaign トランザクションメッセージ ](../send/transactional.md)でメッセージテンプレートを作成および公開する方法について説明します。
 
 * **実行インスタンス**&#x200B;は、受信イベント（パスワードのリセットやweb サイトからの注文など）を取得し、パーソナライズされたメッセージを送信します。 複数の実行インスタンスを使用して、ロードバランサーを介してメッセージを処理し、処理するイベントの数を拡張して最大限の可用性を確保できます。
 
@@ -156,4 +156,4 @@ AdobeでホストされているMessage Center実行インスタンスと対話�
 * 複数の実行インスタンス
 ロードバランサーの背後に複数の実行インスタンスがあるマルチセル実行アーキテクチャでは、外部アプリケーションによって呼び出されるログオンメソッドがロードバランサーを経由します。そのため、トークンベースの認証は使用できません。 ユーザー／パスワードベースの認証が必要です。
 
-トランザクション メッセージ イベントの詳細については、[&#x200B; イベントの収集と処理](../send/event-processing.md)を参照してください。
+トランザクション メッセージ イベントの詳細については、[ イベントの収集と処理](../send/event-processing.md)を参照してください。
