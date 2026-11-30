@@ -27,20 +27,38 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 82%
+source-wordcount: '387'
+ht-degree: 50%
 ---
 # Campaign と Experience Cloud トリガーの連携
 
 >[!NOTE]
 >
->Managed Cloud Services ユーザーとして Experience Cloudトリガーを Campaign に実装する場合は、[アドビにお問い合わせ](../start/campaign-faq-comprehensive.md#support)ください。
+>Managed Cloud Services ユーザーとして Experience Cloudトリガーを Campaign に実装する場合は、[アドビにお問い合わせ](../start/campaign-faq-comprehensive.md#support)ください。 この機能は、製品の一部としてすぐには利用できません。
 
 Experience Cloud トリガーを使用すると、パイプラインを使用して Adobe Campaign と Adobe Analytics の間でデータを接続できます。 パイプラインは、web サイトからユーザーのアクションまたはトリガーを取得します。 カートの放棄は、トリガーの一例です。 トリガーが Adobe Campaign で処理されて、ほぼリアルタイムでメールが送信されます。
 
-Adobe Campaign と Experience Cloud のトリガーの詳細については、[このページ](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers.html?lang=ja){target="_blank"}を参照してください。
+トリガーは、利用者の行動に続いて短い時間内にマーケティング行動を実行します。 通常の応答時間は 1 時間未満です。 トリガーを利用すれば、設定は最小限に抑えられ、サードパーティが関与することもないため、より俊敏に統合できます。 また、マーケティング活動のパフォーマンスに影響を与えることなく、大量のトラフィックにも対応します。例えば、毎時100万件のトリガーを処理できます。
 
 [Experience Cloud トリガー](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=ja){target="_blank"}を作成し、重要な消費者行動を特定、定義、監視する方法について説明します。
 
+## トリガー基盤 {#triggers-architecture}
+
+パイプライン化されたプロセスは、常にAdobe Campaign マーケティングサーバー上で実行されます。 パイプラインに接続し、イベントを取得してただちに処理します。
+
+![](assets/triggers_2.png)
+
+パイプライン化されたプロセスは、認証サービスを使用してAdobe CX Enterpriseにログインし、秘密鍵を送信します。 認証サービスがトークンを返します。 トークンは、イベント取得時の認証に使用されます。
+
+## 前提条件 {#adobe-io-prerequisites}
+
+この実装を開始する前に、次のことを確認してください。
+
+* 有効な&#x200B;**組織ID**：組織IDはAdobe CX Enterprise内の一意のIDで、Visitor ID サービスやIMS Single Sign-On （SSO）などに使用されます。 [詳細情報](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=ja){target="_blank"}
+* 組織への&#x200B;**開発者アクセス**&#x200B;です。 組織のシステム管理者は、**単一の製品プロファイルへの開発者の追加**&#x200B;の手順（詳しくは[このページ](https://helpx.adobe.com/jp/enterprise/using/manage-developers.html){target="_blank"}を参照）に従って、トリガーに関連する Adobe Analytics 製品の `Analytics - {tenantID}` 製品プロファイルに対するアクセス権を開発者に提供する必要があります。
+
+## 実装手順 {#implement}
+
+CampaignとExperience Cloud トリガーを実装するには、OAuth プロジェクトを作成し、Adobe Campaignに資格情報を追加してパイプラインを設定します。 設定手順について詳しくは、[ パイプラインの設定](../integrations/configuring-pipeline.md)を参照してください。
