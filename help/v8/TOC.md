@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
 workflow-type: tm+mt
-source-wordcount: '1210'
+source-wordcount: '1213'
 ht-degree: 84%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 84%
 + 基本を学ぶ {#new}
   + [Adobe Campaign の概要](start/get-started.md)
   + [主な機能](start/whats-new.md)
+  + [AIを活用する](start/ai-features.md)
   + [ユーザーインターフェイスの確認](start/campaign-ui.md)
   + [Campaign への接続](start/connect.md)
   + [コンポーネントとプロセス](start/ac-components.md)
