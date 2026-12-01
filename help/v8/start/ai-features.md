@@ -5,7 +5,6 @@ feature: Overview
 role: User
 level: Beginner
 mini-toc-levels: 2
-hide: true
 exl-id: 8d7645bf-1896-4175-b42a-b9ee9a159cc9
 version: Campaign v8
 product_v2:
@@ -40,7 +39,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06ccaba3943f1d60fe27b2000d45bee19e5c0372
+source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 0%
@@ -75,7 +74,7 @@ AdobeへのログインとCampaignの権限を持つ独自のインスタンス�
 
 ## Campaign v8の共同作業スキル {#cx-coworker-skills}
 
-Adobe Campaign v8では、Coworkerは、キャンペーン、ワークフロー、配信の発見、ワークフローの構築と監視、配信の作成と更新、アセットの管理、パフォーマンスレポートの取得、データモデルの探索を行うスキルを提供します。 [Campaign v8](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}のすべての共同作業者のスキルを表示します。
+Adobe Campaign v8では、Coworkerは、キャンペーン、ワークフロー、配信の発見、ワークフローの構築と監視、配信の作成と更新、アセットの管理、パフォーマンスレポートの取得、データモデルの探索を行うスキルを提供します。 [Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}のすべての共同作業者のスキルを表示します。
 
 
 ## 同僚にアクセス {#access-coworker}
@@ -90,5 +89,5 @@ Coworkerは、Campaign Web ユーザーインターフェイスからAdobe Campa
 ## 詳細情報 {#learn-more}
 
 * [Campaign WebでのAIの操作](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
-* [Coworker Chatの使用例：Campaign v8](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign v8 スキル、その背後にあるツール、サンプルプロンプト。
-* [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
+* [Coworker Chatの使用例：Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign v8 スキル、その背後にあるツール、サンプルプロンプト。
+* [同僚チャットの基本](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
