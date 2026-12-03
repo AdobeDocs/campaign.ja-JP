@@ -102,9 +102,9 @@ document.nl_waitBeforeRender = true;
 
 変更内容を設定に適用するには、**nlserver** サービスを再起動する必要があります。
 
-**serverConf.xml** ファイルについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}を参照してください。
+**serverConf.xml** ファイルについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}を参照してください。
 
-**nlserver** サービスについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}を参照してください。
+**nlserver** サービスについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}を参照してください。
 
 ## レポートの印刷 {#printing-a-report}
 

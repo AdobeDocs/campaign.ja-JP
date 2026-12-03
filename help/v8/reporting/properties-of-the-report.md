@@ -69,7 +69,7 @@ ht-degree: 97%
 
 * **[!UICONTROL 匿名アクセス]**：このオプションでは、レポートへの無制限アクセスが可能になります。 ただし、操作はできません。
 
-  「Web アプリ」テクニカルオペレーターの権限は、レポート要素を表示するために使用されます。 詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}を参照してください。
+  「Web アプリ」テクニカルオペレーターの権限は、レポート要素を表示するために使用されます。 詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}を参照してください。
 
 * **[!UICONTROL アクセス制御]**：このオプションでは、Adobe Campaign オペレーターがログオン後にレポートにアクセスできるようになります。
 * **[!UICONTROL 特定のアカウントを使用]**：このオプションでは、「**[!UICONTROL オペレーター]**」フィールドで選択したオペレーターの権限でレポートを実行できるようになります。

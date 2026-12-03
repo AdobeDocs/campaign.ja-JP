@@ -129,7 +129,7 @@ URL パラメーターについて詳しくは、[&#x200B; フォーム URL パ�
 
    >[!NOTE]
    >
-   >データのエクスポートおよびその設定のステージについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
+   >データのエクスポートおよびその設定のステージについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## 収集したデータの使用 {#using-the-collected-data}
 

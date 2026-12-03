@@ -126,7 +126,7 @@ if(string(ctx@_historyId)!==""))
 
   インデックス付きのフィールドをすばやく見つけるには、Adobe Campaign のインターフェイスで列の名前に注目します。フィールドにインデックスが付いている場合、並べ替え矢印に赤の下線が付いています。
 
-  インデックスについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}を参照してください。
+  インデックスについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}を参照してください。
 
 * レポートに拡張性があることを確認します。時間の経過とともに、データ量が大幅に増加する可能性があります。
 
