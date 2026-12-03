@@ -134,7 +134,7 @@ if(string(ctx@_historyId)!==""))
 
   最後に、データパージの遅延を認識して、データが操作しやすくなるように、必要に応じて遅延を調整する必要があります。
 
-  クリーンアップとデータ保持について詳しくは、[ データモデルのベストプラクティス ](../dev/datamodel-best-practices.md#data-retention)を参照してください。
+  クリーンアップとデータ保持について詳しくは、[&#x200B; データモデルのベストプラクティス &#x200B;](../dev/datamodel-best-practices.md#data-retention)を参照してください。
 
 ### レポートをエクスポート {#exporting-reports}
 

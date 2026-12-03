@@ -40,7 +40,7 @@ Campaign データベース内のデータに関する統計情報を生成す�
 データに関する分析レポートを作成、パブリッシュ、配信するには、次の手順に従います。
 
 1. 新しい配信レポートを作成します。[新しいレポートの作成](creating-a-new-report.md)を参照してください。
-1. 分析するデータの収集：[分析するデータの収集](collecting-data-to-analyze.md)および[ コンテキストの使用](using-the-context.md)、
+1. 分析するデータの収集：[分析するデータの収集](collecting-data-to-analyze.md)および[&#x200B; コンテキストの使用](using-the-context.md)、
 1. レポートの内容と共に、アクティビティとそれらのコンテナを定義します。[テーブルの作成](creating-a-table.md)、[グラフの作成](creating-a-chart.md)および[要素のレイアウト](element-layout.md)を参照してください。
 1. 表示オプション（表示タイプ、共有レポートなど）を設定します。[レポートの表示コンテキスト](configuring-access-to-the-report.md#report-display-context)、[条件付きコンテンツの定義](defining-a-conditional-content.md)および[レポートへのアクセスの設定](configuring-access-to-the-report.md)を参照してください。
 1. レポートを公開します（公開ウィザードを使用）。[レポートの公開](configuring-access-to-the-report.md#publishing-the-report)を参照してください。
