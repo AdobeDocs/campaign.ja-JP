@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '686'
-ht-degree: 68%
+source-wordcount: '678'
+ht-degree: 67%
 ---
 # ユースケース：オンラインサーベイへの回答に関するレポートの表示{#use-case-displaying-report-on-answers-to-an-online-survey}
 
@@ -67,11 +67,11 @@ ht-degree: 68%
 1. このアクティビティを編集し、分析対象となる回答が得られた調査を選択します。
 1. 「**[!UICONTROL すべての回答データを選択]**」オプションを有効にして、すべての情報を収集します。
 
-   ![&#x200B; オンライン調査ワークフローのアンケート回答アクティビティで、アンケートを選択し、すべての回答データを選択を有効にします。](assets/reporting_usecase_1_01.png)
+   ![&#x200B; アンケートが選択され、Selectのすべての回答データが有効になっているオンライン調査ワークフローのアンケート回答アクティビティ。](assets/reporting_usecase_1_01.png)
 
-1. 抽出する列を選択します（この場合は、すべてのアーカイブされたフィールドを選択します）。 これらが、回答が含まれるフィールドになります。
+1. 抽出する列をSelectします（この場合は、アーカイブされたすべてのフィールドを選択します）。 これらが、回答が含まれるフィールドになります。
 
-   ![&#x200B; アーカイブされたフィールドを選択して出力列に追加するための追加の列を選択ダイアログを選択します。](assets/reporting_usecase_1_02.png)
+   ![出力列に追加するアーカイブ済みフィールドを選択するためのSelectの追加列ダイアログ。](assets/reporting_usecase_1_02.png)
 
 1. 回答収集ボックスを設定したら、データを保存するための&#x200B;**[!UICONTROL リスト更新]**&#x200B;タイプのアクティビティを追加します。
 
@@ -93,7 +93,7 @@ ht-degree: 68%
 
 ## 手順 2 - キューブおよびその測定と指標の作成 {#step-2---creating-the-cube--its-measures-and-its-indicators}
 
-次に、キューブを作成し、その測定を設定できます。これらの測定は、レポートに表示される指標の作成に使用されます。 キューブの作成と設定について詳しくは、[キューブについて](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/reporting/ac-cubes){target="_blank"}を参照してください。
+次に、キューブを作成し、その測定を設定できます。これらの測定は、レポートに表示される指標の作成に使用されます。 キューブの作成と設定について詳しくは、[&#x200B; キューブの基本を学ぶ](../../reporting/gs-cubes.md)を参照してください。
 
 この例では、キューブは、先ほど作成したワークフローから提供されるリスト内のデータに基づいています。
 

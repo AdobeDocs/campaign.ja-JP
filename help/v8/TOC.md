@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 84%
+source-wordcount: '1279'
+ht-degree: 85%
 ---
 
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 84%
   + [監査記録](reporting/audit-trail.md)
   + レポートの操作{#reports}
     + [レポートの基本を学ぶ](reporting/gs-reporting.md)
+    + [レポートのベストプラクティス](reporting/best-practices.md)
     + キューブの作成{#cubes}
       + [キューブの基本を学ぶ](reporting/gs-cubes.md)
       + [キューブの作成](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 84%
       + [配信レポート](reporting/delivery-reports.md)
       + [ビルトインの指標の計算](reporting/metrics-calculation.md)
     + [カスタムレポート](reporting/custom-reports.md)
+    + 母集団の分析 {#analyzing-populations}
+      + [記述的分析とは](reporting/about-descriptive-analysis.md)
+      + [最初の記述的分析レポートの作成](reporting/using-the-descriptive-analysis-wizard.md)
+      + [分析レポートの管理と設定](reporting/processing-a-report.md)
+      + [分析レポートのユースケース](reporting/use-cases.md)
+    + レポートの新規作成 {#creating-new-reports}
+      + [レポートの新規作成](reporting/creating-a-new-report.md)
+      + [分析するデータの収集](reporting/collecting-data-to-analyze.md)
+      + [コンテキストの使用](reporting/using-the-context.md)
+      + [テーブルの作成](reporting/creating-a-table.md)
+      + [グラフの作成](reporting/creating-a-chart.md)
+      + [要素のレイアウト](reporting/element-layout.md)
+      + [条件付きコンテンツの定義](reporting/defining-a-conditional-content.md)
+      + [高度な機能](reporting/advanced-functionalities.md)
+      + [レポートのプロパティ](reporting/properties-of-the-report.md)
+      + [レポートへのアクセスの設定](reporting/configuring-access-to-the-report.md)
+      + [レポートに対するアクション](reporting/actions-on-reports.md)
 + 統合 {#connect}
   + [Campaign をその他のソリューションと接続する](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}

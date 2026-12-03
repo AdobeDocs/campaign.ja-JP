@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '929'
-ht-degree: 79%
+source-wordcount: '915'
+ht-degree: 78%
 ---
 # ワークフローデータの使用{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ ht-degree: 79%
 
   このメニューを使用すると、トランジションのデータに関する統計とレポートを生成できる、記述的分析ウィザードを表示できます。
 
-  記述的分析ウィザードの使用方法について詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=ja){target="_blank"}を参照してください。
+  記述分析ウィザードの使用方法については、[このセクション &#x200B;](../../v8/reporting/about-descriptive-analysis.md)を参照してください。
 
 ワークフローが実行されると、ターゲットデータはパージされます。 最後のワークテーブルだけにアクセスできます。 ワークフローを設定し、すべてのワークテーブルをアクセス可能なまま維持することもできます。それには、「**[!UICONTROL 2 つの実行間の中間母集団の結果を保存]**」オプションを選択します。
 

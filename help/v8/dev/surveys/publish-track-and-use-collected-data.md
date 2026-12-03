@@ -22,9 +22,9 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1200'
+source-wordcount: '1185'
 ht-degree: 70%
 ---
 # 収集したデータの公開、トラッキングおよび使用{#publish-track-and-use-collected-data}
@@ -103,7 +103,7 @@ URL パラメーターについて詳しくは、[&#x200B; フォーム URL パ�
 
    レポートデータをエクスポートするには、「**[!UICONTROL エクスポート]**」ボタンをクリックして、エクスポート形式を選択します。
 
-   レポートデータのエクスポートについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}を参照してください。
+   レポートデータの書き出しについて詳しくは、[&#x200B; レポートの書き出し](../../reporting/actions-on-reports.md#exporting-a-report)を参照してください。
 
 1. 回答のエクスポート
 
@@ -129,7 +129,7 @@ URL パラメーターについて詳しくは、[&#x200B; フォーム URL パ�
 
    >[!NOTE]
    >
-   >データのエクスポートおよびその設定のステージについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
+   >データのエクスポートおよびその設定のステージについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/data/import-export/import){target="_blank"}（Campaign v8 ドキュメント）を参照してください。
 
 ## 収集したデータの使用 {#using-the-collected-data}
 

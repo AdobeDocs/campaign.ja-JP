@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '463'
-ht-degree: 61%
+source-wordcount: '437'
+ht-degree: 59%
 ---
 # レポートの概要{#gs-ac-reports}
 
@@ -75,10 +75,10 @@ Adobe Campaign では、このページにリストされている一連のレ�
 
   ![追加後に開いた変数定義ダイアログを使用した記述分析ウィザード テーブルの設定](assets/desc-analysis-report.png)
 
-  キャンペーン記述分析レポートは、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=ja){target="_blank"}に記載されています。
+  キャンペーン記述分析レポートは、[このセクション &#x200B;](about-descriptive-analysis.md)に記載されています。
 
 * **カスタムレポート**
 
   Adobe Campaign を使用すると、データベース内のデータに関するレポートを作成できます。 作成したレポートは、適切なコンテキストで参照できるようになります。
 
-  レポートを作成する手順については、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html?lang=ja){target="_blank"}を参照してください。 パーソナライズされたレポートの作成は、上級ユーザーが行います。
+  レポートを作成する手順については、[&#x200B; カスタムレポートを作成するための主な手順](custom-reports.md)を参照してください。 パーソナライズされたレポートの作成は、上級ユーザーが行います。
