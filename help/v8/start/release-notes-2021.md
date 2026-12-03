@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1651'
+source-wordcount: '1638'
 ht-degree: 100%
 ---
 # 2021 リリースノート{#2021-release}
@@ -137,7 +137,7 @@ _2021年9月7日_
 
 **改善点**
 
-* Flash は、提供終了後、関連するすべての Campaign 機能およびコンポーネントから削除され、HTML5 に置き換えられました。 **ゲージ**&#x200B;タイプのグラフが削除されました。 （NEO-30330）[詳細情報](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=ja)
+* Flash は、提供終了後、関連するすべての Campaign 機能およびコンポーネントから削除され、HTML5 に置き換えられました。 **ゲージ**&#x200B;タイプのグラフが削除されました。 （NEO-30330）[詳細情報](../reporting/creating-a-chart.md)
 * Windows にクライアントコンソールをインストールする際、インストーラーは親レジストリノードがあるかどうかを確認し、ない場合は作成するようになりました。 これにより、コンソールの起動時に発生する可能性のある問題を防止できます。 （NEO-34854）
 * トラッキング署名機能が改善され、サードパーティツール（メールクライアント、インターネットブラウザーなど）による特殊文字の処理方法に関連するエラーを 防止できるようになりました。 URL パラメーターがエンコードされるようになりました。
 

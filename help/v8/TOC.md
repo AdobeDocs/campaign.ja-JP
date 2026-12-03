@@ -5,17 +5,17 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 84%
+source-wordcount: '1279'
+ht-degree: 85%
 ---
 
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-v8}
 
 + [Campaign v8 ドキュメント](campaign-home.md)
 + リリースノート {#releases}
-  + {hide-from-toc}[早期リリースノート &#x200B;](start/e-release-notes.md)
+  + {hide-from-toc}[早期リリースノート ](start/e-release-notes.md)
   + [バージョンとアップグレード](start/upgrades.md)
   + [最新リリース](start/release-notes.md)
   + 以前のリリース {#previous-rn}
@@ -38,7 +38,7 @@ ht-degree: 84%
   + [Campaign Classic v7 から v8 へ](start/v7-to-v8.md)
   + [Campaign Standard から v8 へ](start/acs-to-v8.md)
   + [よくある質問](start/campaign-faq-comprehensive.md)
-  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス &#x200B;](start/cnil-pixel-tracking.md)
+  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス ](start/cnil-pixel-tracking.md)
 + メッセージ {#send}
   + [メッセージの基本を学ぶ](start/gs-message.md)
   + [最初の配信の作成](start/create-message.md)
@@ -132,7 +132,7 @@ ht-degree: 84%
     + [アドビへのリクエストの送信](integrations/submitting-request-to-adobe.md)
     + [共有オーディエンス統合の設定](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
     + [オーディエンスのインポートとエクスポート](integrations/importing-and-exporting-audiences.md)
-    + {hide-from-toc}[&#x200B; オーディエンス共有のトラブルシューティング &#x200B;](integrations/integrations-troubleshooting.md)
+    + {hide-from-toc}[ オーディエンス共有のトラブルシューティング ](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[ベストプラクティス](audiences/audiences-best-practices.md)
   + [購読を管理](start/subscriptions.md)
 + ランディングページとフォーム {#content}
@@ -241,6 +241,7 @@ ht-degree: 84%
   + [監査記録](reporting/audit-trail.md)
   + レポートの操作{#reports}
     + [レポートの基本を学ぶ](reporting/gs-reporting.md)
+    + [レポートのベストプラクティス](reporting/best-practices.md)
     + キューブの作成{#cubes}
       + [キューブの基本を学ぶ](reporting/gs-cubes.md)
       + [キューブの作成](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 84%
       + [配信レポート](reporting/delivery-reports.md)
       + [ビルトインの指標の計算](reporting/metrics-calculation.md)
     + [カスタムレポート](reporting/custom-reports.md)
+    + 母集団の分析 {#analyzing-populations}
+      + [記述的分析とは](reporting/about-descriptive-analysis.md)
+      + [最初の記述的分析レポートの作成](reporting/using-the-descriptive-analysis-wizard.md)
+      + [分析レポートの管理と設定](reporting/processing-a-report.md)
+      + [分析レポートのユースケース](reporting/use-cases.md)
+    + レポートの新規作成 {#creating-new-reports}
+      + [レポートの新規作成](reporting/creating-a-new-report.md)
+      + [分析するデータの収集](reporting/collecting-data-to-analyze.md)
+      + [コンテキストの使用](reporting/using-the-context.md)
+      + [テーブルの作成](reporting/creating-a-table.md)
+      + [グラフの作成](reporting/creating-a-chart.md)
+      + [要素のレイアウト](reporting/element-layout.md)
+      + [条件付きコンテンツの定義](reporting/defining-a-conditional-content.md)
+      + [高度な機能](reporting/advanced-functionalities.md)
+      + [レポートのプロパティ](reporting/properties-of-the-report.md)
+      + [レポートへのアクセスの設定](reporting/configuring-access-to-the-report.md)
+      + [レポートに対するアクション](reporting/actions-on-reports.md)
 + 統合 {#connect}
   + [Campaign をその他のソリューションと接続する](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}
@@ -269,7 +287,7 @@ ht-degree: 84%
   + [カスタム実装用のイベントの設定](integrations/events.md)
   + [パイプラインの監視](integrations/pipeline-monitoring.md)
   + [パイプラインのトラブルシューティング](integrations/pipeline-troubleshooting.md)
-  + {hide-from-toc}[&#x200B; パイプラインオプション NmsPipeline_Config](integrations/nmspipeline-config.md)
+  + {hide-from-toc}[ パイプラインオプション NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign と X（Twitter）の統合](connect/ac-tw.md)
   + [Campaign と外部データベースの統合](connect/fda.md)
@@ -291,8 +309,8 @@ ht-degree: 84%
 + アーキテクチャ {#architecture}
   + [グローバル原則](architecture/general-architecture.md)
   + [アーキテクチャモデル](architecture/architecture.md)
-  + {hide-from-toc}[&#x200B; ビルトインパッケージ &#x200B;](architecture/built-in-packages.md)
-  + {hide-from-toc}[&#x200B; キャンペーンオプション &#x200B;](architecture/campaign-options.md)
+  + {hide-from-toc}[ ビルトインパッケージ ](architecture/built-in-packages.md)
+  + {hide-from-toc}[ キャンペーンオプション ](architecture/campaign-options.md)
   + [Campaign FDA デプロイメント](architecture/fda-deployment.md)
   + エンタープライズ（FFDA）デプロイメント {#ffda}
     + [Campaign FFDA とは](architecture/enterprise-deployment.md)
@@ -310,7 +328,7 @@ ht-degree: 84%
     + [フォルダーとビューの管理](audiences/folders-and-views.md)
     + [列挙の操作](config/enumerations.md)
     + [トランザクションメッセージの設定](config/transactional-msg-settings.md)
-    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ &#x200B;](config/push-config.md)
+    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ ](config/push-config.md)
     + [外部アカウント](config/external-accounts.md)
 + 開発者向けリソース {#developer}
   + [Campaign データモデル](dev/datamodel.md)
@@ -338,7 +356,7 @@ ht-degree: 84%
     + [フォームを編集](configuration/editing-forms.md)
   + [データパッケージの使用](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[queryDefを使用してデータベースをクエリします](dev/query-api.md)
+  + {hide-from-toc}[queryDef](dev/query-api.md)を使用してデータベースをクエリします
   + REST API {#apis}
     + [REST APIの基本を学ぶ](dev/api/get-started-apis.md)
     + [推奨事項と制限事項](dev/api/limitations.md)
@@ -366,7 +384,7 @@ ht-degree: 84%
       + [ワークフローの制御](dev/api/controlling-a-workflow.md)
       + [シグナルアクティビティのトリガー](dev/api/triggering-a-signal-activity.md)
 + API ドキュメント {#api-documentation}
-  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign/campaign-api/home)
+  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + その他のリソース {#resources}
   + [Campaign テクニカルノート >](https://experienceleague.adobe.com/ja/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web ユーザーインターフェイスドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/campaign-web-home)

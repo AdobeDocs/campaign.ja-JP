@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 96%
+source-wordcount: '565'
+ht-degree: 90%
 ---
 # Campaign 分析レポートの基本を学ぶ {#gs-cube}
 
@@ -40,6 +40,11 @@ Adobe Campaign には、動的レポートを作成するための直感的な�
 データベースの調査および分析機能を拡張できると同時に、最終ユーザーがレポートやテーブルを設定しやすくなります。計算、測定および統計を処理するレポートやテーブルを作成する際に、既存の（完全に設定された）キューブを選択するだけです。
 
 キューブは、[配信レポート](delivery-reports.md)（配信トラッキング、クリック数、開封数など）を始めとする特定のビルトインのレポートの生成に使用されます。
+
+>[!NOTE]
+>
+>データトポロジ（FDAまたはFFDA）に応じて、キューブをSnowflakeに保存し、分析クエリのパフォーマンスを向上させることができます。 1つのキューブでは、ローカルデータベースとSnowflakeのデータを組み合わせることはできません。
+
 
 キューブが作成および設定されると、レポートのクエリボックスや Web アプリケーションで使用されます。 キューブをピボットテーブル内で使用して操作できます。
 

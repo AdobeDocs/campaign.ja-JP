@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 89%
+source-wordcount: '183'
+ht-degree: 85%
 ---
 # カスタムレポートを作成するための主な手順{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ Campaign データベース内のデータに関する統計情報を生成す�
 
 >[!NOTE]
 >
->カスタムレポートは、上級ユーザーに制限されています。 詳細な作成および設定手順については、Adobe Campaign Classic v7 ドキュメントを参照してください。
+>カスタムレポートは、上級ユーザーに制限されています。 詳細な作成手順と設定手順については、次のページを参照してください。
 
 データに関する分析レポートを作成、パブリッシュ、配信するには、次の手順に従います。
 
-1. 新しい配信レポートを作成します。[新しいレポートの作成](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=ja){target="_blank"}を参照してください。
-1. 分析するデータの収集：[分析するデータの収集](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=ja){target="_blank"}および[&#x200B; コンテキストの使用](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=ja){target="_blank"}、
-1. レポートの内容と共に、アクティビティとそれらのコンテナを定義します。[テーブルの作成](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=ja){target="_blank"}、[グラフの作成](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=ja){target="_blank"}および[要素のレイアウト](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=ja){target="_blank"}を参照してください。
-1. 表示オプションを設定します。表示タイプ、共有レポート：[条件付きコンテンツの定義](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=ja){target="_blank"}および[&#x200B; レポートへのアクセスの設定](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=ja){target="_blank"}、
-1. レポートを公開します（公開ウィザードを使用）。[レポートの公開](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=jal#publishing-the-report){target="_blank"}を参照してください。
-1. レポートの変換（エクスポート、履歴、ブラウザーでの表示など）を行います。[レポートに対するアクション](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=ja){target="_blank"}を参照してください。
+1. 新しい配信レポートを作成します。[新しいレポートの作成](creating-a-new-report.md)を参照してください。
+1. 分析するデータの収集：[分析するデータの収集](collecting-data-to-analyze.md)および[ コンテキストの使用](using-the-context.md)、
+1. レポートの内容と共に、アクティビティとそれらのコンテナを定義します。[テーブルの作成](creating-a-table.md)、[グラフの作成](creating-a-chart.md)および[要素のレイアウト](element-layout.md)を参照してください。
+1. 表示オプション（表示タイプ、共有レポートなど）を設定します。[レポートの表示コンテキスト](configuring-access-to-the-report.md#report-display-context)、[条件付きコンテンツの定義](defining-a-conditional-content.md)および[レポートへのアクセスの設定](configuring-access-to-the-report.md)を参照してください。
+1. レポートを公開します（公開ウィザードを使用）。[レポートの公開](configuring-access-to-the-report.md#publishing-the-report)を参照してください。
+1. レポートの変換（エクスポート、履歴、ブラウザーでの表示など）を行います。[レポートに対するアクション](actions-on-reports.md)を参照してください。

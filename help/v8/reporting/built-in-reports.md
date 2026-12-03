@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1192'
-ht-degree: 90%
+source-wordcount: '1326'
+ht-degree: 78%
 ---
 # Adobe Campaign のビルトインのレポート {#ootb-reports}
 
@@ -48,7 +48,7 @@ ht-degree: 90%
 
 主なレポートのリストはホームページで使用でき、配信データにすばやくアクセスできます。 このリストは、ニーズに合わせて変更可能です。 また、「**[!UICONTROL レポート]**」タブに独自のレポートを追加する方法についても説明します。
 
-これらのカスタム設定について詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=ja){target="_blank"}を参照してください。
+これらのカスタム設定について詳しくは、[ レポートへのアクセスを設定する](configuring-access-to-the-report.md)を参照してください。 編集中のレポートに対するその他の考えられるアクションについては、[ レポートに対するアクション ](actions-on-reports.md)で詳しく説明しています。
 
 
 ## ビルトインレポートへのアクセス {#access-ootb-reports}
@@ -57,7 +57,7 @@ Campaign のビルトインレポートにアクセスするには次の手順�
 
 1. Adobe Campaign インターフェイスの「**[!UICONTROL レポート]**」タブを選択します。
 
-   キャンペーンホームで「![&#x200B; レポート」タブが強調表示され、組み込みレポートのグローバルレポートリストが表示されます。](assets/reporting-access-from-home.png)
+   キャンペーンホームで「![ レポート」タブが強調表示され、組み込みレポートのグローバルレポートリストが表示されます。](assets/reporting-access-from-home.png)
 
 1. 検索フィールドを使用して、表示されるレポートをフィルターします。
 
@@ -67,7 +67,7 @@ Campaign のビルトインレポートにアクセスするには次の手順�
 
 1. 画面上部の&#x200B;**[!UICONTROL 戻る]** リンクをクリックして、レポートのリストに戻ります。
 
-   ![&#x200B; レポートのリストに戻るには、「戻る」ボタンが右上に強調表示されたコスト分析レポートを使用します。](assets/back-button.png)
+   ![ レポートのリストに戻るには、「戻る」ボタンが右上に強調表示されたコスト分析レポートを使用します。](assets/back-button.png)
 
 キャンペーンや配信に特有のレポートには、それぞれのダッシュボードからアクセスできます。
 
@@ -75,14 +75,21 @@ Campaign のビルトインレポートにアクセスするには次の手順�
 
 次に示すように、リスト、サービス、オファーなどについて、原則は同じです。
 
-![&#x200B; レポート リンクがハイライト表示されたリスト ダッシュボードで、リスト レポートにアクセスできます。](assets/reporting-on-offer.png)
+![ レポート リンクがハイライト表示されたリスト ダッシュボードで、リスト レポートにアクセスできます。](assets/reporting-on-offer.png)
 
+
+## データの鮮度とメール配信率 {#data-freshness}
+
+配信レポートは、配信ログとカウンターに基づいています。カウンターは同時に更新されません。
+
+* 配信ログは、ミッドソーシングインスタンスから1時間ごとにマーケティングインスタンスにコピーされ、カウンターは10分ごとに更新されます。 したがって、レポートに表示されるデータは、ソースに応じて少し遅れる可能性があります。
+* 電子メールのフィードバックが[電子メールフィードバックサービス（EFS） ](../send/send.md#email-feedback-service)によって処理される場合、電子メール配信の&#x200B;**[!UICONTROL 成功率]**&#x200B;は0%で始まり、最初は非表示にすることができます。 メールサービスプロバイダーがメッセージのステータスを報告するにつれて増加します。 ハードバウンスでは、レートがすぐに変更されません（ログは&#x200B;**失敗**）、一時的なバウンスでも変更されず、再試行が成功すると、レートが増加します（ログは&#x200B;**送信済み**）。
 
 ## 配信に関するレポート {#reports-on-deliveries}
 
 次の表に、Adobe Campaign によって提供されるビルトインレポートを示します。
 
-これらのレポートの内容について詳しくは、[Adobe Campaign ビルトイン配信レポート &#x200B;](delivery-reports.md)を参照してください。
+これらのレポートの内容について詳しくは、[Adobe Campaign ビルトイン配信レポート ](delivery-reports.md)を参照してください。
 
 <table> 
  <tbody> 
