@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1280'
 ht-degree: 85%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 85%
   + [バージョンとアップグレード](start/upgrades.md)
   + [最新リリース](start/release-notes.md)
   + 以前のリリース {#previous-rn}
+    + [2026](start/release-notes-2026.md)
     + [2025](start/release-notes-2025.md)
     + [2024](start/release-notes-2024.md)
     + {hide-from-toc}[2023](start/release-notes-2023.md)
