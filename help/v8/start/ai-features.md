@@ -84,10 +84,10 @@ Coworkerは、Campaign Web ユーザーインターフェイスからAdobe Campa
 * **Campaign Webで直接：** Campaign Webの上部バーにある&#x200B;**[!UICONTROL 同僚に質問]** アイコンをクリックします。 Coworkerはインターフェイスの右側にあるパネルで開くので、作業中のページを離れることなく質問することができます。
 * **Coworker アプリケーションで：** Adobe CX Enterpriseの&#x200B;**[!UICONTROL クイックアクセス]** セクションまたはアプリケーションメニューからCoworkerを開きます。 「同僚」は、会話の履歴、アーティファクト、カスタマイズが表示された、ページ全体のエクスペリエンスとして開きます。
 
-どちらのオプションでも、同じCampaign v8 スキルにアクセスできます。 詳しい手順、スクリーンショット、2つのオプションの比較については、[Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}でのAIの操作を参照してください。
+どちらのオプションでも、同じCampaign v8 スキルにアクセスできます。 詳しい手順、スクリーンショット、2つのオプションの比較については、[Campaign Web](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}でのAIの操作を参照してください。
 
 ## 詳細情報 {#learn-more}
 
-* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
+* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features){target="_blank"} — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
 * [Coworker Chatの使用例：Campaign v8](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign v8 スキル、その背後にあるツール、サンプルプロンプト。
 * [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
