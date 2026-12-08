@@ -67,7 +67,7 @@ Microsoft Dynamics データを Adobe Campaign にインポートするには、
 
 データを CRM 経由で Adobe Campaign にインポートするには、次のタイプのワークフローを作成する必要があります。
 
-![&#x200B; ユーザーCRM コネクタを使用したワークフローの読み込み、フォルダーの選択、ユーザーの更新、最後のユーザー更新アクティビティの保存](assets/crm-wf-import.png)
+![Users CRM Connector、Select フォルダー、User updateを使用してワークフローを読み込み、最後のUser update アクティビティを保存](assets/crm-wf-import.png)
 
 1. 「**[!UICONTROL CRM からインポート]**」操作を選択します。
 1. 「**[!UICONTROL リモートオブジェクト]**」ドロップダウンリストから、インポートするオブジェクトを選択します。 このオブジェクトは、コネクタの設定時に Adobe Campaign で作成されたテーブルのいずれかと一致します。

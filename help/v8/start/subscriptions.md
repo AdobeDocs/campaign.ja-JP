@@ -40,7 +40,7 @@ Adobe Campaign を使用すると、ニュースレターなどの情報サー�
 
 * 受信者のプロファイルにサービスを手動で追加するには、プロファイルの「**[!UICONTROL 購読]**」タブから「 **[!UICONTROL 追加]**」をクリックし、該当する情報サービスを選択します。
 
-  「サービスを選択」ダイアログが追加![&#128279;](assets/subscribe-to-a-service.png)から開いた受信者プロファイルの「購読」タブ
+  Selectを含む受信者プロファイルの「![購読」タブ。サービスダイアログはAdd](assets/subscribe-to-a-service.png)から開きます。
 
   詳細については、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=ja#deliveries-tab){target="_blank"}を参照してください
 
@@ -59,7 +59,7 @@ Adobe Campaign を使用すると、ニュースレターなどの情報サー�
 
   詳細については、[読み込みアシスタントと書き出しアシスタントを使用する](import.md#step-5---additional-step-when-importing-recipients)を参照してください。
 
-* 受信者をサービスに購読登録できる Web フォームを使用します。
+* 受信者をサービスに購読登録できる ｗeb フォームを使用します。
 
   ![&#x200B; ニュースレター購読web アプリケーションのワークフロー：プリロード、購読、ストレージおよび終了](assets/opt-in-webapp.png)
 
