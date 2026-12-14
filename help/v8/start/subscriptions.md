@@ -25,22 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '564'
-ht-degree: 76%
+source-wordcount: '528'
+ht-degree: 75%
 ---
 # 購読と購読解除の管理 {#optin-optout}
 
 Adobe Campaign を使用すると、ニュースレターなどの情報サービスの作成と監視を行い、これらのサービスの購読／購読解除を管理できます。 複数のサービスを並行して定義できます。例えば、web サイトの特定の商品カテゴリ、テーマまたは分野に関する専門家向けのニュースレター、様々なタイプのアラートメッセージやリアルタイム通知の購読などです。
 
-情報サービスの作成、ニュースレターの送信、オプトインとオプトアウトの管理の方法については、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=ja){target="_blank"}を参照してください。
+[このセクション &#x200B;](../delivery/managing-subscriptions.md)で、情報サービスの作成、ニュースレターの送信、オプトインとオプトアウトの管理方法について説明します
 
 プロファイルをサービスに購読（オプトイン）するには、次のオプションを使用できます。
 
 * 受信者のプロファイルにサービスを手動で追加するには、プロファイルの「**[!UICONTROL 購読]**」タブから「 **[!UICONTROL 追加]**」をクリックし、該当する情報サービスを選択します。
 
-  Selectを含む受信者プロファイルの「![購読」タブ。サービスダイアログはAdd](assets/subscribe-to-a-service.png)から開きます。
+  「サービスを選択」ダイアログが追加![&#128279;](assets/subscribe-to-a-service.png)から開いた受信者プロファイルの「購読」タブ
 
   詳細については、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=ja#deliveries-tab){target="_blank"}を参照してください
 
@@ -89,7 +89,7 @@ Adobe Campaign を使用すると、ニュースレターなどの情報サー�
 * 情報サービスの期限を指定します。有効期間が終了すると、受信者は自動的に購読解除されます。 この期間は、サービスプロパティの「編集」タブで指定します。 期間は日数で表します。
 * 母集団の購読解除ワークフローを設定します。
 
-詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=ja#unsubscribing-a-recipient-from-a-service){target="_blank"}を参照してください。
+詳細については、[この節](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service)を参照してください。
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Adobe Campaign を使用すると、ニュースレターなどの情報サー�
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=ja#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->

@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3245'
+source-wordcount: '3231'
 ht-degree: 74%
 ---
 # web フォームへのフィールドの追加{#adding-fields-to-a-web-form}
@@ -163,7 +163,7 @@ Web フォームのフィールドは、ユーザーによる情報の入力と�
 
 リンクされたテーブルにデータが格納されている場合、リストに候補として提示される値が保存されたフィールドを選択できます。 例えば、国のテーブルを選択する場合、「**[!UICONTROL データベースから取得した値のリストを初期化]**」をクリックして、目的のフィールドを選択します。
 
-![Web アプリケーションダイアログで、国テーブルからラベル フィールドを選択し、式を選択ダイアログ &#x200B;](assets/s_ncs_admin_survey_preload_values.png)を表示します
+![国テーブルからラベル フィールドを選択するためのWeb アプリケーション ダイアログ。Selectと式ダイアログ &#x200B;](assets/s_ncs_admin_survey_preload_values.png)
 
 次に、「**[!UICONTROL 読み込み]**」リンクをクリックして値を取得します。
 
@@ -332,11 +332,11 @@ Web フォームのフィールドは、ユーザーによる情報の入力と�
 
 >[!NOTE]
 >
->情報サービスについて詳しくは、[このページ](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}を参照してください。
+>情報サービスについて詳しくは、[このページ](../../delivery/managing-subscriptions.md)を参照してください。
 
 ユーザーは、関連するオプションをチェックして、サービスを購読します。
 
-![&#x200B; ニュースレターのチェックボックスと「検証」ボタンが表示されたプロフィールのレンダリングとニュースレターフォームの選択](assets/s_ncs_admin_survey_subscribe.png)
+![&#x200B; ニュースレターのチェックボックスと「検証」ボタンが付いたプロフィールとSelect ニュースレターのフォームをレンダリングしました](assets/s_ncs_admin_survey_subscribe.png)
 
 >[!CAUTION]
 >

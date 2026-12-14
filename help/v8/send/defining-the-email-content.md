@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '2585'
+source-wordcount: '2570'
 ht-degree: 76%
 ---
 # メールコンテンツの定義 {#defining-the-email-content}
@@ -155,7 +155,7 @@ Adobe Campaignでは、特定の条件で動的な電子メールを送信でき
 
 >[!NOTE]
 >
->Adobe Campaign のコンテンツ管理について詳しくは、[Campaign Classic ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/content-management/about-content-management.html?lang=ja)を参照してください。
+>Adobe Campaign のコンテンツ管理について詳しくは、[この節](../delivery/about-content-management.md)を参照してください。
 
 ## 顔文字の挿入 {#inserting-emoticons}
 

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1094'
+source-wordcount: '1078'
 ht-degree: 3%
 ---
 # フォームの編集{#editing-forms}
@@ -76,7 +76,7 @@ Formsは`xtk:form` タイプのエンティティです。 入力フォーム構
 
 * コンテンツ管理
 
-  コンテンツ管理にこのフォームタイプを使用します。 この[&#x200B; ユースケース &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}を参照してください。
+  コンテンツ管理にこのフォームタイプを使用します。 この[&#x200B; ユースケース &#x200B;](../delivery/use-case-creating-content-management.md)を参照してください。
 
   ![](assets/d_ncs_content_form13.png)
 

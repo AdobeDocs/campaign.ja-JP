@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 85%
+source-wordcount: '1386'
+ht-degree: 86%
 ---
 
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 85%
     + [パーソナライズされたクーポン](send/personalized-coupons.md)
     + [パーソナライズされた PDF ドキュメントの生成](send/generating-personalized-pdf-documents.md)
     + [顔文字リストのカスタマイズ](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[前処理命令](delivery/pre-processing-instructions.md)
+  + シードアドレスを使用 {#using-seed-addresses}
+    + [ユースケース：基準に基づいたシードアドレスの選択](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [ユースケース：フィールド置換の設定](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B テスト {#a-b-testing}
+    + [A/B テストの基本を学ぶ](delivery/get-started-a-b-testing.md)
+    + [A/B テストの設定](delivery/configuring-a-b-testing.md)
+    + ユースケース {#use-case}
+      + [このユースケースについて](delivery/a-b-testing-use-case.md)
+      + [ターゲティングワークフローの作成](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [母集団サンプルの設定](delivery/a-b-testing-uc-population-samples.md)
+      + [配信テンプレートの作成](delivery/a-b-testing-uc-delivery-templates.md)
+      + [配信の設定](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [スクリプトの作成](delivery/a-b-testing-uc-script.md)
+      + [最終配信の定義](delivery/a-b-testing-uc-final-delivery.md)
+      + [ワークフローの開始](delivery/a-b-testing-uc-start-workflow.md)
+      + [結果の分析](delivery/a-b-testing-uc-analyzing.md)
   + 配信の検証と送信 {#validate}
     + [プレビューと配達確認](send/preview-and-proof.md)
     + [配信分析](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 85%
       + [イベントの収集と処理](send/event-processing.md)
       + [イベントの説明について](send/event-description.md)
       + [メッセージの送信と監視](send/delivery-execution.md)
+  + サービスと購読 {#subscriptions-and-referrals}
+    + [購読の管理](delivery/managing-subscriptions.md)
+    + [バイラルおよびソーシャルマーケティング](delivery/viral-and-social-marketing.md)
+  + コンテンツ管理モジュール {#content-management}
+    + [コンテンツ管理について](delivery/about-content-management.md)
+    + [コンテンツマネージャーのリソースと原則](delivery/content-manager-resources-and-principles.md)
+    + [ユースケース：コンテンツ管理の作成](delivery/use-case-creating-content-management.md)
+    + [データスキーマ](delivery/data-schemas.md)
+    + [入力フォーム](delivery/input-forms.md)
+    + [フォーマット設定](delivery/formatting.md)
+    + [公開テンプレート](delivery/publication-templates.md)
+    + [コンテンツテンプレートの使用](delivery/using-a-content-template.md)
+    + [コンテンツのエンリッチメント](delivery/enriching-content.md)
+    + [ワークフローによる自動化](delivery/automating-via-workflows.md)
 + プロファイルとオーディエンス {#audience}
   + [プロファイルとオーディエンスの基本を学ぶ](audiences/gs-audiences.md)
   + [オーディエンスの操作](start/audiences.md)

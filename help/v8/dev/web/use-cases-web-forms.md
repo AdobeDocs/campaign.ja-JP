@@ -25,10 +25,10 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1486'
-ht-degree: 61%
+source-wordcount: '1470'
+ht-degree: 62%
 ---
 # ユースケース：web フォーム{#use-cases-web-forms}
 
@@ -45,7 +45,7 @@ ht-degree: 61%
 
 ### 手順 1 - 情報サービスの作成 {#step-1---creating-information-services}
 
-1. 受信者に提供されるニュースレター購読サービスを作成します。 ニュースレターの作成方法について詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}を参照してください。
+1. 受信者に提供されるニュースレター購読サービスを作成します。 ニュースレターの作成方法について詳しくは、[この節](../../delivery/managing-subscriptions.md)を参照してください。
 
    ラベル、内部名、電子メールの種類、およびモード ニュースレターフィールドを含む週次ニュースレターサービスの![&#x200B; サービスダイアログ。](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 
@@ -61,7 +61,7 @@ ht-degree: 61%
 1. 購読確認メッセージを送信するための配信テンプレートを作成します。
 1. 「**[!UICONTROL メールパラメーター]**」の「**[!UICONTROL 宛先]**」ボタンをクリックして、受信者ではなく、購読ターゲットマッピングに配信テンプレートを関連付けます。
 
-   ![&#x200B; サブスクリプション （nms:subscription）のターゲットマッピングが選択された配信テンプレートのターゲットダイアログを選択します。](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
+   サブスクリプション （nms:subscription）のターゲット マッピングが選択された配信テンプレートの![Select ターゲット ダイアログ。](assets/s_ncs_admin_survey_double-opt-in_sample_1d.png)
 
 1. この配信の受信者は、承認を確認していないので、まだデータベースでブロックリストに登録されています。 このコミュニケーションを受け取るには、このテンプレートに基づいて配信を認証し、このテンプレートで受信者をターゲットにする必要があります。
 
@@ -207,7 +207,7 @@ Web フォームのワークフローには、次のアクティビティが含�
 
 次の例では、ユーザーは自動車のタイプを選択するよう求められます。 選択したタイプに応じて、利用可能な自動車のカテゴリを表示できます。 つまり、ユーザーの選択によって、右側に表示される項目が変わることを意味します。
 
-![車の種類ドロップダウンリストが「選択」に設定された車の選択ページ。](assets/s_ncs_admin_survey_condition_sample0.png)
+![車の種類ドロップダウンリストがSelectに設定された車の選択ページ。](assets/s_ncs_admin_survey_condition_sample0.png)
 
 * ユーザーが「自家用車」を選択すると、「コンパクト」から「ミニバン」の選択肢が提供されます。
 
@@ -219,7 +219,7 @@ Web フォームのワークフローには、次のアクティビティが含�
 
 この例では、車両のタイプはデータベースに格納されていません。 ドロップダウンリストは次のように設定されます。
 
-![Select、Personal car、Moving truckの値を持つ車のコンボボックスのプロパティのタイプ。](assets/s_ncs_admin_survey_condition_config1.png)
+![Select、Personal car、Moving truckの値を持つ車のコンボボックスのプロパティの種類。](assets/s_ncs_admin_survey_condition_config1.png)
 
 この情報は、ローカル変数に格納されます。
 

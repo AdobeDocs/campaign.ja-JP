@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '421'
-ht-degree: 81%
+source-wordcount: '417'
+ht-degree: 82%
 ---
 # web アプリケーションの新規作成{#creating-a-new-web-application}
 
@@ -73,7 +73,7 @@ ht-degree: 81%
 
 1. Facebook アプリケーション
 
-   **Social Marketing** オプションを使用すると、Adobe Campaign で Facebook アプリケーションの個人用コンテンツを公開できます。 詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/integrating-with-social-media/about-social-marketing){target="_blank"}を参照してください。
+   **Social Marketing** オプションを使用すると、Adobe Campaign で Facebook アプリケーションの個人用コンテンツを公開できます。 詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}を参照してください。
 
    >[!CAUTION]
    >

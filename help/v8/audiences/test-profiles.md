@@ -42,10 +42,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1027'
-ht-degree: 84%
+source-wordcount: '964'
+ht-degree: 86%
 ---
 # テストプロファイルの作成と管理 {#create-test-profiles}
 
@@ -55,7 +55,7 @@ ht-degree: 84%
 
 シードアドレスには次のメリットがあります。
 
-* フィールドを受信者プロファイルから取得したデータでランダムに置換する：これにより、例えば「シードアドレス」セクションにメールアドレスのみを入力し、プロファイルから他のフィールドにCampaignが自動的に入力できるようになります。 詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}を参照してください。
+* フィールドを受信者プロファイルから取得したデータでランダムに置換する：これにより、例えば「シードアドレス」セクションにメールアドレスのみを入力し、プロファイルから他のフィールドにCampaignが自動的に入力できるようになります。 詳細については、[この節](../delivery/use-case-selecting-seed-addresses-on-criteria.md)を参照してください。
 * データ管理機能を利用するワークフローを使用する場合、配信で処理される追加のデータをシードアドレスのレベルで入力し、値を強制できます。これにより、ランダムな値による置換を回避します。
 * シードアドレスは、**[!UICONTROL クリック数]**、**[!UICONTROL 開封数]**、**[!UICONTROL 購読解除]**&#x200B;の配信統計に関するレポートからは自動的に除外されます。
 
@@ -65,7 +65,7 @@ ht-degree: 84%
 >
 >シードアドレスは、受信者テーブルではなく、別のテーブルに作成されます。 新しいデータで受信者テーブルを拡張する場合、シードアドレステーブルも同じデータで拡張する必要があります。 それ以外の場合、拡張フィールドはシードアドレスに考慮されません。
 >
->シードアドレステーブルの拡張方法の例については、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}を参照してください。
+>シードアドレステーブルの拡張方法の例については、[この節](../delivery/use-case-selecting-seed-addresses-on-criteria.md)を参照してください。
 
 ## シードアドレスを作成
 
@@ -120,7 +120,7 @@ Adobe Campaign では、シードアドレスのテンプレートも作成可�
 
 1. 挿入する制御アドレスを動的に選択する条件を作成する。 そのためには、**[!UICONTROL 動的条件を編集...]** リンクをクリックし、シードアドレスの選択パラメーターを入力します。 例えば、ある特定のフォルダーに格納されているすべてのシードアドレスや、組織の特定の部門に属しているシードアドレスを含めることができます。
 
-   この例について詳しくは、[Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}を参照してください。
+   その例を[このセクション &#x200B;](../delivery/use-case-selecting-seed-addresses-on-criteria.md)に示します。
 
 また、配信では、アドレスを抽出ファイルに挿入する際の方法をカスタマイズすることもできます。 デフォルトでは出力ファイルの並べ替え順に従って挿入されますが、ファイルの冒頭または末尾に挿入する指定や、メインターゲットの送信者中にランダムに挿入する指定が可能です。
 
