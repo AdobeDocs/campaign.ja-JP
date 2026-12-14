@@ -5,17 +5,17 @@ user-guide-description: Adobe Campaign v8（クライアントコンソール）
 title: Adobe Campaign v8 ドキュメント
 description: Campaign v8 ドキュメント
 breadcrumb-title: Campaign v8 ドキュメント
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 85%
+source-wordcount: '1386'
+ht-degree: 86%
 ---
 
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-v8}
 
 + [Campaign v8 ドキュメント](campaign-home.md)
 + リリースノート {#releases}
-  + {hide-from-toc}[早期リリースノート &#x200B;](start/e-release-notes.md)
+  + {hide-from-toc}[早期リリースノート ](start/e-release-notes.md)
   + [バージョンとアップグレード](start/upgrades.md)
   + [最新リリース](start/release-notes.md)
   + 以前のリリース {#previous-rn}
@@ -39,7 +39,7 @@ ht-degree: 85%
   + [Campaign Classic v7 から v8 へ](start/v7-to-v8.md)
   + [Campaign Standard から v8 へ](start/acs-to-v8.md)
   + [よくある質問](start/campaign-faq-comprehensive.md)
-  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス &#x200B;](start/cnil-pixel-tracking.md)
+  + {hide-from-toc}[電子メールトラッキングピクセルとCNIL ガイダンス ](start/cnil-pixel-tracking.md)
 + メッセージ {#send}
   + [メッセージの基本を学ぶ](start/gs-message.md)
   + [最初の配信の作成](start/create-message.md)
@@ -93,6 +93,23 @@ ht-degree: 85%
     + [パーソナライズされたクーポン](send/personalized-coupons.md)
     + [パーソナライズされた PDF ドキュメントの生成](send/generating-personalized-pdf-documents.md)
     + [顔文字リストのカスタマイズ](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[前処理命令](delivery/pre-processing-instructions.md)
+  + シードアドレスを使用 {#using-seed-addresses}
+    + [ユースケース：基準に基づいたシードアドレスの選択](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [ユースケース：フィールド置換の設定](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B テスト {#a-b-testing}
+    + [A/B テストの基本を学ぶ](delivery/get-started-a-b-testing.md)
+    + [A/B テストの設定](delivery/configuring-a-b-testing.md)
+    + ユースケース {#use-case}
+      + [このユースケースについて](delivery/a-b-testing-use-case.md)
+      + [ターゲティングワークフローの作成](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [母集団サンプルの設定](delivery/a-b-testing-uc-population-samples.md)
+      + [配信テンプレートの作成](delivery/a-b-testing-uc-delivery-templates.md)
+      + [配信の設定](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [スクリプトの作成](delivery/a-b-testing-uc-script.md)
+      + [最終配信の定義](delivery/a-b-testing-uc-final-delivery.md)
+      + [ワークフローの開始](delivery/a-b-testing-uc-start-workflow.md)
+      + [結果の分析](delivery/a-b-testing-uc-analyzing.md)
   + 配信の検証と送信 {#validate}
     + [プレビューと配達確認](send/preview-and-proof.md)
     + [配信分析](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 85%
       + [イベントの収集と処理](send/event-processing.md)
       + [イベントの説明について](send/event-description.md)
       + [メッセージの送信と監視](send/delivery-execution.md)
+  + サービスと購読 {#subscriptions-and-referrals}
+    + [購読の管理](delivery/managing-subscriptions.md)
+    + [バイラルおよびソーシャルマーケティング](delivery/viral-and-social-marketing.md)
+  + コンテンツ管理モジュール {#content-management}
+    + [コンテンツ管理について](delivery/about-content-management.md)
+    + [コンテンツマネージャーのリソースと原則](delivery/content-manager-resources-and-principles.md)
+    + [ユースケース：コンテンツ管理の作成](delivery/use-case-creating-content-management.md)
+    + [データスキーマ](delivery/data-schemas.md)
+    + [入力フォーム](delivery/input-forms.md)
+    + [フォーマット設定](delivery/formatting.md)
+    + [公開テンプレート](delivery/publication-templates.md)
+    + [コンテンツテンプレートの使用](delivery/using-a-content-template.md)
+    + [コンテンツのエンリッチメント](delivery/enriching-content.md)
+    + [ワークフローによる自動化](delivery/automating-via-workflows.md)
 + プロファイルとオーディエンス {#audience}
   + [プロファイルとオーディエンスの基本を学ぶ](audiences/gs-audiences.md)
   + [オーディエンスの操作](start/audiences.md)
@@ -133,7 +164,7 @@ ht-degree: 85%
     + [アドビへのリクエストの送信](integrations/submitting-request-to-adobe.md)
     + [共有オーディエンス統合の設定](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
     + [オーディエンスのインポートとエクスポート](integrations/importing-and-exporting-audiences.md)
-    + {hide-from-toc}[&#x200B; オーディエンス共有のトラブルシューティング &#x200B;](integrations/integrations-troubleshooting.md)
+    + {hide-from-toc}[ オーディエンス共有のトラブルシューティング ](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[ベストプラクティス](audiences/audiences-best-practices.md)
   + [購読を管理](start/subscriptions.md)
 + ランディングページとフォーム {#content}
@@ -288,7 +319,7 @@ ht-degree: 85%
   + [カスタム実装用のイベントの設定](integrations/events.md)
   + [パイプラインの監視](integrations/pipeline-monitoring.md)
   + [パイプラインのトラブルシューティング](integrations/pipeline-troubleshooting.md)
-  + {hide-from-toc}[&#x200B; パイプラインオプション NmsPipeline_Config](integrations/nmspipeline-config.md)
+  + {hide-from-toc}[ パイプラインオプション NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign と X（Twitter）の統合](connect/ac-tw.md)
   + [Campaign と外部データベースの統合](connect/fda.md)
@@ -310,8 +341,8 @@ ht-degree: 85%
 + アーキテクチャ {#architecture}
   + [グローバル原則](architecture/general-architecture.md)
   + [アーキテクチャモデル](architecture/architecture.md)
-  + {hide-from-toc}[&#x200B; ビルトインパッケージ &#x200B;](architecture/built-in-packages.md)
-  + {hide-from-toc}[&#x200B; キャンペーンオプション &#x200B;](architecture/campaign-options.md)
+  + {hide-from-toc}[ ビルトインパッケージ ](architecture/built-in-packages.md)
+  + {hide-from-toc}[ キャンペーンオプション ](architecture/campaign-options.md)
   + [Campaign FDA デプロイメント](architecture/fda-deployment.md)
   + エンタープライズ（FFDA）デプロイメント {#ffda}
     + [Campaign FFDA とは](architecture/enterprise-deployment.md)
@@ -329,7 +360,7 @@ ht-degree: 85%
     + [フォルダーとビューの管理](audiences/folders-and-views.md)
     + [列挙の操作](config/enumerations.md)
     + [トランザクションメッセージの設定](config/transactional-msg-settings.md)
-    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ &#x200B;](config/push-config.md)
+    + {hide-from-toc}[Campaign SDKとアプリの統合 – 非推奨ページ ](config/push-config.md)
     + [外部アカウント](config/external-accounts.md)
 + 開発者向けリソース {#developer}
   + [Campaign データモデル](dev/datamodel.md)
@@ -357,7 +388,7 @@ ht-degree: 85%
     + [フォームを編集](configuration/editing-forms.md)
   + [データパッケージの使用](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[queryDefを使用してデータベースをクエリします](dev/query-api.md)
+  + {hide-from-toc}[queryDef](dev/query-api.md)を使用してデータベースをクエリします
   + REST API {#apis}
     + [REST APIの基本を学ぶ](dev/api/get-started-apis.md)
     + [推奨事項と制限事項](dev/api/limitations.md)
@@ -385,7 +416,7 @@ ht-degree: 85%
       + [ワークフローの制御](dev/api/controlling-a-workflow.md)
       + [シグナルアクティビティのトリガー](dev/api/triggering-a-signal-activity.md)
 + API ドキュメント {#api-documentation}
-  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign/campaign-api/home)
+  + [Campaign API ドキュメント >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + その他のリソース {#resources}
   + [Campaign テクニカルノート >](https://experienceleague.adobe.com/ja/docs/campaign/technotes-ac/technotes-home)
   + [Campaign Web ユーザーインターフェイスドキュメント >](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/campaign-web-home)
