@@ -88,6 +88,6 @@ Coworkerは、Campaign Web ユーザーインターフェイスからAdobe Campa
 
 ## 詳細情報 {#learn-more}
 
-* Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}の[Coworker — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
+* Campaign Web[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}のCoworker — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
 * [Coworker Chatの使用例：Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign v8 スキル、その背後にあるツール、サンプルプロンプト。
 * [同僚チャットの基本](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
