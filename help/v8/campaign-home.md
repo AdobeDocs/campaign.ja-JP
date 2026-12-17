@@ -36,7 +36,7 @@ ht-degree: 38%
 
 Adobe Campaign v8（クライアントコンソール）製品とドキュメントの最新の機能強化について説明します。 機能、改善点、修正点の包括的なリストについては、詳細な[リリースノート](start/release-notes.md)をご確認ください。 ドキュメントの最新の変更については、 [ドキュメントの更新ページ](start/documentation-updates.md)で随時ご確認ください。
 
-Campaign Classic v7 オンプレミスおよびハイブリッドデプロイメントについて詳しくは、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}を参照してください。
+Campaign Classic v7 オンプレミスおよびハイブリッドデプロイメントについて詳しくは、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/campaign-classic-home){target="_blank"}を参照してください。
 
 >[!BEGINTABS]
 
