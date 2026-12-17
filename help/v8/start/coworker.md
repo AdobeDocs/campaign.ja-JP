@@ -1,5 +1,5 @@
 ---
-title: AIを活用する
+title: Coworker
 description: Adobe CoworkerとCampaign MCP サーバーを使用して、Adobe Campaign v8 インスタンスを自然言語で探索、構築、モニターする方法について説明します
 feature: Overview
 role: User
@@ -39,12 +39,12 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 0%
+source-wordcount: '537'
+ht-degree: 1%
 ---
-# AIを活用する {#ai-features}
+# Coworker {#ai-features}
 
 >[!BEGINSHADEBOX]
 
@@ -84,10 +84,10 @@ Coworkerは、Campaign Web ユーザーインターフェイスからAdobe Campa
 * **Campaign Webで直接：** Campaign Webの上部バーにある&#x200B;**[!UICONTROL 同僚に質問]** アイコンをクリックします。 Coworkerはインターフェイスの右側にあるパネルで開くので、作業中のページを離れることなく質問することができます。
 * **Coworker アプリケーションで：** Adobe CX Enterpriseの&#x200B;**[!UICONTROL クイックアクセス]** セクションまたはアプリケーションメニューからCoworkerを開きます。 「同僚」は、会話の履歴、アーティファクト、カスタマイズが表示された、ページ全体のエクスペリエンスとして開きます。
 
-どちらのオプションでも、同じCampaign v8 スキルにアクセスできます。 詳しい手順、スクリーンショット、2つのオプションの比較については、[Campaign Web](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}でのAIの操作を参照してください。
+どちらのオプションでも、同じCampaign v8 スキルにアクセスできます。 詳しい手順、スクリーンショット、2つのオプションの比較については、「[Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker-access){target="_blank"} Coworker」を参照してください。
 
 ## 詳細情報 {#learn-more}
 
-* [Campaign WebでのAIの操作](https://experienceleague.adobe.com/ja/docs/campaign-web/v8/start/ai-features){target="_blank"} — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
+* Campaign Web[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"}のCoworker — Coworkerへのアクセス方法、詳細なスキル、推奨プロンプト、ガードレール、FAQ。
 * [Coworker Chatの使用例：Campaign v8](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} – すべてのCampaign v8 スキル、その背後にあるツール、サンプルプロンプト。
 * [同僚チャットの基本](https://experienceleague.adobe.com/ja/docs/coworker/content/chat/ui-guide){target="_blank"} – 同僚チャットにアクセスして移動する方法、および各エクスペリエンスが利用できる場所。
