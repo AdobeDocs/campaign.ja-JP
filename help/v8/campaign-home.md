@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Adobe Campaign v8（コンソール）ドキュメント {#campaign-documentation}
 
 ## 新機能
 
 Adobe Campaign v8（クライアントコンソール）製品とドキュメントの最新の機能強化について説明します。 機能、改善点、修正点の包括的なリストについては、詳細な[リリースノート](start/release-notes.md)をご確認ください。 ドキュメントの最新の変更については、 [ドキュメントの更新ページ](start/documentation-updates.md)で随時ご確認ください。
+
+Campaign Classic v7 オンプレミスおよびハイブリッドデプロイメントについて詳しくは、[Campaign Classic v7 ドキュメント ](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}を参照してください。
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ Adobe Campaign v8（クライアントコンソール）製品とドキュメン
 Adobe Campaign の最新バージョンが公開されました。 詳しくは、リリースノートを参照してください。
 
 [![画像](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>Campaign v8]の[!TAB 同僚
+
+Campaign v8で&#x200B;**Adobe Coworker**&#x200B;を使用できるようになりました。 日常的な言語で、キャンペーン、ワークフロー、配信の検索、ワークフローの構築と監視、配信の作成と更新、データモデルの調査などを、変更前にユーザー自身の承認を得て行うことができます。
+
+[![画像](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB 新しい Campaign web ユーザーインターフェイス]
@@ -132,5 +141,5 @@ Some important changes to the Android Firebase Cloud Messaging (FCM) service wil
 
 ## その他のリソース
 
-[Adobe Campaign v8製品説明](https://helpx.adobe.com/jp/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} - [Adobe Campaign Web ユーザーインターフェイスドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-web/v8/campaign-web-home.html?lang=ja){target="_blank"} - [&#x200B; チュートリアル &#x200B;](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/overview.html?lang=ja){target="_blank"} - [[!DNL Adobe Campaign] 自動化ガイド &#x200B;](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=ja){target="_blank"} - [Campaign v8](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=ja){target="_blank"}のCampaign コントロールパネル- [電子メールトラッキングピクセルとCNIL ガイダンス &#x200B;](../v8/start/cnil-pixel-tracking.md)
+[Adobe Campaign v8製品説明](https://helpx.adobe.com/jp/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} - [Adobe Campaign Web ユーザーインターフェイスドキュメント ](https://experienceleague.adobe.com/docs/campaign-web/v8/campaign-web-home.html?lang=ja){target="_blank"} - [ チュートリアル ](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/overview.html?lang=ja){target="_blank"} - [[!DNL Adobe Campaign] 自動化ガイド ](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=ja){target="_blank"} - [Campaign v8](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=ja){target="_blank"}のCampaign コントロールパネル- [電子メールトラッキングピクセルとCNIL ガイダンス ](../v8/start/cnil-pixel-tracking.md)
 
