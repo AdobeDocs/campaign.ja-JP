@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3532'
-ht-degree: 79%
+source-wordcount: '3566'
+ht-degree: 78%
 ---
 # 配信の失敗について {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ハードバウンスとソフトバウンスの区別、同期エラーと非同期エラーの読み取り、再試行の管理、失敗した配信のトラブルシューティングを行って、配信エラーの一般的な問題を診断および解決する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 バウンスは、配信の試行とエラーの結果、ISP からエラー通知が返されたものを表します。 バウンス処理は、リストの衛生状態の重要な部分です。 特定のメールが連続して複数回バウンスした後、このプロセスにより、抑制のフラグが設定されます。
 

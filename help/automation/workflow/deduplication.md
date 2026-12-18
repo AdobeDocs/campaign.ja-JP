@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1390'
-ht-degree: 83%
+source-wordcount: '1428'
+ht-degree: 81%
 ---
 # 重複排除{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、インバウンドフローをユニオンアクティビティと統合する方法、重複を除外する重複排除メソッドを設定する方法、フィールドを単一のレコードに結合する方法を説明します。これにより、同じ受信者に配信を複数回送信しないようにします。
+
+>[!ENDSHADEBOX]
 
 重複排除は、インバウンドアクティビティの結果から重複を削除します。 重複排除は、メールアドレス、電話番号またはその他のフィールドに対して実行されます。
 

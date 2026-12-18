@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1953'
-ht-degree: 79%
+source-wordcount: '1985'
+ht-degree: 78%
 ---
 # キャンペーンのオーディエンスの選択 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** メッセージの配信後に受信者の動作を監視できるように、グループへの送信、キャンペーンワークフローでのオーディエンスの作成、およびコントロールグループの追加の方法を説明します。
+
+>[!ENDSHADEBOX]
 
 マーケティングキャンペーンでは、配信ごとに次の項目を定義できます。
 

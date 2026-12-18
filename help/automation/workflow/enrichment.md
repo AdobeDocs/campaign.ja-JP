@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1859'
-ht-degree: 76%
+source-wordcount: '1898'
+ht-degree: 75%
 ---
 # エンリッチメント{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** プロファイルリストに情報を追加し、既存のテーブルにリンクできるように、データの追加、リンクの作成、データ紐付けの設定、およびエンリッチメントアクティビティを使用したオファー提案の挿入の方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL エンリッチメント]**」アクティビティでは、プロファイルリストに情報を追加し、リンクを既存のテーブルに追加できます（新しい結合を作成）。 データベース内のプロファイルと紐付ける条件も定義できます。
 

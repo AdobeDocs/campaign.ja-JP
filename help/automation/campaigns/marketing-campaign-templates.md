@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1362'
-ht-degree: 68%
+source-wordcount: '1395'
+ht-degree: 66%
 ---
 # キャンペーンテンプレートの作成と設定 {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;このテンプレートに基づいて作成されたキャンペーンで必要な機能を有効にできるように、キャンペーンテンプレートの作成、モジュールの選択、テンプレートプロパティの入力の方法を説明します。
+
+>[!ENDSHADEBOX]
 
 すべてのマーケティングキャンペーンは、主な特性と機能を格納したテンプレートに基づいています。 Campaign には、キャンペーンを作成するためのビルトインテンプレートが用意されています。 このテンプレートでは、ドキュメント、シードアドレス、承認、配信の概要などのすべての機能が有効になっています。
 

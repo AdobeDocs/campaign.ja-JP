@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1123'
-ht-degree: 90%
+source-wordcount: '1156'
+ht-degree: 87%
 ---
 # タイポロジルールの適用{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、配信にタイポロジを適用する方法、ルールの適用フィールドを制限する方法、および計算頻度を調整して、データベースに負荷がかかる不要な日次の再計算を回避する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 配信へタイポロジを適用 {#apply-a-typology-to-a-delivery}
 

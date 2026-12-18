@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 94%
+source-wordcount: '578'
+ht-degree: 89%
 ---
 # インポートとエクスポートのベストプラクティス {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ワークフローテンプレート、フラットファイル形式、圧縮および差分モードの使用方法、および一貫性の管理方法を説明します。これにより、データベース内でデータの一貫性を維持し、一般的なエラーを回避できます。
+
+>[!ENDSHADEBOX]
 
 次に説明するいくつかのシンプルなルールに注意して従うと、データベース内のデータの一貫性を確保し、データベースの更新時またはデータのエクスポート時の一般的なエラーを避けるのに非常に有効です。
 

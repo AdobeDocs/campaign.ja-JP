@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 77%
+source-wordcount: '188'
+ht-degree: 63%
 ---
 # ジャンプ（開始点と終了点）{#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;開始点と終了点のジャンプを組み合わせて番号で識別する方法を説明します。これにより、複雑な図、特に交差するトランジションを持つ図の読みやすさを向上させることができます。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL ジャンプ]**」タイプのグラフィックオブジェクトは、特に、交差するトランジションを持つ複雑なダイアグラムを読みやすくするために使用されます。
 

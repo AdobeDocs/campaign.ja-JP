@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '893'
-ht-degree: 80%
+source-wordcount: '930'
+ht-degree: 77%
 ---
 # 日本の携帯電話向けのメールの送信 {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、受信者が正しく受信するメッセージを配信できるように、日本のモバイル メール形式を選択し、サイズと画像の制限に従い、デコ メールの診断、タイポロジルール、プルーフを使用してテストする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## 日本の携帯電話向けのメールフォーマット {#email-formats-for-japanese-mobiles}
 

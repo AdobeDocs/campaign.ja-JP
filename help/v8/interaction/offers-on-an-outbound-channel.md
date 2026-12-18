@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '851'
-ht-degree: 55%
+source-wordcount: '890'
+ht-degree: 52%
 ---
 # アウトバウンドチャネルのオファー{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オファーの提案をメール配信に挿入し、選択した受信者が受信するようにプレビューし、オファーごとの提案の詳細な内訳を確認できるようにオファーのシミュレーションを実行する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## メールによるオファー配信 {#email-offer-delivery}
 

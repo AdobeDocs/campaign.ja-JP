@@ -18,12 +18,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1035'
-ht-degree: 83%
+source-wordcount: '1071'
+ht-degree: 80%
 ---
 # ワークフローの作成 {#build-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ワークフローの作成、アクティビティの追加とリンク、コメントを使用したアクティビティの設定、ワークフローの重複を回避して、ワークフロー間でアクティビティをコピー&amp;ペーストすると発生する可能性のある競合やエラーを回避する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## 新しいワークフローの作成 {#create-a-new-workflow}
 
