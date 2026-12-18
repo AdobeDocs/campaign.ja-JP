@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 77%
+source-wordcount: '188'
+ht-degree: 63%
 ---
 # ジャンプ（開始点と終了点）{#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;開始点と終了点のジャンプを組み合わせて番号で識別する方法を説明します。これにより、複雑な図、特に交差するトランジションを持つ図の読みやすさを向上させることができます。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL ジャンプ]**」タイプのグラフィックオブジェクトは、特に、交差するトランジションを持つ複雑なダイアグラムを読みやすくするために使用されます。
 
@@ -42,6 +46,6 @@ ht-degree: 77%
 
 同じワークフロー内に、ジャンプする開始点と終了点を複数挿入できます。 各ポイントは、パラメーターに必ず入力される番号によって識別されます。
 
-![&#x200B; ラベル フィールドとジャンプ番号フィールドが1.](assets/s_user_segmentation_jump_in.png)に設定されたジャンプ（開始点）アクティビティ
+![ ラベル フィールドとジャンプ番号フィールドが1.](assets/s_user_segmentation_jump_in.png)に設定されたジャンプ（開始点）アクティビティ
 
 ダイアグラムの可読性を向上させるには、ジャンプに関連付けられた画像に、そのジャンプの番号が表示されるように変更します。 [アクティビティ画像の変更](change-activity-images.md)を参照してください。

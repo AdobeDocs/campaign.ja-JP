@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1304'
-ht-degree: 87%
+source-wordcount: '1336'
+ht-degree: 85%
 ---
 # 繰り返し発生するインポートワークフローの設定 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** データの読み込み、エンリッチメント、分割、重複排除、更新などのデータアクティビティを使用してワークフローテンプレートを設定し、同じ構造のファイルを定期的に読み込む方法を説明します。
+
+>[!ENDSHADEBOX]
 
 同じ構造のファイルを定期的にインポートする必要がある場合は、ワークフローテンプレートを使用することをお勧めします。
 
@@ -48,7 +52,7 @@ ht-degree: 87%
    * **[!UICONTROL 重複排除]**：データベースに挿入される前に、受信ファイルのデータを重複排除します。
    * **[!UICONTROL データを更新]**：データベースをインポートされたプロファイルで更新します。
 
-   ![&#x200B; テンプレートの読み込みワークフロー：データの読み込み（ファイル）、エンリッチメント、分割、重複排除、2つのデータ アクティビティの更新と終了](assets/import_template_example0.png)
+   ![ テンプレートの読み込みワークフロー：データの読み込み（ファイル）、エンリッチメント、分割、重複排除、2つのデータ アクティビティの更新と終了](assets/import_template_example0.png)
 
 1. 「**[!UICONTROL データ読み込み（ファイル）]**」アクティビティを設定：
 
@@ -63,14 +67,14 @@ ht-degree: 87%
 
      任意のオプションを使用できますが、それに応じてテンプレートを修正する必要があります。 例えば、「**[!UICONTROL トランジションで指定]**」を選択する場合、FTP／SFTP サーバーからインポートするファイルを取得する前に、「**[!UICONTROL ファイル転送]**」アクティビティを追加できます。 S3 または SFTP 接続を使用すると、アドビのリアルタイムカスタマーデータプラットフォーム（CDP）でセグメントデータを Adobe Campaign にインポートすることもできます。 詳しくは、[Adobe Experience Platform ドキュメント](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ja){target="_blank"}を参照してください。
 
-     ![&#x200B; サンプルファイルのプレビューを使用したデータ読み込み（ファイル）アクティビティと、選択したローカルマシンからファイルをアップロードする](assets/import_template_example1.png)
+     ![ サンプルファイルのプレビューを使用したデータ読み込み（ファイル）アクティビティと、選択したローカルマシンからファイルをアップロードする](assets/import_template_example1.png)
 
 1. 「**[!UICONTROL エンリッチメント]**」アクティビティを設定します。 ここでのこのアクティビティの目的は、受信データを識別することです。
 
    * 「**[!UICONTROL エンリッチメント]**」タブで、「**[!UICONTROL データを追加]**」を選択し、インポートされたデータと受信者ターゲティングディメンションの間のリンクを定義します。 この例では、結合条件の作成に **CRM ID** カスタムフィールドが使用されています。 一意のレコードを識別できる限り、必要なフィールドまたはフィールドの組み合わせを使用します。
    * 「**[!UICONTROL 紐付け]**」タブで、「**[!UICONTROL 作業データからドキュメントを識別]**」オプションを未チェックのままにします。
 
-   ![&#x200B; リンク定義画面を使用したエンリッチメントアクティビティ：ターゲットが存在しない可能性のあるリンク、受信者（nms） スキーマ。](assets/import_template_example2.png)
+   ![ リンク定義画面を使用したエンリッチメントアクティビティ：ターゲットが存在しない可能性のあるリンク、受信者（nms） スキーマ。](assets/import_template_example2.png)
 
 1. 「**[!UICONTROL 分割]**」アクティビティを設定して、あるトランジションで紐付けされた受信者を取得し、2 番目のトランジションで紐付けされていないが十分なデータを持っている受信者を取得します。
 
@@ -84,7 +88,7 @@ ht-degree: 87%
 
    * 「**[!UICONTROL サブセット]**」タブの最初のサブセットで、インバウンド母集団のフィルタリング条件を追加して、受信者プライマリキーが 0 に等しくないレコードのみを選択します。 この方法では、データベースの受信者に紐付けされたファイルのデータがそのサブセットで選択されます。
 
-     ![&#x200B; サブセットのプライマリキーを0に分割し、フィルター「Query: primary key of recipients not equal to 0.](assets/import_template_example3.png)
+     ![ サブセットのプライマリキーを0に分割し、フィルター「Query: primary key of recipients not equal to 0.](assets/import_template_example3.png)
 
    * データベースに挿入される十分なデータを持つ紐付けられていないレコードを選択する 2 番目のサブセットを追加します （例：メールアドレス、姓名）。
 

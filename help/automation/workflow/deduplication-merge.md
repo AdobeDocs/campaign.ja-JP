@@ -23,20 +23,24 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '765'
-ht-degree: 78%
+source-wordcount: '805'
+ht-degree: 74%
 ---
 # 重複排除アクティビティの結合機能の使用 {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;結合機能をアクティブ化する方法、結合するフィールドのルールを設定する方法、結合されたレコードを確認する方法を説明します。これにより、1つの結果データレコードに結合するフィールドのグループを定義できます。
+
+>[!ENDSHADEBOX]
 
 ## このユースケースについて {#about-this-use-case}
 
 このユースケースでは、「**[!UICONTROL 重複排除]**」アクティビティで&#x200B;**[!UICONTROL 結合]**&#x200B;機能を使用する方法を説明します。
 
-この機能について詳しくは、[&#x200B; フィールドを単一のデータレコードに結合](deduplication.md#merging-fields-into-single-record)を参照してください。
+この機能について詳しくは、[ フィールドを単一のデータレコードに結合](deduplication.md#merging-fields-into-single-record)を参照してください。
 
 **[!UICONTROL 重複排除 - 重複]**&#x200B;アクティビティは、データセットから重複行を削除するために使用します。 この使用例では、次のデータがメールフィールドに基づいて複製されます。
 
@@ -61,7 +65,7 @@ ht-degree: 78%
 
 1. 「**[!UICONTROL 詳細設定パラメーター]**」リンクをクリックし、「**[!UICONTROL レコードを結合]**」および「**[!UICONTROL 複数レコードの結合条件を使用]**」オプションを有効にします。
 
-   ![&#x200B; レコードを結合し、複数のレコード結合条件オプションを使用する重複排除パラメーターダイアログがチェックされました。](assets/uc_merge_advanced_parameters.png)
+   ![ レコードを結合し、複数のレコード結合条件オプションを使用する重複排除パラメーターダイアログがチェックされました。](assets/uc_merge_advanced_parameters.png)
 
 1. 「**[!UICONTROL 結合]**」タブが&#x200B;**[!UICONTROL 重複排除 - 重複]**&#x200B;設定画面に追加されます。 このタブを使用して、重複排除 - 重複の実行時に結合するデータを指定します。
 
@@ -102,7 +106,7 @@ ht-degree: 78%
 
    ![結合されたグループの名前、モバイル、および電話とそのエイリアスおよびenabled-if条件を一覧表示する結合タブ。](assets/dedup8.png)
 
-   ![&#x200B; モバイルノード、名前ノード、電話ノードを使用した重複排除の生成されたデータ構造を示す「スキーマ」タブ。](assets/dedup9.png)
+   ![ モバイルノード、名前ノード、電話ノードを使用した重複排除の生成されたデータ構造を示す「スキーマ」タブ。](assets/dedup9.png)
 
 ## 結果 {#results}
 

@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: e3de776affbaac06f235dce8e03e6bdabbcfcd8a
 workflow-type: tm+mt
-source-wordcount: '1123'
-ht-degree: 90%
+source-wordcount: '1156'
+ht-degree: 87%
 ---
 # タイポロジルールの適用{#applying-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、配信にタイポロジを適用する方法、ルールの適用フィールドを制限する方法、および計算頻度を調整して、データベースに負荷がかかる不要な日次の再計算を回避する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 配信へタイポロジを適用 {#apply-a-typology-to-a-delivery}
 
@@ -45,7 +51,7 @@ ht-degree: 90%
 
 1. 「**[!UICONTROL ルール]**」タブに移動し、「**[!UICONTROL 追加]**」ボタンをクリックして、このタイポロジによって適用するルールを選択します。
 
-   ![&#x200B; タイポロジルール タブ。追加ボタンと、選択するタイポロジルールを一覧表示するルールを追加ダイアログ &#x200B;](assets/campaign_opt_pressure_sample_1_6.png)
+   ![ タイポロジルール タブ。追加ボタンと、選択するタイポロジルールを一覧表示するルールを追加ダイアログ ](assets/campaign_opt_pressure_sample_1_6.png)
 
 1. タイポロジを保存して、既存のタイポロジのリストに追加します。
 1. このルールを適用する配信を開きます。
@@ -66,9 +72,9 @@ ht-degree: 90%
 
 ルールの適用条件を定義するには、「**[!UICONTROL 一般]**」タブにある「**[!UICONTROL ルール適用条件を編集...]**」リンクをクリックします。
 
-次に、[&#x200B; クエリエディター](../../v8/start/query-editor.md)を使用して、フィルタリング条件を定義します。 以下の図では、ラベルに「offer」という語が含まれる配信または現在の日付以降に作成された配信のみに、処理能力ルールが適用されます。
+次に、[ クエリエディター](../../v8/start/query-editor.md)を使用して、フィルタリング条件を定義します。 以下の図では、ラベルに「offer」という語が含まれる配信または現在の日付以降に作成された配信のみに、処理能力ルールが適用されます。
 
-![&#x200B; ラベルのアプリケーション条件クエリが含まれている「キャパシティルール一般」タブには、オファーと作成日が含まれています](assets/campaign_opt_create_capacity_criterion.png)
+![ ラベルのアプリケーション条件クエリが含まれている「キャパシティルール一般」タブには、オファーと作成日が含まれています](assets/campaign_opt_create_capacity_criterion.png)
 
 >[!NOTE]
 >
@@ -147,7 +153,7 @@ ht-degree: 90%
 
 必要に応じて、「**[!UICONTROL IP アドレスを使用したアフィニティの管理]**」フィールドを使用して、アフィニティを管理する配信サーバー（MTA）と配信を関連付けることができます。 この設定により、コンピューターや出力アドレスに配信されるメールの数を制限できます。
 
-![IP アドレスを持つ親和性の管理の下にある親和性フィールドを持つタイポロジ一般タブ &#x200B;](assets/campaign_opt_select_ip_affinity.png)
+![IP アドレスを持つ親和性の管理の下にある親和性フィールドを持つタイポロジ一般タブ ](assets/campaign_opt_select_ip_affinity.png)
 
 >[!NOTE]
 >
@@ -161,7 +167,7 @@ ht-degree: 90%
 
 「**[!UICONTROL 分散型マーケティング]**」タブでは、共有キャンペーンがオーダーまたは予約されているときに適用されるタイポロジまたはタイポロジルールの再マッピングを定義できます。 分散型マーケティングでは、ローカルエンティティのタイポロジ／ルール（セントラルエンティティ向けに定義されたタイポロジ／ルールにリンクされる）によって、セントラルエンティティのタイポロジ／ルールが置換されます。 再マッピングすると、キャンペーンをオーダーするローカルエンティティに応じて、セントラルエンティティのルールを調整することができます。
 
-![組織エンティティと関連する中央タイポロジフィールドを含むタイポロジ分散マーケティングタブ &#x200B;](assets/simu_campaign_opti_distrib_mkg.png)
+![組織エンティティと関連する中央タイポロジフィールドを含むタイポロジ分散マーケティングタブ ](assets/simu_campaign_opti_distrib_mkg.png)
 
 >[!NOTE]
 >
