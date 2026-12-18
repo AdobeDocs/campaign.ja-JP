@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 75%
+source-wordcount: '192'
+ht-degree: 62%
 ---
 # インバウンド SMS{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、SMS ルーティング用の外部アカウントを選択し、「スクリプト」、「スケジュール」、「有効期限」タブを設定して、外部アカウントからテキストメッセージをダウンロードして処理する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**インバウンド SMS**」アクティビティでは、外部アカウントからテキストメッセージをダウンロードして処理できます。
 
@@ -49,7 +53,7 @@ ht-degree: 75%
 1. **[!UICONTROL スクリプト]**
 1. **[!UICONTROL スケジュール]**
 
-   「![&#x200B; インバウンド SMS スケジュール」タブで、「プラン実行」をオンにし、SMSを受信した後すぐにスケジュールを停止します。](assets/sms_rec_edit_2.png)
+   「![ インバウンド SMS スケジュール」タブで、「プラン実行」をオンにし、SMSを受信した後すぐにスケジュールを停止します。](assets/sms_rec_edit_2.png)
 
 1. **[!UICONTROL 有効期限]**
 

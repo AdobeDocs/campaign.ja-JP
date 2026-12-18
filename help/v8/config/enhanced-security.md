@@ -28,14 +28,20 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 89%
+source-wordcount: '837'
+ht-degree: 85%
 ---
 # Campaign セキュリティ強化アドオン {#enhanced-security}
 
-このページは、Campaign v8用の[一般公開されている推奨安全な設定ガイダンス &#x200B;](security.md#public-guidance)の一部です。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ネットワーク接続をより安全にし、リソースのセキュリティを強化できるように、セキュアなカスタマー管理キー統合とセキュアな仮想プライベート ネットワーク トンネリングを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
+
+このページは、Campaign v8用の[一般公開されている推奨安全な設定ガイダンス ](security.md#public-guidance)の一部です。
 
 ネットワーク接続とリソースのセキュリティを強化するために、[!DNL Adobe Campaign] では新しい&#x200B;**セキュリティ強化**&#x200B;アドオンが提供されています。
 

@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '432'
-ht-degree: 86%
+source-wordcount: '462'
+ht-degree: 81%
 ---
 # Campaign と SFDC の連携{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** Salesforce データをAdobe Campaignにインポートおよびエクスポートできるように、Salesforce外部アカウントを作成し、同期するテーブルを選択し、列挙を同期する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign v8 を **Salesforce.com** に接続するように Campaign CRM コネクタを設定する方法を説明します。
 
@@ -59,7 +65,7 @@ Salesforce データを Adobe Campaign にインポートおよびエクスポ�
 1. 「**タイプ**」セクションの **[!UICONTROL Salesforce.com]** 外部アカウントを選択します。
 1. 接続を有効にするための設定を入力します。
 
-   ![&#x200B; アカウント、パスワード、セキュリティトークン、およびAPI バージョンのフィールドを持つSalesforce CRM外部アカウント &#x200B;](assets/sfdc-external-account.png)
+   ![ アカウント、パスワード、セキュリティトークン、およびAPI バージョンのフィールドを持つSalesforce CRM外部アカウント ](assets/sfdc-external-account.png)
 
    Salesforce CRM 外部アカウントを Adobe Campaign で使用できるように設定するには、次の情報を提供する必要があります。
 
@@ -107,4 +113,4 @@ Adobe Campaign データと SFDC の間でデータを同期させるには、�
 
 データの同期について詳しくは、[このページ](crm-data-sync.md)を参照してください。
 
-キャンペーン [の列挙管理について詳しくは、このページ &#x200B;](../config/enumerations.md)を参照してください。
+キャンペーン [の列挙管理について詳しくは、このページ ](../config/enumerations.md)を参照してください。

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 78%
+source-wordcount: '1102'
+ht-degree: 75%
 ---
 # オファースペースの作成{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファースペースを作成し、作成時および承認時に提案ステータスを設定し、オファーレポートに表示する情報が表示されるように、スペースごとにオファーをプレビューする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーカタログのコンテンツは、オファースペースで設定します。 デフォルトでは、コンテンツに含めることができるフィールドは、**[!UICONTROL タイトル]**、**[!UICONTROL 宛先 URL]**、**[!UICONTROL 画像 URL]**、**[!UICONTROL HTML コンテンツ]**&#x200B;および&#x200B;**[!UICONTROL テキストコンテンツ]**&#x200B;です。 フィールドの順序は、オファースペースで設定します。
 
@@ -43,21 +50,21 @@ ht-degree: 78%
 
 1. オファースペースのリストで、「**[!UICONTROL 新規]**」をクリックします。
 
-   ![新しいボタンが強調表示され、電子メールオファースペースが選択されたオファースペースリスト &#x200B;](assets/offer_space_create_001.png)
+   ![新しいボタンが強調表示され、電子メールオファースペースが選択されたオファースペースリスト ](assets/offer_space_create_001.png)
 
 1. 使用するチャネルを選択して、オファースペースのラベルを変更します。
 
-   ![&#x200B; オファースペースの「プロパティ」タブ。ラベルは「電子メール/クライアント」に、チャネルは「電子メール &#x200B;](assets/offer_space_create_002.png)」に設定されています
+   ![ オファースペースの「プロパティ」タブ。ラベルは「電子メール/クライアント」に、チャネルは「電子メール ](assets/offer_space_create_002.png)」に設定されています
 
 1. 「**[!UICONTROL 単一モードを有効にする]**」オプションをオンにします。
 
 1. **[!UICONTROL コンテンツフィールド]**&#x200B;ウィンドウに移動して、「**[!UICONTROL 追加]**」をクリックします。
 
-   ![&#x200B; オファーコンテンツフィールドリストの横にある追加ボタンを使用したオファースペースのプロパティ &#x200B;](assets/offer_space_create_003.png)
+   ![ オファーコンテンツフィールドリストの横にある追加ボタンを使用したオファースペースのプロパティ ](assets/offer_space_create_003.png)
 
 1. **[!UICONTROL コンテンツ]**&#x200B;ノードに移動して、フィールドを「**[!UICONTROL タイトル]**」、「**[!UICONTROL 画像 URL]**」、「**[!UICONTROL HTML コンテンツ]**」、「**[!UICONTROL 宛先 URL]**」の順に選択します。
 
-   ![画像URL、テキストコンテンツ、タイトルなど、コンテンツフィールドを一覧表示する式ダイアログを選択](assets/offer_space_create_004.png)
+   ![画像URL、テキストコンテンツ、タイトル ](assets/offer_space_create_004.png)など、コンテンツフィールドを一覧表示する式ダイアログ
 
 1. 各フィールドを必須にするには、「**[!UICONTROL 必須]**」オプションをオンにします。
 
@@ -65,7 +72,7 @@ ht-degree: 78%
    >
    >このオプションはプレビューで使用され、オファーに必須フィールドが1つ含まれていない場合は、公開時にオファースペースを無効にします。 ただし、既にオファースペース上でオファーがライブになっている場合は、これらの条件は考慮されません。
 
-   ![&#x200B; タイトル、画像URL、HTML コンテンツおよび宛先URLを含むオファーコンテンツフィールドリスト、すべて必須](assets/offer_space_create_005.png)
+   ![ タイトル、画像URL、HTML コンテンツおよび宛先URLを含むオファーコンテンツフィールドリスト、すべて必須](assets/offer_space_create_005.png)
 
 1. 「**[!UICONTROL 関数を編集]**」をクリックし、レンダリング関数を作成します。
 
@@ -73,12 +80,12 @@ ht-degree: 78%
 
    **注意** - XML 形式は、このバージョンの製品では使用できないインバウンドインタラクションに制限されます。 [詳細情報](../start/v7-to-v8.md#gs-unavailable-features)
 
-   ![&#x200B; レンダリング関数の下の「関数を編集」リンクが強調表示されたオファースペースのプロパティ &#x200B;](assets/offer_space_create_006.png)_
+   ![ レンダリング関数の下の「関数を編集」リンクが強調表示されたオファースペースのプロパティ ](assets/offer_space_create_006.png)_
 
 1. 「**[!UICONTROL HTML レンダリング]**」タブに移動して、「**[!UICONTROL HTML レンダリング関数をオーバーロード]**」を選択します。
 1. レンダリング関数を挿入します。
 
-   ![HTML レンダリング機能のオーバーロード オプションとサンプル関数を含むHTML レンダリング タブ &#x200B;](assets/offer_space_create_007.png)
+   ![HTML レンダリング機能のオーバーロード オプションとサンプル関数を含むHTML レンダリング タブ ](assets/offer_space_create_007.png)
 
 ## オファーの提案ステータス {#offer-proposition-statuses}
 
@@ -116,7 +123,7 @@ ht-degree: 78%
 1. 目的のスペースの「**[!UICONTROL ストレージ]**」タブに移動します。
 1. 提案を作成時に提案に適用するステータスを選択します。
 
-   ![提案ステータス リストが開き、提示ステータスが選択されているストレージ タブ &#x200B;](assets/offer_update_status_001.png)
+   ![提案ステータス リストが開き、提示ステータスが選択されているストレージ タブ ](assets/offer_update_status_001.png)
 
 ### 提案承認時のオファーのステータス {#configuring-the-status-when-the-proposition-is-accepted}
 
@@ -127,7 +134,7 @@ ht-degree: 78%
 1. 目的のスペースの「**[!UICONTROL ストレージ]**」タブに移動します。
 1. 提案が承認されたときに提案に適用するステータスを選択します。
 
-   ![受け入れ時ステータス リストが開き、受け入れ済みステータスが選択されているストレージ タブ &#x200B;](assets/offer_update_status_002.png)
+   ![受け入れ時ステータス リストが開き、受け入れ済みステータスが選択されているストレージ タブ ](assets/offer_update_status_002.png)
 
 
 **インバウンドインタラクション**
@@ -164,11 +171,11 @@ ht-degree: 78%
 
 「**[!UICONTROL プレビュー]**」タブで、受信者がそのメソッドでの実施要件を満たすオファーを表示できます。 次の例では、受信者は、メールでのオファーの提案 3 件に対して実施要件を満たしています。
 
-![&#x200B; オファースペースの「プレビュー」タブ。3つの実施要件を満たすオファーが重みでランク付けされ、レンダリングされたオファーコンテンツが表示されます](assets/offer_space_overview_002.png)
+![ オファースペースの「プレビュー」タブ。3つの実施要件を満たすオファーが重みでランク付けされ、レンダリングされたオファーコンテンツが表示されます](assets/offer_space_overview_002.png)
 
 受信者が実施要件を満たしているオファーがない場合、プレビュー画面は次のように表示されます。
 
-「![&#x200B; オファー領域のプレビュー」タブに、「オファーは対象外です」というメッセージが表示されている](assets/offer_space_overview_001.png)
+「![ オファー領域のプレビュー」タブに、「オファーは対象外です」というメッセージが表示されている](assets/offer_space_overview_001.png)
 
 
 プレビューでは、特定のスペースに限定されているコンテキストを無視できます。 これは、インタラクションスキーマを拡張して、インバウンドチャネルを使用してスペースで参照されるフィールドを追加した場合です。

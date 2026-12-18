@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 78%
+source-wordcount: '425'
+ht-degree: 71%
 ---
 # グループ管理を使用したクエリ {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**このページで：**&#x200B;汎用クエリエディターを開き、プライマリキー数を含む出力列を選択し、+を適用してデータをグループ化し、グループ化されたデータを選択できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、クエリを実行して、以前の配信でターゲットとされた回数が 30 回を超えるすべてのメールドメインを検索します。
 
@@ -60,7 +64,7 @@ ht-degree: 78%
 
 1. **[!UICONTROL 並べ替え]**&#x200B;ウィンドウで、メールドメインを降順で並べ替えます。 そのためには、「**[!UICONTROL 降順ソート]**」列で「**[!UICONTROL はい]**」をオンにします。 「**[!UICONTROL 次へ]**」をクリックします。
 
-   ![&#x200B; メールドメインが並べ替えられた画面の並べ替え。並べ替え列と降順の並べ替え列が表示されます。](assets/query_editor_nveau_70.png)
+   ![ メールドメインが並べ替えられた画面の並べ替え。並べ替え列と降順の並べ替え列が表示されます。](assets/query_editor_nveau_70.png)
 
 1. **[!UICONTROL データのフィルター]**&#x200B;で、「**[!UICONTROL フィルター条件]**」を選択します。 **[!UICONTROL ターゲット要素]**&#x200B;ウィンドウに移動し、「**[!UICONTROL 次へ]**」をクリックします。
 1. **[!UICONTROL データのグループ化]**&#x200B;ウィンドウで、「**[!UICONTROL 追加]**」をクリックして「**[!UICONTROL メールドメイン]**」を選択します。
@@ -78,4 +82,4 @@ ht-degree: 78%
 1. **[!UICONTROL データフォーマット]**&#x200B;ウィンドウで、「**[!UICONTROL 次へ]**」をクリックします。ここでは書式設定は必要ありません。
 1. データのプレビューウィンドウで、「**[!UICONTROL データのプレビューを開始]**」をクリックします。ここでは、ターゲットとされた回数が 30 回を超える 3 つの異なるメールドメインが返されます。
 
-   ![&#x200B; プレビュー開始後、2つの電子メールドメインが返されるデータプレビュー画面。](assets/query_editor_blocklist_06.png)
+   ![ プレビュー開始後、2つの電子メールドメインが返されるデータプレビュー画面。](assets/query_editor_blocklist_06.png)

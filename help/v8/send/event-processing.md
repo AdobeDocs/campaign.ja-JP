@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Intermediate
 exl-id: c1deb0a1-aeba-4813-b674-a6a164b98b02
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Vg4aM-iHsB0c8MagdCuYkyseUBaN-T252-Lk9P5klB8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,14 +27,20 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '760'
-ht-degree: 80%
+source-wordcount: '793'
+ht-degree: 77%
 ---
 # イベントの処理 {#event-processing}
 
-トランザクションメッセージのコンテキストでは、イベントは外部の情報システムによって生成され、**[!UICONTROL PushEvent]** および **[!UICONTROL PushEvents]** メソッドを介して Adobe Campaign に送信されます。 これらのメソッドについては、[&#x200B; イベントの説明の理解](event-description.md)で説明しています。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、トランザクションメッセージイベントの収集、テンプレートへの転送、イベントステータスの確認、イベントのリサイクルの方法を説明します。これにより、ターゲットとなる各受信者にパーソナライズされたメッセージを配信できます。
+
+>[!ENDSHADEBOX]
+
+トランザクションメッセージのコンテキストでは、イベントは外部の情報システムによって生成され、**[!UICONTROL PushEvent]** および **[!UICONTROL PushEvents]** メソッドを介して Adobe Campaign に送信されます。 これらのメソッドについては、[ イベントの説明の理解](event-description.md)で説明しています。
 
 このイベントには、次のようなイベントにリンクされたデータが含まれます。
 
@@ -43,7 +50,7 @@ ht-degree: 80%
 
 イベントデータの例：
 
-![&#x200B; イベント XMLの例：ctx要素のイベントデータ属性（タイプ、電子メール、オリジン）とパーソナライズされたイベントデータ &#x200B;](assets/mc-event-request.png)
+![ イベント XMLの例：ctx要素のイベントデータ属性（タイプ、電子メール、オリジン）とパーソナライズされたイベントデータ ](assets/mc-event-request.png)
 
 トランザクションメッセージのイベントを処理するには、次の手順を実行インスタンスに適用します。
 
@@ -65,11 +72,11 @@ ht-degree: 80%
 
 収集したイベントは、テクニカルワークフローによって実行インスタンスのリアルタイムキューとバッチキューに分別され、[メッセージテンプレート](transactional-template.md)にリンクされるのを待つことになります。
 
-実行インスタンス上の![Message Center フォルダー：デフォルト フォルダーの下のリアルタイム イベントとバッチ イベント &#x200B;](assets/mc-event-queues.png)
+実行インスタンス上の![Message Center フォルダー：デフォルト フォルダーの下のリアルタイム イベントとバッチ イベント ](assets/mc-event-queues.png)
 
 >[!NOTE]
 >
->実行インスタンス上では、**[!UICONTROL リアルタイムイベント]**&#x200B;フォルダーまたは&#x200B;**[!UICONTROL バッチイベント]**&#x200B;フォルダーをビューとして設定しないでください。アクセス権の問題が発生するおそれがあるからです。 フォルダーをビューとして設定する方法について詳しくは、[&#x200B; フォルダーをビューに切り替える](../audiences/folders-and-views.md#turn-a-folder-to-a-view)を参照してください。
+>実行インスタンス上では、**[!UICONTROL リアルタイムイベント]**&#x200B;フォルダーまたは&#x200B;**[!UICONTROL バッチイベント]**&#x200B;フォルダーをビューとして設定しないでください。アクセス権の問題が発生するおそれがあるからです。 フォルダーをビューとして設定する方法について詳しくは、[ フォルダーをビューに切り替える](../audiences/folders-and-views.md#turn-a-folder-to-a-view)を参照してください。
 
 ## テンプレートへのイベントの転送 {#event-to-template}
 
@@ -79,11 +86,11 @@ ht-degree: 80%
 
 * イベント自体のプロパティで指定されたイベントタイプ。
 
-  ![&#x200B; イベントタイプ属性がpurchase_order](assets/event-type-sample.png)に設定されたバッチイベント XML
+  ![ イベントタイプ属性がpurchase_order](assets/event-type-sample.png)に設定されたバッチイベント XML
 
 * メッセージテンプレートのプロパティで指定されたイベントタイプ。
 
-  購入とpurchase_def![&#128279;](assets/event-type-select.png)を示すイベントタイプリストを含む メッセージテンプレートウィザード
+  購入とpurchase_def](assets/event-type-select.png)を示すイベントタイプリストを含む![ メッセージテンプレートウィザード
 
 デフォルトでは、ルーティングは次の情報に基づいておこなわれます。
 

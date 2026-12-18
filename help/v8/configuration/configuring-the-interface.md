@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '295'
+source-wordcount: '335'
 ht-degree: 0%
 ---
 # インターフェイスの設定{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、Adobe Campaign インターフェイスで新しい受信者テーブルのデータを表示および編集できるように、Nms_DefaultRcpSchema変数を変更し、新しいフォームを作成し、新しいタイプのフォルダーを作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign インターフェイスで新しい受信者テーブルを表示してダイアログを表示するには、次の手順を実行します。
 
@@ -57,7 +63,7 @@ Adobe Campaignは、「Nms_DefaultRcpSchema」グローバル変数を使用し�
 
    >[!NOTE]
    >
-   >**form**&#x200B;形式のファイルについて詳しくは、[このページ &#x200B;](../dev/forms.md)を参照してください。
+   >**form**&#x200B;形式のファイルについて詳しくは、[このページ ](../dev/forms.md)を参照してください。
 
    現在の例では、**form** ファイルは&#x200B;**cus:individual** スキーマに基づいている必要があり、したがって次のレイアウトを持っている必要があります。
 

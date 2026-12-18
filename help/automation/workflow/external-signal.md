@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '197'
-ht-degree: 86%
+source-wordcount: '238'
+ht-degree: 71%
 ---
 # 外部シグナル{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;外部シグナル アクティビティの使用方法、PostEvent呼び出しによるトランジションの有効化、シグナルを受信しない場合の有効期限イベントの定義を説明します。これにより、ワークフロー内の一連のタスクの実行をトリガーできます。
+
+>[!ENDSHADEBOX]
 
 「**外部シグナル**」アクティビティを使用して、スケジュールに対して、ワークフロー内のタスクセットの実行をトリガーできます。
 

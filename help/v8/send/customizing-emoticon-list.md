@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '568'
-ht-degree: 79%
+source-wordcount: '604'
+ht-degree: 75%
 ---
 # 顔文字リストのカスタマイズ {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;新しい絵文字を絵文字リストの列挙に追加し、その表示順序を選択して、配信の「絵文字を挿入」ウィンドウで追加の絵文字を使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ポップアップに表示される顔文字リストは、リストに値を表示して、特定のフィールドに対するユーザーの選択肢を制限できる列挙によって決まります。
 顔文字のリスト順序はカスタマイズでき、リストに他の顔文字を追加することもできます。
@@ -66,7 +72,7 @@ ht-degree: 79%
 
    * **[!UICONTROL ラベル]**：新しい顔文字のラベル。
 
-   ![新しい絵文字のU+ コードとラベル フィールドを含む列挙値ダイアログ &#x200B;](assets/emoticon_5.png)
+   ![新しい絵文字のU+ コードとラベル フィールドを含む列挙値ダイアログ ](assets/emoticon_5.png)
 
 1. 設定が完了したら、「**[!UICONTROL OK]**」をクリックし、「**[!UICONTROL 保存]**」をクリックします。
 新しい顔文字が自動的にストアに配置されます。
@@ -83,7 +89,7 @@ ht-degree: 79%
 
 1. 変更を有効にするには、Adobe Campaign Classic から切断してから再接続します。 新しい顔文字が&#x200B;**[!UICONTROL 顔文字を挿入]**&#x200B;ポップアップウィンドウに表示されない場合は、キャッシュをクリアする必要がある可能性があります。 それには、**[!UICONTROL ファイル／ローカルキャッシュをクリア]**&#x200B;メニューを使用します。
 
-1. 新しい顔文字は、前の手順で設定したように、配信の&#x200B;**[!UICONTROL 顔文字を挿入]**&#x200B;ポップアップウィンドウの 61 番目の位置で確認できます。 配信で絵文字を使用する方法について詳しくは、この[&#x200B; セクション &#x200B;](defining-the-email-content.md#inserting-emoticons)を参照してください。
+1. 新しい顔文字は、前の手順で設定したように、配信の&#x200B;**[!UICONTROL 顔文字を挿入]**&#x200B;ポップアップウィンドウの 61 番目の位置で確認できます。 配信で絵文字を使用する方法について詳しくは、この[ セクション ](defining-the-email-content.md#inserting-emoticons)を参照してください。
 
    ![最後の位置に新しい絵文字を追加した絵文字ポップアップウィンドウを挿入](assets/emoticon_4.png)
 

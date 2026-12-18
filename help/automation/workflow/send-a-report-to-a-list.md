@@ -24,16 +24,22 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
-ht-degree: 77%
+source-wordcount: '930'
+ht-degree: 74%
 ---
 # リストへのレポートの送信{#send-a-report-to-a-list}
 
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;受信者リスト、配信テンプレート、ワークフローを作成して、毎月PDF形式でトラッキング指標レポートを生成し、受信者のリストに送信する方法を説明します。
+
+>[!ENDSHADEBOX]
+
 この使用例では、標準の月次「**[!UICONTROL トラッキング指標]**」レポートを PDF 形式で作成する方法と、そのレポートをリストに記載の受信者に送信する方法を詳しく説明します。
 
-![&#x200B; スケジューラー、JavaScript コードと配信、およびindicators.pdfが添付されたメールを含む月次レポートワークフロー。](assets/use_case_report_intro.png)
+![ スケジューラー、JavaScript コードと配信、およびindicators.pdfが添付されたメールを含む月次レポートワークフロー。](assets/use_case_report_intro.png)
 
 この使用例の主な実装手順は次のとおりです。
 
@@ -91,7 +97,7 @@ ht-degree: 77%
 
 このユースケースでは、次のワークフローを作成します。
 
-![&#x200B; ワークフロー月次レポート指標：スケジューラー、JavaScript コード、配信。](assets/use_case_report_8.png)
+![ ワークフロー月次レポート指標：スケジューラー、JavaScript コード、配信。](assets/use_case_report_8.png)
 
 次の 3 つのアクティビティを使用します。
 
@@ -108,7 +114,7 @@ ht-degree: 77%
 
 1. まず、「**[!UICONTROL スケジューラー]**」タイプアクティビティを追加し、月の最初の月曜日にワークフローが実行されるようアクティビティを設定します。
 
-   毎月の最初の月曜日の午前12:00:00時にトリガーを表示する![&#x200B; スケジューラーアクティビティ。](assets/use_case_report_9.png)
+   毎月の最初の月曜日の午前12:00:00時にトリガーを表示する![ スケジューラーアクティビティ。](assets/use_case_report_9.png)
 
    スケジューラーの設定について詳しくは、[スケジューラー](scheduler.md)を参照してください。
 

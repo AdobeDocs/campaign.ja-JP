@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '782'
-ht-degree: 95%
+source-wordcount: '815'
+ht-degree: 91%
 ---
 # メッセージコンテンツの制御{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;送信者のアドレス、パーソナライゼーション、オプトアウトリンク、受信トレイのレンダリング、およびSpamAssassinのメッセージコンテンツのルールに従って、電子メールの配信率を向上させる方法について説明します。
+
+>[!ENDSHADEBOX]
 
 メールが受信者に確実に届くようにし、メールの配信品質率を向上させるには、メールがいくつかのルールに従う必要があります。 従わない場合は、特定のメッセージのコンテンツがスパムとして検出される可能性があります。 Adobe Campaign には、コンテンツがこれらのルールに従うようにするためのツールがいくつか用意されています。
 
@@ -38,7 +44,7 @@ ht-degree: 95%
 
 >[!NOTE]
 >
->メールコンテンツの編集について詳しくは、この[&#x200B; ページ &#x200B;](defining-the-email-content.md)を参照してください。
+>メールコンテンツの編集について詳しくは、この[ ページ ](defining-the-email-content.md)を参照してください。
 
 ## 送信者アドレス {#sender-address}
 
@@ -46,13 +52,13 @@ ht-degree: 95%
 
 インスタンスレベル（**[!UICONTROL ツール／詳細設定／デプロイメントウィザード...]**） または最も頻繁に使用されるシナリオで、必ず正しいアドレスを指定する必要があります。
 
-送信者のアドレスの定義について詳しくは、この[&#x200B; ページ &#x200B;](defining-the-email-content.md#sender)を参照してください。
+送信者のアドレスの定義について詳しくは、この[ ページ ](defining-the-email-content.md#sender)を参照してください。
 
 ## パーソナライズ機能 {#personalization}
 
 受信者のエクスペリエンスを向上させ、受信者がメールを開くようにするために、Adobe Campaign ではメッセージをパーソナライズできます。
 
-Adobe Campaignでのパーソナライゼーションフィールドの使用について詳しくは、[&#x200B; パーソナライゼーションフィールドの追加](personalization-fields.md)を参照してください。
+Adobe Campaignでのパーソナライゼーションフィールドの使用について詳しくは、[ パーソナライゼーションフィールドの追加](personalization-fields.md)を参照してください。
 
 ## オプトアウトリンクとフォーム {#opt-out}
 

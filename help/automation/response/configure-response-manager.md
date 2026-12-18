@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '856'
-ht-degree: 91%
+source-wordcount: '892'
+ht-degree: 88%
 ---
 # Campaign Response Manager の設定{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;標準データモデルをAdobe Campaign外部のトランザクションテーブルの固有の性質に合わせることができるように、Campaign Response Managerのスキーマを設定し、指標を管理する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この節は反応管理の設定担当者向けです。 スキーマの拡張、ワークフローの定義および SQL プログラミングについて、ある程度の知識があることを前提としています。
 
@@ -89,17 +93,17 @@ ht-degree: 91%
 1. Adobe Campaign エクスプローラーで、**[!UICONTROL 管理]**／**[!UICONTROL キャンペーン管理]**／**[!UICONTROL ターゲットマッピング]**&#x200B;を選択します。
 1. **受信者**&#x200B;を右クリックし、**[!UICONTROL アクション]**／**[!UICONTROL ターゲティングディメンションのオプションを変更]**&#x200B;を選択します。
 
-   「アクション」メニューが開いた![&#x200B; ターゲットマッピングリストを開き、選択したターゲティングディメンションのオプションを変更する](assets/delivery_mapping1.png)
+   「アクション」メニューが開いた![ ターゲットマッピングリストを開き、選択したターゲティングディメンションのオプションを変更する](assets/delivery_mapping1.png)
 
 1. 次のウィンドウで「**[!UICONTROL 拡張名前空間]**」をパーソナライズできます。パーソナライズしたら、「**[!UICONTROL 次へ]**」をクリックします。
 
-   拡張機能スキーマフィールドの拡張機能の名前空間とサフィックスを含むターゲティングディメンションオプションの![&#x200B; ストレージ手順](assets/delivery_mapping2.png)
+   拡張機能スキーマフィールドの拡張機能の名前空間とサフィックスを含むターゲティングディメンションオプションの![ ストレージ手順](assets/delivery_mapping2.png)
 
 1. 「**[!UICONTROL 反応管理]**」カテゴリで、「**[!UICONTROL 反応のストレージスキーマを生成]**」ボックスがオンになっていることを確認します。
 
    その後、「**[!UICONTROL 追加フィールドを指定…]**」をクリックし、関連するトランザクションテーブルを選択して、nms:remaMatchRcp スキーマの拡張にフィールドを追加します。
 
-   ![&#x200B; リアクションのストレージスキーマを生成をチェックした拡張機能ステップと、リアクションのスキーマダイアログの拡張機能](assets/delivery_mapping3.png)
+   ![ リアクションのストレージスキーマを生成をチェックした拡張機能ステップと、リアクションのスキーマダイアログの拡張機能](assets/delivery_mapping3.png)
 
 作成したスキーマは以下のようになります。
 

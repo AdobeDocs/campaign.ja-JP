@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1088'
-ht-degree: 79%
+source-wordcount: '1126'
+ht-degree: 76%
 ---
 # 誕生日メールの送信{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;誕生日が現在の日付の受信者を特定する方法、2月29日に生まれた受信者を含める方法、および誕生日に受信者にメールを送信できるように定期的な配信を作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、リスト内の受信者に対し誕生日に繰り返しメールを送信する方法を説明します。
 
@@ -183,7 +189,7 @@ vars.firstOfMarch = 1;
 vars.currentIsALeapYear == 0 && vars.firstOfMarch == 1
 ```
 
-![&#x200B; タブをテストする3月1日（うるう年ではありません）。実際の条件はvars.currentIsALeapYear == 0 &amp;&amp; vars.firstOfMarch == 1.](assets/birthday-workflow_usecase_4.png)
+![ タブをテストする3月1日（うるう年ではありません）。実際の条件はvars.currentIsALeapYear == 0 &amp;&amp; vars.firstOfMarch == 1.](assets/birthday-workflow_usecase_4.png)
 
 ### 手順 3：2 月 29 日生まれの全受信者の選択 {#step-3--select-any-recipients-born-on-february-29th}
 

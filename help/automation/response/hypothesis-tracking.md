@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 86%
+source-wordcount: '588'
+ht-degree: 81%
 ---
 # 仮説のトラッキング{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、仮説の指標を読み取り、受信者の反応を表示し、仮説レポートを開いて、キャンペーンと配信で実行された仮説の結果を表示する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 仮説の計算結果は、Adobe Campaign プラットフォームの様々なレベルで確認できます。仮説によって計算された指標およびターゲット母集団の反応は、実際の仮説でもキャンペーンと配信の仮説レポートでも確認できます。
 
@@ -62,7 +66,7 @@ ht-degree: 86%
 
 すべての指標のリストについては、「**[!UICONTROL リストを表示]**」リンクをクリックします。
 
-![&#x200B; インジケーター読み取り専用ウィンドウがリストの表示から開き、インジケーターとその値の完全なリストが表示されます。](assets/response_hypothesis_indicators_002.png)
+![ インジケーター読み取り専用ウィンドウがリストの表示から開き、インジケーターとその値の完全なリストが表示されます。](assets/response_hypothesis_indicators_002.png)
 
 指標により次の情報が提供されます。
 

@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 79%
+source-wordcount: '1563'
+ht-degree: 77%
 ---
 # 配信の設定と送信 {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、負荷のバランスを取り、母集団の過剰な勧誘を避けるために、配信の優先度を設定する方法、複数のウェーブを使用して送信する方法、配信を確認する方法、送信をスケジュールする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信パラメーターにアクセスしてさらに設定を行い、メッセージの送信方法を定義します。 配信の[優先度](#delivery-priority)を定義し、[ウェーブ](#sending-using-multiple-waves)設定し、配信の送信をテストできます。 この設定が完了したら、[配信の確認](#confirm-delivery)の説明に従って送信を確認できます。 その後、メッセージは直ちに送信されるか、配信[スケジュール](#schedule-delivery-sending)に基づいて送信されます。
 
@@ -32,7 +39,7 @@ ht-degree: 79%
 
 配信を送信する前に、配信プロパティの「**[!UICONTROL 配信]**」タブで送信パラメーターを定義できます。
 
-![優先度、ウェーブ、再試行、パーソナライゼーションおよびメール形式の設定を含む配信プロパティ配信タブ &#x200B;](assets/delivery-properties-delivery.png)
+![優先度、ウェーブ、再試行、パーソナライゼーションおよびメール形式の設定を含む配信プロパティ配信タブ ](assets/delivery-properties-delivery.png)
 
 ### 配信の優先順位 {#delivery-priority}
 
@@ -54,7 +61,7 @@ ht-degree: 79%
 >
 >* このオプションは、ミッドソーシングで設定しないでください。
 >
->* SMTP サーバー設定の詳細については、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html?lang=ja#smtp-relay){target="_blank"}を参照してください。
+>* SMTP サーバー設定の詳細については、[Campaign Classic v7 ドキュメント ](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html?lang=ja#smtp-relay){target="_blank"}を参照してください。
 
 ## 複数のウェーブを使用して送信 {#sending-using-multiple-waves}
 
@@ -67,7 +74,7 @@ ht-degree: 79%
 1. 配信プロパティを開き、「**[!UICONTROL 配信]**」タブに移動します。
 1. 「**[!UICONTROL 複数のウェーブを使用して送信]**」オプションを有効にし、「**[!UICONTROL ウェーブを定義...]**」リンクをクリックします。
 
-   ![複数のウェーブを使用して送信を選択し、「ウェーブを定義」リンクを強調表示した配信タブ &#x200B;](assets/delivery-define-waves.png)
+   ![複数のウェーブを使用して送信を選択し、「ウェーブを定義」リンクを強調表示した配信タブ ](assets/delivery-define-waves.png)
 
 ### ウェーブの設定 {#config-waves}
 
@@ -91,7 +98,7 @@ ht-degree: 79%
 
 ### ウェーブスケジュールの検証 {#check-waves}
 
-特別なタイポロジルールである「**[!UICONTROL ウェーブスケジュールの検証]**」では、最後のウェーブが配信の有効期限の前に計画されているかどうかが確認されます。 配信プロパティの「**[!UICONTROL タイポロジ]**」タブで設定されたキャンペーンタイポロジとそのルールは、[&#x200B; タイポロジルールとタイポロジ &#x200B;](../../automation/campaign-opt/campaign-typologies.md#typology-rules)<!--ref TBC-->に表示されます。
+特別なタイポロジルールである「**[!UICONTROL ウェーブスケジュールの検証]**」では、最後のウェーブが配信の有効期限の前に計画されているかどうかが確認されます。 配信プロパティの「**[!UICONTROL タイポロジ]**」タブで設定されたキャンペーンタイポロジとそのルールは、[ タイポロジルールとタイポロジ ](../../automation/campaign-opt/campaign-typologies.md#typology-rules)<!--ref TBC-->に表示されます。
 
 >[!IMPORTANT]
 >
@@ -103,7 +110,7 @@ ht-degree: 79%
 
 ### ウェーブの監視 {#monitor-waves}
 
-送信状況を監視するには、配信ログを参照してください。 [&#x200B; メールの送信と監視](send.md)を参照してください。
+送信状況を監視するには、配信ログを参照してください。 [ メールの送信と監視](send.md)を参照してください。
 
 処理済みのウェーブで既に送信された配信（ステータスが&#x200B;**[!UICONTROL 送信済み]**）と、残りのウェーブで送信されるウェーブ（ステータスが&#x200B;**[!UICONTROL 保留中]**）を確認できます。
 
@@ -120,7 +127,7 @@ ht-degree: 79%
 
   そのためには、「**[!UICONTROL カレンダーに従ってウェーブをスケジュール]**」オプションを選択します。 例えば、最初のウェーブを 10％に、2 番目のウェーブを 15％にといった具合に設定します。
 
-  ![&#x200B; ウェーブ定義カレンダーで、サイズが10%から30%に増加し、12時間間隔で12時間になります](assets/delivery-waves-ex-ramp-up.png)
+  ![ ウェーブ定義カレンダーで、サイズが10%から30%に増加し、12時間間隔で12時間になります](assets/delivery-waves-ex-ramp-up.png)
 
 * **コールセンターが関与するキャンペーン**
 
@@ -130,7 +137,7 @@ ht-degree: 79%
 
   これをおこなうには、「**[!UICONTROL 同じサイズの複数のウェーブをスケジュール]**」オプションを選択します。 ウェーブのサイズとして **[!UICONTROL 20]** を入力し、「**[!UICONTROL 期間]**」フィールドに **[!UICONTROL 1d]** と入力します。
 
-  ![同じサイズのウェーブが20 メッセージで1d期間のウェーブ定義ダイアログ &#x200B;](assets/delivery-waves-ex-call-center.png)
+  ![同じサイズのウェーブが20 メッセージで1d期間のウェーブ定義ダイアログ ](assets/delivery-waves-ex-call-center.png)
 
 ## 配信を確定 {#confirm-delivery}
 
@@ -182,7 +189,7 @@ ht-degree: 79%
 
 スケジュールは、配信の「**[!UICONTROL スケジュール設定]**」ボタンを使用してアップストリーム設定することも可能です。
 
-![&#x200B; スケジュール設定ダイアログがスケジュール ボタンから開き、スケジュール配信（自動実行なし）が選択されている](assets/delivery-scheduling-button.png)
+![ スケジュール設定ダイアログがスケジュール ボタンから開き、スケジュール配信（自動実行なし）が選択されている](assets/delivery-scheduling-button.png)
 
 これにより、配信を後の日付まで遅らせたり、暫定カレンダーに配信を保存したりできます。
 
@@ -198,7 +205,7 @@ ht-degree: 79%
 
 例えば、ロンドン時間の 8:00 に配信を自動実行するスケジュールを設定すると、時間は選択したタイムゾーンに自動的に変換されます。
 
-![連絡先の日付を別のタイムゾーンに変換するために、タイムゾーンドロップダウンリストを開いたスケジュール設定ダイアログ &#x200B;](assets/delivery-schedule-time-zone.png)
+![連絡先の日付を別のタイムゾーンに変換するために、タイムゾーンドロップダウンリストを開いたスケジュール設定ダイアログ ](assets/delivery-schedule-time-zone.png)
 
 <!--
 ## Adjust delivery failure management {#delivery-failure-management}

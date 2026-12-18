@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2105'
-ht-degree: 83%
+source-wordcount: '2139'
+ht-degree: 81%
 ---
 # データパッケージの使用{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データ設定を書き出して別のAdobe Campaign環境に統合できるように、パッケージの種類の選択、パッケージの書き出し、パッケージ定義の管理、パッケージの読み込みを行う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## パッケージの基本を学ぶ {#gs-data-packages}
 
@@ -60,7 +66,7 @@ ht-degree: 83%
 
 Campaign データパッケージでは、Adobe Campaign データベースのエンティティがXML ファイルに表示されます。 パッケージでは、各エンティティがそのすべてのデータと共に表されます。
 
-このページでは、作成および管理する&#x200B;**カスタム** データパッケージについて説明します。 Campaign機能を提供するパッケージは&#x200B;**組み込みパッケージ**&#x200B;で、Adobeがインストールおよび管理します。 詳しくは、[組み込みパッケージ &#x200B;](../architecture/built-in-packages.md)を参照してください。
+このページでは、作成および管理する&#x200B;**カスタム** データパッケージについて説明します。 Campaign機能を提供するパッケージは&#x200B;**組み込みパッケージ**&#x200B;で、Adobeがインストールおよび管理します。 詳しくは、[組み込みパッケージ ](../architecture/built-in-packages.md)を参照してください。
 
 **データパッケージ**&#x200B;の原則とは、データの設定をエクスポートして別の Adobe Campaign 環境内に組み込むことです。 この[節](#data-package-best-practices)では、一貫したデータパッケージのセットを維持する方法を説明します。
 
@@ -128,13 +134,13 @@ XML ドキュメントの先頭と末尾には必ず `<package>` 要素を記述
 1. エクスプローラーの&#x200B;**[!UICONTROL ツール／詳細設定／パッケージをエクスポート...]** メニュー経由でパッケージエクスポートアシスタントを参照します。
 1. [パッケージのタイプ](#types-of-packages)を選択します。
 
-   ![&#x200B; ユーザーパッケージ、プラットフォームパッケージおよび管理者パッケージオプションを含むパッケージ書き出しウィザード、ユーザーパッケージが選択されました](assets/package_type.png)
+   ![ ユーザーパッケージ、プラットフォームパッケージおよび管理者パッケージオプションを含むパッケージ書き出しウィザード、ユーザーパッケージが選択されました](assets/package_type.png)
 
 1. 「**追加**」ボタンをクリックして、パッケージとしてエクスポートするエンティティを選択します。
 
    >[!CAUTION]
    >
-   >**[!UICONTROL オファーカテゴリ]**、**[!UICONTROL オファー環境]**、**[!UICONTROL プログラム]**&#x200B;または&#x200B;**[!UICONTROL プラン]**&#x200B;の種類のフォルダーを書き出す場合、データが失われる可能性があるため、**xtk:folder**&#x200B;を選択しないでください。 フォルダーに対応するエンティティを選択します。オファーカテゴリの場合は&#x200B;**nms:offerCategory**、オファー環境の場合は&#x200B;**nms:offerEnv**、プログラムの場合は&#x200B;**nms:program**、プランの場合は&#x200B;**nms:plan**。
+   >**[!UICONTROL オファーカテゴリ]**、**[!UICONTROL オファー環境]**、**[!UICONTROL プログラム]**&#x200B;または&#x200B;**[!UICONTROL プラン]**&#x200B;の種類のフォルダーを書き出す場合、データが失われる可能性があるため、**xtk:folder**&#x200B;を選択しないでください。 オファーカテゴリのフォルダーに対応するエンティティはSelectです。オファーカテゴリの場合は&#x200B;**nms:offerCategory**、オファー環境の場合は&#x200B;**nms:offerEnv**、プログラムの場合は&#x200B;**nms:program**、プランの場合は&#x200B;**nms:plan**。
 
    エンティティのエクスポート処理の流れは、依存関係メカニズムによってコントロールされます。 詳しくは、[依存関係の管理](#manage-dependencies)を参照してください。
 
@@ -142,7 +148,7 @@ XML ドキュメントの先頭と末尾には必ず `<package>` 要素を記述
 
    >[!NOTE]
    >
-   >クエリエディターは、[&#x200B; クエリを作成](../../automation/workflow/query.md#creating-a-query)に表示されます。
+   >クエリエディターは、[ クエリを作成](../../automation/workflow/query.md#creating-a-query)に表示されます。
 
 1. 「**[!UICONTROL 次へ]**」をクリックし、エクスポートしたデータの並べ替え順序を選択します。
 
@@ -253,9 +259,9 @@ template="xtk:folder" pkgAdmin="@id != 0">
 
 ### パッケージ定義へのエンティティの追加 {#add-entities-to-a-package-definition}
 
-「**[!UICONTROL コンテンツ]**」タブで「**[!UICONTROL 追加]**」ボタンをクリックし、パッケージとしてエクスポートするエンティティを選択します。 エンティティを選択する際のベストプラクティスは、[&#x200B; パッケージ内の一連のオブジェクトの書き出し](#export-a-set-of-objects-in-a-package)に記載されています。
+「**[!UICONTROL コンテンツ]**」タブで「**[!UICONTROL 追加]**」ボタンをクリックし、パッケージとしてエクスポートするエンティティを選択します。 エンティティを選択する際のベストプラクティスは、[ パッケージ内の一連のオブジェクトの書き出し](#export-a-set-of-objects-in-a-package)に記載されています。
 
-![&#x200B; エンティティを書き出しダイアログにスキーマが一覧表示されているパッケージ定義の「追加」ボタンを含むコンテンツタブ &#x200B;](assets/packagedefinition_addentities.png)
+![ エンティティを書き出しダイアログにスキーマが一覧表示されているパッケージ定義の「追加」ボタンを含むコンテンツタブ ](assets/packagedefinition_addentities.png)
 
 エンティティは、インスタンス内の場所から直接パッケージ定義に追加できます。 これをおこなうには、以下の手順に従います。
 
@@ -263,7 +269,7 @@ template="xtk:folder" pkgAdmin="@id != 0">
 
 1. **[!UICONTROL パッケージ定義に追加]**&#x200B;を選択し、エンティティを追加するパッケージ定義を選択します。
 
-1. エンティティはパッケージ定義に追加され、パッケージとともに書き出されます（[&#x200B; パッケージ定義からのパッケージの書き出し](#export-packages-from-a-package-definition)を参照）。
+1. エンティティはパッケージ定義に追加され、パッケージとともに書き出されます（[ パッケージ定義からのパッケージの書き出し](#export-packages-from-a-package-definition)を参照）。
 
 ### パッケージ定義の生成の設定 {#configure-package-definitions-generation}
 
@@ -306,7 +312,7 @@ template="xtk:folder" pkgAdmin="@id != 0">
 
 ### 組み込みパッケージ {#install-a-standard-package}
 
-Adobeは、組み込みパッケージをCampaign v8にインストールして管理します。 詳しくは、[組み込みパッケージ &#x200B;](../architecture/built-in-packages.md)を参照してください。
+Adobeは、組み込みパッケージをCampaign v8にインストールして管理します。 詳しくは、[組み込みパッケージ ](../architecture/built-in-packages.md)を参照してください。
 
 ## データパッケージのベストプラクティス {#data-package-best-practices}
 

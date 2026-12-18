@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '248'
-ht-degree: 81%
+source-wordcount: '286'
+ht-degree: 70%
 ---
 # データの読み込み（RDBMS）{#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** データソースとテーブルを選択し、収集するデータを選択し、フィルターを定義して、外部データベースに直接アクセスし、ターゲティングに必要なデータのみを収集できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL データの読み込み（RDBMS）]**」アクティビティでは、外部データベースに直接アクセスし、ターゲティングに必要なデータを収集できます。
 
@@ -47,7 +51,7 @@ ht-degree: 81%
 
    対応するフィールドに入力したテーブル名は、外部テンプレート内のデータを収集するテンプレートとして使用されます。 ワークフローによって処理されるテーブル名は、データの読み取りアクティビティのインバウンドトランジションによって自動生成または伝達されます。 使用するテーブルを選択するには、「**[!UICONTROL 詳細...]**」リンクをクリックし、「**[!UICONTROL トランジションで指定]**」または「**[!UICONTROL 手動で指定]**」オプションを選択します。
 
-   ![&#x200B; テーブル名の選択の詳細パラメーター：テンプレートと同じ、遷移で指定された、明示的な](assets/s_advuser_wf_sgbd_sample_5.png)
+   ![ テーブル名の選択の詳細パラメーター：テンプレートと同じ、遷移で指定された、明示的な](assets/s_advuser_wf_sgbd_sample_5.png)
 
 1. 「**[!UICONTROL 抽出する列を選択...]**」リンクをクリックして、収集するデータをデータベース内で選択します。
 

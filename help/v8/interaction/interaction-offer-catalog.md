@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 911096e2-0307-46a8-873c-ee2248b8e3e8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/mEif2EAPpb8XtjHY-eWxEfnRS-zdx5ezYI1Td9JPbG0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -22,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '494'
-ht-degree: 68%
+source-wordcount: '531'
+ht-degree: 64%
 ---
 # オファーカタログの作成
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;実施期間を含むオファーカテゴリを作成し、フォールバックカテゴリを追加して、より重いオファーが利用できない場合に、受信者がこのカテゴリから少なくとも1つのオファーを受け取れるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **オファーマネージャー**&#x200B;は、オファーカタログの作成を担当します。
 
@@ -45,11 +52,11 @@ ht-degree: 68%
 
 1. **[!UICONTROL オファーカタログ]** フォルダーを参照します。
 
-   オファー – デザインと環境 – 受信者![&#128279;](assets/offer_cat_create_001.png)の下でオファーカタログフォルダーが選択された エクスプローラーツリー
+   オファー – デザインと環境 – 受信者](assets/offer_cat_create_001.png)の下でオファーカタログフォルダーが選択された![ エクスプローラーツリー
 
 1. 右クリックし、ドロップダウンリストから「**[!UICONTROL 新しい「オファーカテゴリ」フォルダーを作成]**」を選択します。
 
-   オファーカタログの![&#x200B; コンテキストメニューで「新しいオファーカテゴリを作成」フォルダーオプションが強調表示されている](assets/offer_cat_create_002.png)
+   オファーカタログの![ コンテキストメニューで「新しいオファーカテゴリを作成」フォルダーオプションが強調表示されている](assets/offer_cat_create_002.png)
 
 1. カテゴリの名前を変更します。 「**[!UICONTROL 一般]**」タブを使用して、後でラベルを編集することもできます。
 
@@ -63,7 +70,7 @@ ht-degree: 68%
 
    * 「**[!UICONTROL 実施要件]**」タブで、実施日を割り当てます。
 
-     ![開始日フィールドと終了日フィールド、カレンダーを開き、ターゲットフィルターのクエリを編集リンクを含む「実施要件」タブ &#x200B;](assets/offer_cat_create_004.png)
+     ![開始日フィールドと終了日フィールド、カレンダーを開き、ターゲットフィルターのクエリを編集リンクを含む「実施要件」タブ ](assets/offer_cat_create_004.png)
 
    * **[!UICONTROL クエリを編集]**&#x200B;して、オファーのターゲットにフィルターを適用します。
 
@@ -83,4 +90,4 @@ ht-degree: 68%
 1. 「**[!UICONTROL 実地要件]**」タブをクリックし、「**[!UICONTROL レコメンデーションにこのカテゴリを常に含める]**」チェックボックスをオンにします。
 1. 「**[!UICONTROL 保存]**」をクリックします。
 
-   ![常にこのカテゴリを選択した推奨事項に含めるカテゴリの適格性タブ &#x200B;](assets/offer_cat_default_001.png)
+   ![常にこのカテゴリを選択した推奨事項に含めるカテゴリの適格性タブ ](assets/offer_cat_default_001.png)

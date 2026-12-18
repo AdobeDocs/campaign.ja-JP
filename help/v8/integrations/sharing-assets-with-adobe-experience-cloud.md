@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 100%
+source-wordcount: '193'
+ht-degree: 81%
 ---
 # アセットを Adobe Experience Cloud と共有する{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;電子メール配信またはランディングページを編集する際に、Adobe Experience Cloud ライブラリからアセットを配置して、マーケティングに対応したアセットの一元的なリポジトリを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 [Experience Cloud Assets](https://experienceleague.adobe.com/ja/docs/core-services/interface/services/audiences/overview){target="_blank"} は、複数のソリューション間で共有できるマーケティング用アセットの単一の一元的なリポジトリを提供します。 アセットとは、デジタルドキュメント、画像、ビデオまたはオーディオファイルを表します。
 

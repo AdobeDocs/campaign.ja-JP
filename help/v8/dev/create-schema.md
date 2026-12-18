@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '540'
-ht-degree: 79%
+source-wordcount: '582'
+ht-degree: 73%
 ---
 # 新しいスキーマの作成 {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データスキーマノードを開き、「編集」、「プレビュー」、「ドキュメント」タブでスキーマを確認し、データベース構造を更新して対応するテーブルを生成できるように、新しいテーブルのスキーマを作成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 スキーマを編集、作成および設定するには、Adobe Campaign クライアントコンソールの&#x200B;**[!UICONTROL 管理／設定／データスキーマ]**&#x200B;ノードをクリックします。
 
@@ -47,7 +53,7 @@ ht-degree: 79%
 >
 >ビルトインデータスキーマは、Adobe Campaign コンソールの管理者のみが削除できます。
 
-管理、設定、およびデータスキーマノードがハイライト表示された![&#x200B; エクスプローラーツリー。](assets/schema_navtree.png)
+管理、設定、およびデータスキーマノードがハイライト表示された![ エクスプローラーツリー。](assets/schema_navtree.png)
 
 「**[!UICONTROL 編集]**」タブには、スキーマの XML コンテンツが表示されます。
 
@@ -76,7 +82,7 @@ ht-degree: 79%
 1. Adobe Campaign ツリーの&#x200B;**[!UICONTROL 管理／設定／データスキーマ]**&#x200B;ノードを編集し、「**[!UICONTROL 新規]**」をクリックします。
 1. 「**[!UICONTROL データテンプレートに新しいテーブルを作成]**」オプションを選択し、「**[!UICONTROL 次へ]**」をクリックします。
 
-   選択したデータテンプレートに新しいテーブルを作成するデータスキーマウィザードの![&#x200B; スキーマタイプページ。](assets/create_new_schema.png)
+   選択したデータテンプレートに新しいテーブルを作成するデータスキーマウィザードの![ スキーマタイプページ。](assets/create_new_schema.png)
 
 1. テーブル名と名前空間を指定します。
 
@@ -140,4 +146,4 @@ ht-degree: 79%
 
    ![契約スキーマのリスト所有者、共同所有者、契約番号、およびサブスクリプション日付属性の「構造」タブ。](assets/configuration_structure.png)
 
-1. データベース構造を更新して、スキーマのリンク先となるテーブルを作成します。 詳しくは、[&#x200B; データベース構造の更新](update-database-structure.md)を参照してください。
+1. データベース構造を更新して、スキーマのリンク先となるテーブルを作成します。 詳しくは、[ データベース構造の更新](update-database-structure.md)を参照してください。

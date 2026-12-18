@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '632'
-ht-degree: 93%
+source-wordcount: '666'
+ht-degree: 94%
 ---
 # オーディエンスのインポートおよびエクスポート{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** Audience ManagerからAdobe Campaignにオーディエンスを読み込み、ワークフローを使用してCampaign オーディエンスを書き出し、同期後に新しいオーディエンスを検索して使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## オーディエンスのインポート {#importing-an-audience}
 
@@ -48,7 +52,7 @@ ht-degree: 93%
 
    ![](assets/aam_import_audience.png)
 
-1. 開いたウィンドウで、**[!UICONTROL 共有オーディエンスを選択]**&#x200B;をクリックして、他の[!DNL Adobe CX Enterprise] ソリューションから利用可能な共有オーディエンス/セグメントのリストに移動します。
+1. 開いたウィンドウで、「**[!UICONTROL 共有オーディエンスを選択]**」をクリックして、他の [!DNL Adobe CX Enterprise] ソリューションから使用可能な共有オーディエンス／セグメントのリストに移動します。
 1. オーディエンスを選択し、確定します。 オーディエンスの情報は自動的に追加されます。
 
    共有オーディエンスをインポートするには、Admin Console で&#x200B;**[!UICONTROL オーディエンスライブラリ]**&#x200B;製品を割り当てられた、Audience Manager の管理者である必要があります。 詳しくは、[Admin Console のドキュメント](https://helpx.adobe.com/jp/enterprise/managing/user-guide.html)を参照してください。
@@ -99,7 +103,7 @@ Audience Manager からセグメントを直接インポートする場合は、
 
 オーディエンスがエクスポートされます。 オーディエンス保存アクティビティには、アウトバンドトランジションが 2 種類あります。 主なトランジションは、エクスポートに成功した受信者を含みます。 追加トランジションは、訪問者 ID または宣言済み ID でマッピングできなかった受信者を含みます。
 
-ソリューション間の同期には 24～36 時間かかります。 この期間が終了すると、新しいオーディエンスを検索して、他の[!DNL CX Enterprise]のソリューションで再利用できるようになります。 Adobe Campaign の共有オーディエンスを使用する方法について詳しくは、この[ドキュメント](https://experienceleague.adobe.com/ja/docs/core-services/interface/services/audiences/create){target="_blank"}を参照してください。
+ソリューション間の同期には 24～36 時間かかります。 同期が終了すると、新しいオーディエンスを検索できるようになり、そのオーディエンスを他の [!DNL CX Enterprise] ソリューションで再利用することができます。 Adobe Campaign の共有オーディエンスを使用する方法について詳しくは、この[ドキュメント](https://experienceleague.adobe.com/ja/docs/core-services/interface/services/audiences/create){target="_blank"}を参照してください。
 
 >[!NOTE]
 >

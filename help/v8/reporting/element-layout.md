@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '514'
+ht-degree: 92%
 ---
 # 要素のレイアウト{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、各ページのオプションを定義する方法、ヘッダーとフッターを追加する方法、およびテキストサブタブを使用して、レポートで使用するテキストを一元化し、それらの翻訳を管理する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 [ここで](creating-a-chart.md#chart-types-and-variants)詳しく説明されている様々なグラフに加えて、表示を調整したり、レポートページに要素を追加したりできます。
 

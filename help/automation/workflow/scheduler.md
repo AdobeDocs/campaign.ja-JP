@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 76%
+source-wordcount: '516'
+ht-degree: 70%
 ---
 # スケジューラー {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、システムのパフォーマンス低下やデータベースの混雑を回避するために頻度を制限するなど、スケジューラーのベストプラクティスを適用する方法と、スケジューラーアクティビティのアクティブ化頻度と有効期間を設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **スケジューラー**&#x200B;は、スケジュールで指定された時間にトランジションを有効化する永続的なタスクです。
 
@@ -50,22 +54,22 @@ ht-degree: 76%
 
 スケジューラーは、トランジションの有効化スケジュールを定義します。 設定するには、グラフィックオブジェクトをダブルクリックして、「**[!UICONTROL 変更...]**」をクリックします。
 
-![実行頻度を定義するために使用される「変更」ボタンを含むスケジューラーアクティビティダイアログ &#x200B;](assets/s_user_segmentation_scheduler.png)
+![実行頻度を定義するために使用される「変更」ボタンを含むスケジューラーアクティビティダイアログ ](assets/s_user_segmentation_scheduler.png)
 
 ウィザードを使用して、アクティビティの頻度と有効期限を定義できます。 設定手順は、以下のとおりです。
 
 1. 有効化の頻度を選択し、「**[!UICONTROL 次へ]**」をクリックします。
 
-   ![&#x200B; スケジュール編集ウィザード、頻度タイプの選択：1日に数回、毎日、毎週、毎月、一度](assets/s_user_segmentation_scheduler2.png)
+   ![ スケジュール編集ウィザード、頻度タイプの選択：1日に数回、毎日、毎週、毎月、一度](assets/s_user_segmentation_scheduler2.png)
 
 1. 有効化する時間と曜日を指定します。 この手順のパラメーターは、前の手順で選択した頻度によって決まります。 アクティビティを 1 日に何度も起動するように選択した場合、設定は以下のようになります。
 
-   ![&#x200B; スケジュール編集ウィザード、1日に何度も：選択した時間と曜日の選択での時間選択](assets/s_user_segmentation_scheduler3.png)
+   ![ スケジュール編集ウィザード、1日に何度も：選択した時間と曜日の選択での時間選択](assets/s_user_segmentation_scheduler3.png)
 
 1. スケジュールの有効期限を定義するか、実行回数を指定します。
 
-   ![&#x200B; スケジュール編集ウィザード、有効期間：永続的な有効、有効な開始日と終了日、または最大反復回数](assets/s_user_segmentation_scheduler4.png)
+   ![ スケジュール編集ウィザード、有効期間：永続的な有効、有効な開始日と終了日、または最大反復回数](assets/s_user_segmentation_scheduler4.png)
 
 1. 設定を確認して、「**[!UICONTROL 完了]**」をクリックして保存します。
 
-   ![&#x200B; スケジュール編集ウィザード、概要：スケジュールの説明と次の起動時間のリスト（終了ボタン付き） &#x200B;](assets/s_user_segmentation_scheduler5.png)
+   ![ スケジュール編集ウィザード、概要：スケジュールの説明と次の起動時間のリスト（終了ボタン付き） ](assets/s_user_segmentation_scheduler5.png)

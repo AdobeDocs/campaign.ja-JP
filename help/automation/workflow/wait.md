@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '207'
-ht-degree: 93%
+source-wordcount: '242'
+ht-degree: 79%
 ---
 # 待機{#wait}
 
+>[!BEGINSHADEBOX]
 
+**このページで：**&#x200B;待機アクティビティの遅延を数秒から数か月に設定し、他のタスクの実行をブロックすることなく、選択した単位で期間を入力する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**待機**」アクティビティは、数秒から数ヶ月間の任意の遅延時間が経過した後で、トランジションを有効化します。 待機は、ほかのタスクの実行をブロックしません。ワークフローは、このタスクが保留になっている間に並行してタスクを実行できます。
 

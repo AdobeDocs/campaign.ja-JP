@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 72%
+source-wordcount: '1183'
+ht-degree: 70%
 ---
 # オファーの作成
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファーの作成方法、実施期間とフィルターの設定方法、重みを割り当てて、エンジンが複数のオファーを決定し、そのコンテンツを定義し、プレビューできるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーを作成するには、以下の手順に従います。
 
@@ -60,7 +67,7 @@ ht-degree: 72%
 
 オファーの「**[!UICONTROL 実施要件]**」タブで、オファーの実施期間を定義します。 ドロップダウンリストを使用して、カレンダーの開始日と終了日を選択します。
 
-![&#x200B; オファーの実施期間の開始日と終了日のドロップダウンカレンダーが表示された「実施要件」タブ。](assets/offer_eligibility_create_002.png)
+![ オファーの実施期間の開始日と終了日のドロップダウンカレンダーが表示された「実施要件」タブ。](assets/offer_eligibility_create_002.png)
 
 この期間以外では、オファーは選択されません。 オファーカテゴリの実施要件となる日付も設定している場合は、より厳しい制限期間が適用されます。
 
@@ -70,11 +77,11 @@ ht-degree: 72%
 
 フィルターを適用するには、「**[!UICONTROL クエリを編集]**」リンクをクリックし、適用するフィルターを選択します。
 
-![適格性タブのクエリを編集リンクから開いたターゲティングフィルター条件を選択ウィザード。](assets/offer_eligibility_create_003.png)
+![Select ターゲティングフィルタリング条件ウィザード。実施要件タブの「クエリを編集」リンクから開きます。](assets/offer_eligibility_create_003.png)
 
 定義済みのフィルターが既に作成されている場合は、それをユーザーフィルターのリストから選択できます。 [詳細情報](interaction-predefined-filters.md)
 
-![&#x200B; ターゲティングウィザードのユーザーフィルターリスト。選択したフィルターが適用され、一致する受信者のプレビューが表示されます。](assets/offer_eligibility_create_004.png)
+![ ターゲティングウィザードのユーザーフィルターリスト。選択したフィルターが適用され、一致する受信者のプレビューが表示されます。](assets/offer_eligibility_create_004.png)
 
 ### オファーの重み付けの設定 {#offer-weight}
 
@@ -128,13 +135,13 @@ ht-degree: 72%
 
 概要を表示するには、「**[!UICONTROL スケジュールおよび実施要件ルール]**」リンクをクリックします。
 
-![&#x200B; スケジュールと実施要件ルールのリンクがハイライト表示されたオファーダッシュボード。](assets/offer_eligibility_create_005.png)
+![ スケジュールと実施要件ルールのリンクがハイライト表示されたオファーダッシュボード。](assets/offer_eligibility_create_005.png)
 
 ## オファーコンテンツの作成 {#creating-the-offer-content}
 
 「**[!UICONTROL コンテンツ]**」タブでオファーの内容を定義します。
 
-![&#x200B; タイトル、宛先URL、画像URL フィールド、HTML コンテンツエディターを含むオファーの「コンテンツ」タブ。](assets/offer_content_create_001.png)
+![ タイトル、宛先URL、画像URL フィールド、HTML コンテンツエディターを含むオファーの「コンテンツ」タブ。](assets/offer_content_create_001.png)
 
 1. オファーコンテンツの各種パラメーターに値を入力します。
 
@@ -158,13 +165,13 @@ ht-degree: 72%
       </div>
    ```
 
-   提案が承認されたときに[&#x200B; オファーのステータス &#x200B;](interaction-offer-spaces.md#configuring-the-status-when-the-proposition-is-accepted)で承認URLを定義する方法について説明します。
+   提案が承認されたときに[ オファーのステータス ](interaction-offer-spaces.md#configuring-the-status-when-the-proposition-is-accepted)で承認URLを定義する方法について説明します。
 
-   ![&#x200B; コンテンツ タブにタイトル、宛先URL、画像URL、およびコンテンツ定義リンクが入力されています。](assets/offer_content_create_002.png)
+   ![ コンテンツ タブにタイトル、宛先URL、画像URL、およびコンテンツ定義リンクが入力されています。](assets/offer_content_create_002.png)
 
    オファースペースの設定時に定義した必須フィールドを確認するには、「**[!UICONTROL コンテンツ定義]**」リンクをクリックして一覧を表示します。 [詳細情報](interaction-offer-spaces.md)
 
-   ![&#x200B; コンテンツ定義ダイアログ リスト、各オファースペースに必要なコンテンツ フィールド。](assets/offer_content_create_003.png)
+   ![ コンテンツ定義ダイアログ リスト、各オファースペースに必要なコンテンツ フィールド。](assets/offer_content_create_003.png)
 
    この例では、オファーには、タイトル、画像、HTML コンテンツ、宛先 URL を含める必要があります。
 
@@ -176,11 +183,11 @@ ht-degree: 72%
 
 1. 「**[!UICONTROL プレビュー]**」タブをクリックします。
 
-   ![&#x200B; オファーの「プレビュー」タブ。各オファースペースのプレビュー表示を一覧表示します。](assets/offer_preview_create_001.png)
+   ![ オファーの「プレビュー」タブ。各オファースペースのプレビュー表示を一覧表示します。](assets/offer_preview_create_001.png)
 
 1. 表示したいオファーの表示域を選択します。
 
-   ![&#x200B; レンダリングされたオファーコンテンツを表示するために、電子メール/クライアント表現が展開されたプレビュータブが展開されました。](assets/offer_preview_create_002.png)
+   ![ レンダリングされたオファーコンテンツを表示するために、電子メール/クライアント表現が展開されたプレビュータブが展開されました。](assets/offer_preview_create_002.png)
 
 1. オファーコンテンツがパーソナライズされている場合、パーソナライゼーションを表示するオファーターゲットを選択します。
 
@@ -202,13 +209,13 @@ Creating hypotheses is detailed in [this page](../../automation/response/about-r
 
 オファーを承認して有効化すると、**ライブ**&#x200B;環境で利用できるようになります。
 
-詳しくは、[&#x200B; オファーコンテンツの承認](approving-and-activating-an-offer.md#approving-offer-content)を参照してください。
+詳しくは、[ オファーコンテンツの承認](approving-and-activating-an-offer.md#approving-offer-content)を参照してください。
 
 ## オファープレゼンテーションの管理{#offer-presentation}
 
 Campaign では、プレゼンテーションルールを使用してオファーの提案のフローを制御できます。 Campaign インタラクションに固有のこれらのルールを、「**タイポロジルール**」と呼びます。 タイポロジルールを利用すると、既に受信者に送信された提案の履歴に基づいてオファーを除外できます。 ルールは環境内で参照されます。
 
-詳しくは、[&#x200B; オファープレゼンテーションの管理](managing-offer-presentation.md)を参照してください。
+詳しくは、[ オファープレゼンテーションの管理](managing-offer-presentation.md)を参照してください。
 
 ## オファーのシミュレーション
 
@@ -216,4 +223,4 @@ Campaign では、プレゼンテーションルールを使用してオファ�
 
 シミュレーションでは、オファーやプレゼンテーションルールにあらかじめ適用されているコンテキストと実施要件ルールが考慮されます。 シミュレーションであればターゲットの受信者に影響を与えないので、実際にターゲットにオファーをおこなったり、過剰や過少に勧誘したりしなくても、オファーの提案をさまざまなバージョンでテストして調整できます。
 
-オファーシミュレーションについて詳しくは、[&#x200B; オファーシミュレーションについて](about-offers-simulation.md)を参照してください。
+オファーシミュレーションについて詳しくは、[ オファーシミュレーションについて](about-offers-simulation.md)を参照してください。

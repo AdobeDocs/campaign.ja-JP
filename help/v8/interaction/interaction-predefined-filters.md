@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 60%
+source-wordcount: '289'
+ht-degree: 52%
 ---
 # 定義済みフィルターの作成{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、フィールド、演算子および値を選択して結果をプレビューすることにより、事前に定義されたフィルターを作成する方法を説明します。これにより、オファーの作成中に簡単に再利用できる実施要件ルールを定義できます。
+
+>[!ENDSHADEBOX]
 
 定義済みのフィルターを作成すると、オファーの作成時に簡単に再利用できるターゲット母集団の実施要件ルールを定義できます。 定義済みフィルターは各環境に固有で、オファーのパラメーターが考慮されます。
 
@@ -45,19 +52,19 @@ ht-degree: 60%
 
 1. **[!UICONTROL 管理]**&#x200B;フォルダーで「**[!UICONTROL 定義済みオファーフィルター]**」を選択します。
 
-   ![&#x200B; オファー – 管理](assets/offer_filter_create_005.png)で定義済みオファーフィルターノードが選択されたデザインツリー
+   ![ オファー – 管理](assets/offer_filter_create_005.png)で定義済みオファーフィルターノードが選択されたデザインツリー
 
 1. 「**[!UICONTROL 新規]**」をクリックします。
 
-   ![新しいボタンがハイライト表示され、年齢フィルターがリスト表示された定義済みオファーフィルターリスト &#x200B;](assets/offer_filter_create_001.png)
+   ![新しいボタンがハイライト表示され、年齢フィルターがリスト表示された定義済みオファーフィルターリスト ](assets/offer_filter_create_001.png)
 
 1. 後でフィルターを識別できるように、ラベルを変更します。
 
-   ![&#x200B; ラベル フィールドが電子メールチャネル &#x200B;](assets/offer_filter_create_002.png)に設定されたアプリケーションフィルターダイアログ
+   ![ ラベル フィールドが電子メールチャネル ](assets/offer_filter_create_002.png)に設定されたアプリケーションフィルターダイアログ
 
 1. フィルター条件が関係するフィールドを選択します。
 
-   ![受信者フィールドから選択した電子メールフィールドを含む式ダイアログを選択](assets/offer_filter_create_003.png)
+   ![受信者フィールドから選択した電子メールフィールドを含む式ダイアログをSelectします](assets/offer_filter_create_003.png)
 
 1. 必要に応じて演算子と値を選択して、クエリを保存します。
 
@@ -65,4 +72,4 @@ ht-degree: 60%
 
 1. 「**[!UICONTROL プレビュー]**」をクリックし、フィルターの適用結果を表示します。
 
-   フィルターに一致する受信者を一覧表示する電子メールチャネルフィルターの「![&#x200B; プレビュー」タブ &#x200B;](assets/offer_filter_create_006.png)
+   フィルターに一致する受信者を一覧表示する電子メールチャネルフィルターの「![ プレビュー」タブ ](assets/offer_filter_create_006.png)

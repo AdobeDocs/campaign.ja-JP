@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '368'
-ht-degree: 67%
+source-wordcount: '401'
+ht-degree: 61%
 ---
 # スキーマの拡張{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;拡張スキーマを作成し、データベース構造を更新し、入力フォームを調整して、実装のニーズに合わせてCampaign データモデルをカスタマイズする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 テクニカルユーザーは、既存のスキーマへの要素の追加、スキーマ内の要素の変更、要素の削除など、実装のニーズに合わせて Campaign データモデルをカスタマイズできます。
 
@@ -61,15 +67,15 @@ Campaignの組み込みテーブルとそのインタラクションについて
 1. エクスプローラーの&#x200B;**[!UICONTROL 管理／設定／データスキーマー]**&#x200B;フォルダーに移動します。
 1. 「**新規**」ボタンをクリックし、「**[!UICONTROL 拡張スキーマを使用してテーブルのデータを拡張する]**」を選択します。
 
-   選択した拡張スキーマを使用してテーブル内のデータを拡張する![&#x200B; スキーマタイプの手順](assets/extend-schema-option.png)
+   選択した拡張スキーマを使用してテーブル内のデータを拡張する![ スキーマタイプの手順](assets/extend-schema-option.png)
 
 1. 拡張するビルトインスキーマを特定し、選択します。
 
-   ![受信者（nms）が選択された状態で、受信者でフィルタリングされたSource スキーマ選択ダイアログ &#x200B;](assets/extend-schema-select.png)
+   ![受信者（nms）が選択された状態で、受信者でフィルタリングされたSource スキーマ選択ダイアログ ](assets/extend-schema-select.png)
 
    慣例に従い、拡張スキーマにビルトインスキーマと同じ名前を付け、カスタム名前空間を使用します。  一部の名前空間は社内専用であることに注意してください。 [詳細情報](schemas.md#reserved-namespaces)
 
-   名前空間のケース、名前の受信者、ラベルの受信者![&#128279;](assets/extend-schema-validate.png)を含む拡張スキーマの スキーマパラメーターステップ
+   名前空間のケース、名前の受信者、ラベルの受信者](assets/extend-schema-validate.png)を含む拡張スキーマの![ スキーマパラメーターステップ
 
 1. スキーマエディタで、コンテキストメニューを使用して必要な要素を追加し、保存します。
 

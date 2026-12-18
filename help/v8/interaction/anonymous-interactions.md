@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 79%
+source-wordcount: '519'
+ht-degree: 73%
 ---
 # 匿名インタラクション {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、匿名の環境を作成し、ブラウザーの履歴から訪問者を特定し、未特定の訪問者のデータを保存して、このタイプの訪問者に特化したオファーを提案する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 匿名インタラクション向けの環境 {#environment-for-anonymous-interactions}
 
@@ -49,7 +55,7 @@ ht-degree: 79%
 
 アウトバウンドインタラクションと同様に、インバウンドインタラクションは、カテゴリとオファーで構成されるオファーカタログに整理されます。
 
-カテゴリとスペースを作成するには、識別された訪問者と同じプロセスを適用します。 [&#x200B; オファーカテゴリの作成](interaction-offer-catalog.md#creating-offer-categories)および[&#x200B; オファー環境の作成](interaction-env.md#create-an-offer-environment)を参照してください。
+カテゴリとスペースを作成するには、識別された訪問者と同じプロセスを適用します。 [ オファーカテゴリの作成](interaction-offer-catalog.md#creating-offer-categories)および[ オファー環境の作成](interaction-env.md#create-an-offer-environment)を参照してください。
 
 ## 匿名の訪問者 {#anonymous-visitors}
 

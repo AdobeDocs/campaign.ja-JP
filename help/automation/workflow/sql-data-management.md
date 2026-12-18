@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '468'
-ht-degree: 84%
+source-wordcount: '503'
+ht-degree: 78%
 ---
 # SQL データ管理{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;前提条件を確認する方法を説明します。SQL データ管理アクティビティを設定し、スクリプトサンプルを使用して、独自のSQL スクリプトを作成して作業テーブルを作成および設定できるようにします。
+
+>[!ENDSHADEBOX]
 
 「**SQL データ管理**」アクティビティでは、独自の SQL スクリプトを記述して、ワークテーブルを作成および設定する独自の SQL クエリを記述できます。
 
@@ -52,7 +58,7 @@ ht-degree: 84%
 * 解決策1 - `XtkSecurity_FeatureFlag_SqlSensitive`
 * 解決策2 - `XtkSecurity_SqlSensitive_Methods`
 
-詳細とベストプラクティスについては、[SQL コード &#x200B;](sql-code-and-javascript-code.md#important-notes)を参照してください。
+詳細とベストプラクティスについては、[SQL コード ](sql-code-and-javascript-code.md#important-notes)を参照してください。
 
 ## 「SQL データ管理」アクティビティの設定 {#configuring-the-sql-data-management-activity}
 
@@ -73,7 +79,7 @@ ht-degree: 84%
 
    または、専用の領域に SQL スクリプトを入力するか、コピーして貼り付けます。
 
-   ![送信スキーマ受信者と、受信する移行テーブル名を使用するSQL スクリプトを含むSQL データ管理アクティビティ &#x200B;](assets/sql_datamanagement.png)
+   ![送信スキーマ受信者と、受信する移行テーブル名を使用するSQL スクリプトを含むSQL データ管理アクティビティ ](assets/sql_datamanagement.png)
 
    このアクティビティでは、スクリプト内で次の変数を使用できます。
 

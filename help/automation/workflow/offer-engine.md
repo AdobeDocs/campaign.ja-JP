@@ -25,18 +25,24 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 81%
+source-wordcount: '217'
+ht-degree: 64%
 ---
 # オファーエンジン{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファースペース、連絡日、保持するオファー数を使用してオファーエンジンへの呼び出しを定義する方法を説明します。これにより、配信前にエンジンによって計算されたオファーでインバウンド母集団データをエンリッチできます。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL オファーエンジン]**&#x200B;アクティビティを使用して、配信に先立つオファーエンジンの呼び出しを定義できます。
 
 このアクティビティは、エンリッチメントアクティビティと同じ原則でエンジン呼び出しによって作動します。つまり、配信の前に、インバウンド母集団のデータを、エンジンによって自動生成されたオファーでエンリッチメントします。
 
-クエリとダイレクトメール配信の間にオファーエンジンアクティビティが配置された![&#x200B; ワークフロー図。](assets/int_offerengine_activity2.png)
+クエリとダイレクトメール配信の間にオファーエンジンアクティビティが配置された![ ワークフロー図。](assets/int_offerengine_activity2.png)
 
 クエリを設定した後におこなう作業（この[節](query.md)を参照）：
 
@@ -47,6 +53,6 @@ ht-degree: 81%
    >
    >このアクティビティを使用する場合、配信に使用されたオファーの提案のみが格納されます。
 
-   ![&#x200B; オファースペース、オファーカテゴリ、テーマ、計算する提案数、連絡日を含むオファーエンジンアクティビティ。](assets/int_offerengine_activity1.png)
+   ![ オファースペース、オファーカテゴリ、テーマ、計算する提案数、連絡日を含むオファーエンジンアクティビティ。](assets/int_offerengine_activity1.png)
 
 1. 次に、選択したチャネルに対応する配信アクティビティを設定します。 [クロスチャネル配信](cross-channel-deliveries.md)を参照してください。

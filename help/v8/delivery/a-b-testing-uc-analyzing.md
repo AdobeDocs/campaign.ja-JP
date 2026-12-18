@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 100%
+source-wordcount: '146'
+ht-degree: 73%
 ---
 # A/B テスト：結果を分析 {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、各テスト配信の対象となる受信者を確認し、開かれたかどうかを確認し、他の配信と比較して、最終的な配信に使用されるコンテンツを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 テストの配信が完了したら、どの受信者に配信をおこなったかをチェックし、開封の有無を確認します。
 

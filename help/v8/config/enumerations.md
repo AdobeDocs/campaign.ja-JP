@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '877'
-ht-degree: 83%
+source-wordcount: '909'
+ht-degree: 80%
 ---
 # 列挙の操作 {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;列挙の種類を操作し、フィールド値を標準化して、データ入力をより一貫性のあるものにし、クエリを簡素化できるようにエイリアス クレンジングを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 定義済みリスト（項目別リストとも呼ばれます）とは、特定のフィールドに入力するために使用できる値の事前定義済みリストです。 定義済みリストはフィールド値の標準化に役立ち、データ入力の一貫性を高め、クエリを簡素化します。
 

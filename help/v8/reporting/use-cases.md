@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1434'
-ht-degree: 100%
+source-wordcount: '1469'
+ht-degree: 97%
 ---
 # 分析レポートのユースケース {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、記述的分析アシスタントを使用して、母集団を探索し、定性データと定量データを分析し、受信者のトラッキングログを分析して、他の作業テーブルに関するレポートを生成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 母集団の分析 {#analyzing-a-population}
 

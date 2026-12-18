@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1873'
-ht-degree: 74%
+source-wordcount: '1907'
+ht-degree: 72%
 ---
 # キューブのカスタマイズ{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データのビニングによる値のグループ化、集計の使用、キューブ内の測定の定義とカスタマイズの方法を説明します。これにより、データの表示を簡素化し、大量のデータを操作できるようになります。
+
+>[!ENDSHADEBOX]
 
 ## データビニング {#data-binning}
 
@@ -127,7 +133,7 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 関係するレポートを更新するには、列挙を変更するだけです。 例えば、**Adobe** という値を作成し、**adobe.com** というエイリアスを追加すると、列挙レベルの Adobe 値でレポートが自動的に更新されます。
 
-![&#x200B; ドメイン列挙にneolane.com エイリアスを追加すると、レポートにNeolane行が追加されます。](assets/nmx_add_alias.png)
+![ ドメイン列挙にneolane.com エイリアスを追加すると、レポートにNeolane行が追加されます。](assets/nmx_add_alias.png)
 
 **[!UICONTROL ドメイン]**&#x200B;列挙は、ドメインのリストを表示するビルトインレポートの生成に使用されています。 これらのレポートの内容を調整するには、このリストを編集します。
 
@@ -156,7 +162,7 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 1. ディメンションとレベルを選択します。 ディメンションおよびレベルごとに、この手順を繰り返します。
 1. 「**[!UICONTROL ワークフロー]**」タブをクリックして、集計ワークフローを作成します。
 
-   * **[!UICONTROL スケジューラー]**&#x200B;アクティビティでは、計算の更新の頻度を定義できます。 スケジューラーについて詳しくは、[&#x200B; スケジューラーアクティビティの設定](../../automation/workflow/scheduler.md#configuring-scheduler-activity)を参照してください。
+   * **[!UICONTROL スケジューラー]**&#x200B;アクティビティでは、計算の更新の頻度を定義できます。 スケジューラーについて詳しくは、[ スケジューラーアクティビティの設定](../../automation/workflow/scheduler.md#configuring-scheduler-activity)を参照してください。
    * **[!UICONTROL 集計の更新]**&#x200B;アクティビティでは、適用する更新モード（完全更新または部分的更新）を選択できます。
 
      デフォルトでは、各計算時に完全更新が実行されます。 部分的更新を有効にするには、該当するオプションを選択し、更新の条件を定義します。
@@ -175,7 +181,7 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 1. 必要に応じて、および演算子によっては、演算に関係する式を選択します。
 
-   「**[!UICONTROL 詳細選択]**」ボタンをクリックすると、複雑な計算式を作成できます。 詳しくは、[&#x200B; クエリ &#x200B;](../../automation/workflow/query.md)を参照してください。
+   「**[!UICONTROL 詳細選択]**」ボタンをクリックすると、複雑な計算式を作成できます。 詳しくは、[ クエリ ](../../automation/workflow/query.md)を参照してください。
 
 1. 「**[!UICONTROL 測定データをフィルター]**」リンクをクリックすると、計算フィールドを制限し、データベース内の特定のデータにのみ適用できます。
 
@@ -197,7 +203,7 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 行を前後に移動して、表示順序を変更します。 次の例では、フランス語のデータをリストの末尾に移動しています。つまり、最後の列に表示されるようになります。
 
-![&#x200B; フランス語測定を末尾にドラッグすると、レポートの最後に列が移動する測定ウィンドウを設定します。](assets/cube-in-report-settings.png)
+![ フランス語測定を末尾にドラッグすると、レポートの最後に列が移動する測定ウィンドウを設定します。](assets/cube-in-report-settings.png)
 
 ### ディスプレイの設定 {#configuring-the-display}
 
@@ -211,13 +217,13 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 配色オプションでは、重要な値を強調表示して読みやすくすることができます。
 
-![色付けセクションを使用したピボットテーブルの設定：アクティベート、使用される測定、下限、上限およびカラースケール &#x200B;](assets/cube-pivot-table-color.png)
+![色付けセクションを使用したピボットテーブルの設定：アクティベート、使用される測定、下限、上限およびカラースケール ](assets/cube-pivot-table-color.png)
 
 ### 表示する測定のタイプの変更 {#changing-the-type-of-measure-displayed}
 
 各測定内で、適用する単位とフォーマット設定を定義できます。
 
-![&#x200B; メジャーのラベル、書式設定、小数点以下の桁数、単位および単位の配置を含むメジャーウィンドウを設定します。](assets/cube-pivot-table-config-units.png)
+![ メジャーのラベル、書式設定、小数点以下の桁数、単位および単位の配置を含むメジャーウィンドウを設定します。](assets/cube-pivot-table-config-units.png)
 
 ## レポートの共有 {#share-a-report}
 
@@ -225,7 +231,7 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 それには、「**[!UICONTROL レポートのプロパティを表示]**」アイコンをクリックし、「**[!UICONTROL レポートを共有]**」オプションを有効にします。
 
-「レポートを共有」オプションが「はい」に設定され、カテゴリと関連性のフィールドが追加された![&#x200B; レポートのプロパティ ダイアログ。](assets/cube_share_option.png)
+「レポートを共有」オプションが「はい」に設定され、カテゴリと関連性のフィールドが追加された![ レポートのプロパティ ダイアログ。](assets/cube_share_option.png)
 
 レポートのカテゴリと関連度を指定します。<!--For more on this, refer in [this page](../../reporting/using/configuring-access-to-the-report.md#report-display-context) to the **Display sequence** and **Defining the filtering options** sections.-->
 
@@ -261,8 +267,8 @@ bin を自動的に生成することもできます。 それには、「**[!UI
 
 行、列またはセルを選択するには、それを左クリックします。 選択を解除するには、もう一度クリックします。
 
-![&#x200B; ロンドン行が選択され、選択アイコンのフィルターが強調表示された状態でクライアントのレポートが表示されます。](assets/cube_create_filter_from_selection.png)
+![ ロンドン行が選択され、選択アイコンのフィルターが強調表示された状態でクライアントのレポートが表示されます。](assets/cube_create_filter_from_selection.png)
 
 フィルターが自動的に適用され、レポートの上のフィルターゾーンに追加されます。
 
-![&#x200B; レポートはロンドンでフィルタリングされ、レポートの上のフィルターエリアにCity = London フィルターが表示されます。](assets/cube_create_filter_display.png)
+![ レポートはロンドンでフィルタリングされ、レポートの上のフィルターエリアにCity = London フィルターが表示されます。](assets/cube_create_filter_display.png)

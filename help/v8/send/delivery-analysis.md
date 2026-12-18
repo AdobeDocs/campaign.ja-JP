@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 88%
+source-wordcount: '840'
+ht-degree: 85%
 ---
 # 配信分析 {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;配信分析を開始する方法、結果を読み取る方法、分析設定と承認モードを設定する方法を説明します。これにより、リスクを回避しながら分析を開始またはキャンセルできます。
+
+>[!ENDSHADEBOX]
 
 分析は配信の準備段階です。 ターゲットオーディエンスが定義され、メッセージコンテンツの準備とテストが完了したら、開始できます。 配信分析時に、ターゲット母集団が計算され、配信コンテンツが準備されます。 この段階が完了すると、配信は送信できる状態になります。
 
@@ -45,7 +52,7 @@ ht-degree: 88%
 
 1. 「**[!UICONTROL 分析]**」をクリックして、分析を手動で開始します。 分析の進捗状況がプログレスバーに表示されます。
 
-   配信分析中に、一連のチェックルールが適用されます。 これらのルールは、配信プロパティの「**[!UICONTROL タイポロジ]**」タブで選択する&#x200B;**タイポロジ**&#x200B;で定義されます。 タイポロジについて詳しくは、[&#x200B; キャンペーンタイポロジの基本を学ぶ](../../automation/campaign-opt/campaign-typologies.md)を参照してください。
+   配信分析中に、一連のチェックルールが適用されます。 これらのルールは、配信プロパティの「**[!UICONTROL タイポロジ]**」タブで選択する&#x200B;**タイポロジ**&#x200B;で定義されます。 タイポロジについて詳しくは、[ キャンペーンタイポロジの基本を学ぶ](../../automation/campaign-opt/campaign-typologies.md)を参照してください。
 
    メールの場合、デフォルトでは、分析には次の点が含まれます。
 
@@ -72,7 +79,7 @@ ht-degree: 88%
    * 黄色のアイコンは、重大ではない処理エラーを示します。
    * 赤色のアイコンは、配信の送信を妨げる重大なエラーを示します。
 
-   ![分析結果：準備完了、送信するメッセージ 22個、警告を含むログ、配信の確認ボタン &#x200B;](assets/delivery-analysis-results.png){width="800"}
+   ![分析結果：準備完了、送信するメッセージ 22個、警告を含むログ、配信の確認ボタン ](assets/delivery-analysis-results.png){width="800"}
 
 1. 「**[!UICONTROL 閉じる]**」をクリックし、該当する場合はエラーを修正します。 変更を行った後、「**[!UICONTROL 分析]**」をクリックして分析を再開します。
 
@@ -88,7 +95,7 @@ ht-degree: 88%
 
 配信プロパティの「**[!UICONTROL 分析]**」タブを参照して、分析フェーズでのメッセージの準備に関する設定を定義します。
 
-![&#x200B; ラベルとコードオプション、承認モードを手動に設定、FFDA設定を含む「配信プロパティ分析」タブ &#x200B;](assets/delivery-properties-analysis-tab.png){width="800"}
+![ ラベルとコードオプション、承認モードを手動に設定、FFDA設定を含む「配信プロパティ分析」タブ ](assets/delivery-properties-analysis-tab.png){width="800"}
 
 このタブで設定できるオプションを次に示します。
 

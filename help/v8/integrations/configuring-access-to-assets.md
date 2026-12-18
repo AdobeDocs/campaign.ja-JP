@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 97%
+source-wordcount: '588'
+ht-degree: 90%
 ---
 # Assets へのアクセスの設定 {#configuring-access-to-assets}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** Adobe Experience Cloud パッケージとの統合をインストールし、Adobe Experience Cloud ライブラリから画像を挿入できるようにAdobe Experience Cloud外部アカウントを設定する方法と、AEM Assetsを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この節では、Assets または Adobe Experience Manager Assets（AEM Assets）ライブラリとの統合機能で使用するために必要な Adobe Campaign の設定手順を説明します。
 

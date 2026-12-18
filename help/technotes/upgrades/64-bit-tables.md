@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 18%
+source-wordcount: '216'
+ht-degree: 14%
 ---
 # 64 ビットスキーマ {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** Campaign StandardからCampaign v8への移行で変更されたテーブルを特定できるように、64 ビットスキーマに適用される制限と、32 ビットから64 ビットに変更されたスキーマと属性について説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign StandardからCampaign v8への移行を容易にするために、いくつかのテーブルが32 ビットから64 ビットに変更されました。 実際、Campaign Standardでは、64 ビット PKを複数の標準スキーマでサポートしていますが、Campaign v8ではほとんどのスキーマで32 ビット PKをサポートしています。
 

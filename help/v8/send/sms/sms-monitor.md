@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '317'
-ht-degree: 52%
+source-wordcount: '354'
+ht-degree: 46%
 ---
 # SMSの監視と追跡
+
+>[!BEGINSHADEBOX]
+
+**このページ：** SMS配信ダッシュボードの「概要」、「配信」、「除外」、「トラッキング」および「監査」タブを読み、SMSの失敗を理解して、配信を送信した後に何が起こるかを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 マーケティング施策を効率的に進めるためには、SMS配信を監視することが重要です。
 
@@ -47,7 +53,7 @@ ht-degree: 52%
 
 「**[!UICONTROL 概要]**」タブには、処理されたメッセージの数や成功の数などの主なデータが表示されます。
 
-![SMS配信ダッシュボードの概要タブ。送信、処理済み、成功率、配信ステータス &#x200B;](assets/sms_summary.png){zoomable="yes"}に関するメッセージが表示されている
+![SMS配信ダッシュボードの概要タブ。送信、処理済み、成功率、配信ステータス ](assets/sms_summary.png){zoomable="yes"}に関するメッセージが表示されている
 
 SMS の送信後は、配信のコンテンツに関する「**[!UICONTROL SMS]**」タブにアクセスして変更することはできなくなります。
 
@@ -61,7 +67,7 @@ SMS の送信後は、配信のコンテンツに関する「**[!UICONTROL SMS]*
 
 「**[!UICONTROL トラッキング]**」タブには、トラッキングに関する情報が表示されます。 以下は、SMS コンテンツで追跡されるURLの例です。
 
-![SMS コンテンツからトラッキングされたURLをラベル、タイプ、ソース URLと共に表示するトラッキングタブ URLのリスト &#x200B;](assets/sms_trackinglogs.png){zoomable="yes"}
+![SMS コンテンツからトラッキングされたURLをラベル、タイプ、ソース URLと共に表示するトラッキングタブ URLのリスト ](assets/sms_trackinglogs.png){zoomable="yes"}
 
 最後に、配信のローンチ中の詳細がすべて表示される「**[!UICONTROL 監査]**」タブを以下に示します。
 

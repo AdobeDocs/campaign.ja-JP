@@ -22,14 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1073'
-ht-degree: 86%
+source-wordcount: '1105'
+ht-degree: 84%
 ---
 # データを更新{#update-data}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;操作タイプを選択し、データベース内のレコードを識別し、更新するフィールドを選択して、データベース フィールドの一括更新を実行できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **データを更新**&#x200B;タイプのアクティビティは、データベースのフィールドを一括更新します。
 
@@ -57,7 +61,7 @@ ht-degree: 86%
 
 * または、データベース内のデータの識別または紐付けキーの直接使用を可能にするリンクを 1 つまたは複数指定します。
 
-![&#x200B; データアクティビティの更新、レコード識別：更新されたディメンションとして受信者スキーマを選択します。](assets/s_advuser_update_data_2.png)
+![ データアクティビティの更新、レコード識別：更新されたディメンションとして受信者スキーマを選択します。](assets/s_advuser_update_data_2.png)
 
 ## 更新するフィールドの選択 {#selecting-the-fields-to-be-updated}
 
@@ -112,7 +116,7 @@ ht-degree: 86%
 
 1. 処理するリンクの優先度を決めます。 これにより、メインレコードを特定できます。 処理できるリンクは、インバウンドトラジションによって変わります。
 
-   ![&#x200B; プライマリレコードを検索するために使用されるリンクを優先順位で一覧表示するレコード識別セクション。](assets/update_and_merge_collections2.png)
+   ![ プライマリレコードを検索するために使用されるリンクを優先順位で一覧表示するレコード識別セクション。](assets/update_and_merge_collections2.png)
 
 1. プライマリレコードへ移動するコレクションと更新するフィールドを選択します。
 

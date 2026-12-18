@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '495'
-ht-degree: 75%
+source-wordcount: '536'
+ht-degree: 69%
 ---
 # パーソナライズされたアラートをオペレーターへ送信{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、クエリ母集団をインスタンス変数に保存し、母集団の数をテストし、アラート アクティビティを設定して、オペレーターに送信されるアラートにターゲット母集団のフィールドを含めることができるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、ニュースレターを開封したがそれに含まれるリンクをクリックしなかったプロファイルの名前を記載したアラートをオペレーターに送信します。
 
@@ -37,7 +41,7 @@ ht-degree: 75%
 1. **[!UICONTROL テスト]**&#x200B;アクティビティを使用して、母集団の数を確認します。
 1. **[!UICONTROL アラート]**&#x200B;アクティビティを使用して、**[!UICONTROL テスト]**&#x200B;アクティビティの結果に応じて、オペレーターにアラートを送信します。
 
-![&#x200B; クエリ、JavaScript コードおよびテスト アクティビティを含むワークフロー。True ブランチはアラート アクティビティにつながり、Falseから終了まで2.](assets/uc_operator_1.png)
+![ クエリ、JavaScript コードおよびテスト アクティビティを含むワークフロー。True ブランチはアラート アクティビティにつながり、Falseから終了まで2.](assets/uc_operator_1.png)
 
 ## インスタンス変数への母集団の保存 {#saving-the-population-to-the-instance-variable}
 
@@ -66,7 +70,7 @@ JavaScript コードがワークフロー情報に対応していることを確
 
 1. 「**[!UICONTROL クエリ]**」アクティビティからのアウトバウンドトランジションを右クリックし、「**[!UICONTROL ターゲットを表示]**」を選択します。
 
-   ![&#x200B; ターゲットを表示を選択したクエリ アクティビティのアウトバウンド トランジションの右クリック メニュー。](assets/uc_operator_4.png)
+   ![ ターゲットを表示を選択したクエリ アクティビティのアウトバウンド トランジションの右クリック メニュー。](assets/uc_operator_4.png)
 
 1. リストを右クリックして、「**[!UICONTROL リストを設定]**」を選択します。
 
@@ -108,4 +112,4 @@ for each (var item in items){
 >**[!UICONTROL &lt;%= item.target.recipient.@fieldName %>]** コマンドを使用すると、**[!UICONTROL JavaScript コード]**&#x200B;アクティビティでインスタンス変数に保存したフィールドのいずれかを追加できます。\
 >フィールドが JavaScript コードに追加されている限り、フィールドを好きな数だけ追加できます。
 
-![&#x200B; オペレーターに割り当てられたアラートアクティビティで、保存されたアイテムをループしてファーストネームと姓を一覧表示するメッセージが表示されます。](assets/uc_operator_8.png)
+![ オペレーターに割り当てられたアラートアクティビティで、保存されたアイテムをループしてファーストネームと姓を一覧表示するメッセージが表示されます。](assets/uc_operator_8.png)

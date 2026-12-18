@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '299'
-ht-degree: 93%
+source-wordcount: '334'
+ht-degree: 84%
 ---
 # タイムゾーンの管理{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、スケジュールされたアクティビティのタイムゾーンを選択し、データの読み込みなどの特定のアクティビティに対して上書きして、日付を正しいタイムゾーンにリンクする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、関係するさまざまな国の間のタイムラグを、同じインスタンスで管理できます。 適用する設定は、インスタンスの作成中に設定できます。
 
@@ -46,7 +52,7 @@ Adobe Campaign では、関係するさまざまな国の間のタイムラグ�
 
 スケジュール対象のすべてのタスク、すなわち、スケジュール設定オプションのあるアクティビティすべてについて、適用するタイムゾーンが選択できます。 タイムゾーンは、関係するアクティビティの「**[!UICONTROL 詳細設定]**」タブで選択します。
 
-![&#x200B; タイムゾーン ドロップダウンが開いている「スケジューラーの詳細」タブ。デフォルト、サーバー、オペレーター、データベースのタイムゾーンが一覧表示されます。](assets/wf-timezone-in-a-box.png)
+![ タイムゾーン ドロップダウンが開いている「スケジューラーの詳細」タブ。デフォルト、サーバー、オペレーター、データベースのタイムゾーンが一覧表示されます。](assets/wf-timezone-in-a-box.png)
 
 次のような値を選択できます。
 

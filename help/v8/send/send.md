@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 88%
+source-wordcount: '904'
+ht-degree: 85%
 ---
 # メールの送信と監視  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;電子メール配信を監視し、Campaign MTAについて理解し、電子メールフィードバックサービスのステータスに従って、メッセージが正しく送信されたことを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信の設定が終わり、送信準備が整ったら、必ず配信分析を実行してください。 [詳細情報](delivery-analysis.md)
 
@@ -45,7 +51,7 @@ ht-degree: 88%
 
 配信ダッシュボードから、処理済みメッセージと配信監査ログを確認できます。 配信ログのメッセージのステータスも制御できます。
 
-[配信ステータス &#x200B;](delivery-statuses.md)の詳細をご覧ください。
+[配信ステータス ](delivery-statuses.md)の詳細をご覧ください。
 
 >[!NOTE]
 >
@@ -92,7 +98,7 @@ Domain Keys Identified Mail（DKIM）は、偽造された送信者アドレス�
 
 Adobe Campaign では、DKIM のメール認証の署名は MTA が実行します。
 
-DKIMについて詳しくは、[Adobe配信品質のベストプラクティスガイド &#x200B;](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=ja#authentication){target="_blank"}を参照してください。
+DKIMについて詳しくは、[Adobe配信品質のベストプラクティスガイド ](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=ja#authentication){target="_blank"}を参照してください。
 
 ## メールフィードバックサービス {#email-feedback-service}
 
@@ -112,7 +118,7 @@ MTA からハードバウンスメッセージが報告されると、ログの�
 
 >[!NOTE]
 >
->ハードバウンスとソフトバウンスについて詳しくは、[&#x200B; メッセージ配信が失敗した理由](delivery-failures.md#delivery-failure-reasons)を参照してください。
+>ハードバウンスとソフトバウンスについて詳しくは、[ メッセージ配信が失敗した理由](delivery-failures.md#delivery-failure-reasons)を参照してください。
 >
 >配信の一時的なエラー後の再試行について詳しくは、[再試行管理](delivery-failures.md#retries)を参照してください。
 

@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 5%
 ---
 # SMS コネクタタイプについて {#sms-connectors}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;従来のSMS コネクタとSMS コネクタ v2の違い、v2に切り替える理由、およびパフォーマンスと信頼性の向上からメリットを得られるようにアクティブ化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、お客様にSMS メッセージを送信するために使用される2つのSMS コネクタをサポートしています。
 
@@ -40,17 +46,17 @@ Adobe Campaignでは、お客様にSMS メッセージを送信するために�
 
 従来のSMS コネクタは、以前のバージョンのAdobe Campaignで使用されていたMTA ベースのSMS コネクタです。 このコネクタは、既存の実装では引き続きサポートされますが、v2 コネクタのパフォーマンスと信頼性を向上させるために、Adobeではv8.9.1以降にアップグレードすることを強くお勧めします。
 
-v2 コネクタのメリットについて詳しくは、「[&#x200B; アクティベーション &#x200B;](#activation)」の節を参照してください。
+v2 コネクタのメリットについて詳しくは、「[ アクティベーション ](#activation)」の節を参照してください。
 
-従来のSMS コネクタの設定と使用方法について詳しくは、[Campaign Classic ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-set-up){target="_blank"}を参照してください。
+従来のSMS コネクタの設定と使用方法について詳しくは、[Campaign Classic ドキュメント ](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-set-up){target="_blank"}を参照してください。
 
 ## SMS コネクタ v2 {#sms-connector-v2}
 
 v8.9.1以降のGAで使用可能なv2 コネクタは、トランシーバモード SMPP接続、永続的SMPP接続を有効にし、より優れた互換性を確保します。 専用のSMS外部アカウントは、v2 コネクタを使用するすべてのSMS実装で使用できます。
 
-新しいインストールでは、v2 コネクタはデフォルトで有効になっています。 従来のコネクタを使用して以前のバージョンからアップグレードした場合は、Adobe担当者に連絡してv2 コネクタに切り替える必要があります。 「[&#x200B; アクティベーション &#x200B;](#activation)」セクションを参照してください。
+新しいインストールでは、v2 コネクタはデフォルトで有効になっています。 従来のコネクタを使用して以前のバージョンからアップグレードした場合は、Adobe担当者に連絡してv2 コネクタに切り替える必要があります。 「[ アクティベーション ](#activation)」セクションを参照してください。
 
-Campaign v8でSMS コネクタ v2を使用する方法については、[SMS ドキュメント &#x200B;](sms.md)を参照してください。
+Campaign v8でSMS コネクタ v2を使用する方法については、[SMS ドキュメント ](sms.md)を参照してください。
 
 >[!NOTE]
 >

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '896'
-ht-degree: 100%
+source-wordcount: '922'
+ht-degree: 97%
 ---
 # 分析レポートの管理と設定 {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;分析レポートを保存する方法、レイアウトとグラフのオプションを設定する方法、およびデータを保存してレポート結果を比較するための分析をアーカイブする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 分析レポートの保存 {#saving-an-analysis-report}
 

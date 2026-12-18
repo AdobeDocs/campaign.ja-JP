@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 76%
+source-wordcount: '1586'
+ht-degree: 74%
 ---
 # トランザクションメッセージ用のテンプレートの作成と公開{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** テンプレートとそのコンテンツを作成し、シードアドレス、プレビューおよびプルーフでテストし、公開して、リアルタイムおよびバッチイベントにリンクされたメッセージを送信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 各イベントは、パーソナライズされたメッセージをトリガーできます。 そのためには、各イベントタイプと一致するメッセージのテンプレートを作成する必要があります。 テンプレートには、トランザクションメッセージをパーソナライズするのに必要な情報が含まれています。 また、テンプレートを使用すると、メッセージのプレビューを検証したり、最終ターゲットへ配信する前にシードアドレスを使用した配達確認を送信することもできます。
 
@@ -50,16 +57,16 @@ ht-degree: 76%
 1. Adobe Campaign のツリーにて、**[!UICONTROL Message Center／トランザクションメッセージテンプレート]**&#x200B;フォルダーに移動します。
 1. トランザクションメッセージテンプレートのリスト内を右クリックし、ドロップダウンメニューで「**[!UICONTROL 新規]**」を選択するか、トランザクションメッセージテンプレートのリストの上部にある「**[!UICONTROL 新規]**」ボタンをクリックします。
 
-   ![&#x200B; トランザクションメッセージテンプレートリストの新しいボタン。メッセージテンプレートの作成に使用](assets/messagecenter_create_model_001.png)
+   ![ トランザクションメッセージテンプレートリストの新しいボタン。メッセージテンプレートの作成に使用](assets/messagecenter_create_model_001.png)
 
 1. 配信ウィンドウで、使用したいチャネルに適した配信テンプレートを選択します。
 
-   ![Android、ダイレクトメール、電子メール、iOSおよびモバイルのトランザクションメッセージテンプレートを含む配信テンプレートリスト &#x200B;](assets/messagecenter_create_model_002.png)
+   ![Android、ダイレクトメール、電子メール、iOSおよびモバイルのトランザクションメッセージテンプレートを含む配信テンプレートリスト ](assets/messagecenter_create_model_002.png)
 
 1. 必要に応じて、ラベルを変更します。
 1. 送信したいメッセージに合うイベントのタイプを選択します。 Adobe Campaign が処理するイベントのタイプは、事前に作成する必要があります。 [詳細情報](../send/transactional.md#create-event-types)
 
-   新しいトランザクションメッセージ配信ウィンドウの![&#x200B; イベントタイプ ドロップダウン。購入とコマンドのイベントタイプを一覧表示](assets/messagecenter_create_model_003.png)
+   新しいトランザクションメッセージ配信ウィンドウの![ イベントタイプ ドロップダウン。購入とコマンドのイベントタイプを一覧表示](assets/messagecenter_create_model_003.png)
 
    >[!CAUTION]
    >
@@ -80,7 +87,7 @@ ht-degree: 76%
 
 メッセージのコンテンツを定義したら、メッセージ本文にイベントの情報を取り入れ、パーソナライズすることができます。 イベントの情報は、パーソナライゼーションタグを使用してテキスト本文に挿入します。
 
-![&#x200B; メッセージメニューを開いたHTML コンテンツエディターで、トランザクションメッセージにパーソナライゼーションフィールドを挿入する](assets/messagecenter_create_content.png)
+![ メッセージメニューを開いたHTML コンテンツエディターで、トランザクションメッセージにパーソナライゼーションフィールドを挿入する](assets/messagecenter_create_content.png)
 
 * すべてのパーソナライゼーションフィールドはペイロードから取得されます。
 * トランザクションメッセージ内では、1 つまたは複数のパーソナライゼーションブロックを参照できます。<!--The block content will be added to the delivery content during the publication to the execution instance.-->
@@ -105,23 +112,23 @@ ht-degree: 76%
 
 1. トランザクションメッセージテンプレートで「**[!UICONTROL シードアドレス]**」タブをクリックし、「**[!UICONTROL 追加]**」ボタンをクリックします。
 
-   「追加」ボタンがハイライト表示されたテンプレートの「![&#x200B; シードアドレス」タブ &#x200B;](assets/messagecenter_create_seed_1.png)
+   「追加」ボタンがハイライト表示されたテンプレートの「![ シードアドレス」タブ ](assets/messagecenter_create_seed_1.png)
 
 1. 後で簡単に選択できるようにラベルを割り当て、シードアドレス（通信チャネルに応じてメールまたは携帯電話）を入力します。
 
 1. 外部識別子を入力します。このオプションのフィールドには、web サイト上のすべてのアプリケーションに共通し、プロファイルを識別するのに利用できるビジネスキー（一意の識別子、名前 + メールなど） を入力することができます。 Adobe Campaign マーケティングデータベースにもこのフィールドが存在する場合、データベース内のプロファイルとイベントを紐付けることができます。
 
-   ラベル、電子メール、外部識別子フィールドが![&#128279;](assets/messagecenter_create_seed_2.png)に入力された シードアドレスダイアログ
+   ラベル、電子メール、外部識別子フィールドが](assets/messagecenter_create_seed_2.png)に入力された![ シードアドレスダイアログ
 
 1. テストデータを挿入します。 [Campaign Classic v7 ドキュメントのパーソナライゼーションデータの詳細情報](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
-   ![&#x200B; イベントコンテキストのXMLとして書き込まれた、コンテンツセクションのテストデータを含むシードアドレスダイアログ &#x200B;](assets/messagecenter_create_custo_3.png)
+   ![ イベントコンテキストのXMLとして書き込まれた、コンテンツセクションのテストデータを含むシードアドレスダイアログ ](assets/messagecenter_create_custo_3.png)
 
 1. 「**[!UICONTROL OK]**」をクリックして、シードアドレスの作成を確定します。
 
 1. この手順を繰り返して、必要な数のアドレスを作成します。
 
-   ![&#x200B; シードアドレスのタブには、購入配信テンプレート用に作成された3つのシードアドレスが一覧表示されています](assets/messagecenter_create_seed_6.png)
+   ![ シードアドレスのタブには、購入配信テンプレート用に作成された3つのシードアドレスが一覧表示されています](assets/messagecenter_create_seed_6.png)
 
 アドレスを作成したら、プレビューとパーソナライズ機能を利用できます。
 
@@ -150,11 +157,11 @@ This information enables you to personalize message content using personalizatio
 
 1. メッセージテンプレートで「**[!UICONTROL プレビュー]**」タブをクリックし、ドロップダウンリストで「**[!UICONTROL シードアドレス]**」を選択します。
 
-   ![&#x200B; パーソナライゼーションのテスト メニューが開き、「シードアドレス」が選択された状態の「プレビュー」タブ &#x200B;](assets/messagecenter_preview_1.png)
+   ![ パーソナライゼーションのテスト メニューが開き、「シードアドレス」が選択された状態の「プレビュー」タブ ](assets/messagecenter_preview_1.png)
 
 1. 作成済みのシードアドレスを選択してパーソナライズされたメッセージを表示します。
 
-   ![&#x200B; シードアドレス選択ダイアログと、パーソナライズされたメッセージの内容を表示するプレビュー](assets/messagecenter_create_seed_7.png)
+   ![ シードアドレス選択ダイアログと、パーソナライズされたメッセージの内容を表示するプレビュー](assets/messagecenter_create_seed_7.png)
 
 ### 配達確認の送信 {#send-proof}
 
@@ -162,7 +169,7 @@ This information enables you to personalize message content using personalizatio
 
 配達確認の送信は、配信の場合と同じプロセスでおこないます。
 
-プルーフの詳細については、[&#x200B; プルーフを送信](../send/preview-and-proof.md#proofs-send)してください。
+プルーフの詳細については、[ プルーフを送信](../send/preview-and-proof.md#proofs-send)してください。
 
 ただし、トランザクションメッセージの配達確認を送信するためには、次の操作が必要です。
 
@@ -175,7 +182,7 @@ This information enables you to personalize message content using personalizatio
 1. 配信を分析します。
 1. エラーを修正し、配信を確認します。
 
-   ![配信の準備が完了したことを示すプルーフダイアログを送信して、「配信を確認」ボタン &#x200B;](assets/messagecenter_send_proof_001.png)
+   ![配信の準備が完了したことを示すプルーフダイアログを送信して、「配信を確認」ボタン ](assets/messagecenter_send_proof_001.png)
 
 1. シードアドレスにメッセージが配信されたこと、およびそのコンテンツが設定どおりであることを確認します。
 
@@ -193,7 +200,7 @@ This information enables you to personalize message content using personalizatio
 
 したがって、トランザクションメッセージテンプレートのプルーフを送信するには、ルーティングを内部メール配信から&#x200B;**ミッドソーシングルーティングアカウント**&#x200B;に変更する必要があります。
 
-![&#x200B; ミッドソーシングアカウントを選択したルーティング フィールドと電子メールルーティングを含む配信プロパティの「一般」タブ &#x200B;](assets/messagecenter_send_proof_004.png)
+![ ミッドソーシングアカウントを選択したルーティング フィールドと電子メールルーティングを含む配信プロパティの「一般」タブ ](assets/messagecenter_send_proof_004.png)
 
 配達確認を送信したら、トランザクションメッセージテンプレートを公開する前に、ルーティングを内部メール配信に戻す必要があります。
 
@@ -221,7 +228,7 @@ Publication lets you automatically create two message templates on the execution
 
 公開が完了すると、**[!UICONTROL 管理／実稼働環境／Message Center の実行／デフォルト／トランザクションメッセージテンプレート]**&#x200B;フォルダー内に、バッチおよびリアルタイムタイプのイベントに適用されるメッセージテンプレートの両方が作成されます。
 
-![&#x200B; リスト内の公開されたテンプレートと、Message Center実行フォルダー内にデプロイされた2つのテンプレート &#x200B;](assets/messagecenter_deployed_model.png)
+![ リスト内の公開されたテンプレートと、Message Center実行フォルダー内にデプロイされた2つのテンプレート ](assets/messagecenter_deployed_model.png)
 
 テンプレートが公開され、対応するイベントがトリガーされた場合、Adobe Campaign<!--execution instance--> はイベントを受け取り、トランザクションテンプレートにリンクし、対応するトランザクションメッセージを各受信者に送信します。
 

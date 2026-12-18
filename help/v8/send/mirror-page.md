@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 82%
+source-wordcount: '558'
+ht-degree: 76%
 ---
 # ミラーページへのリンク {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ミラーページへのリンクを追加し、生成を管理し、受信者を確認して、ユーザーが受信箱でレンダリングの問題や壊れた画像を経験した場合にメールをオンラインで表示できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## ミラーページについて {#about-mirror-page}
 
@@ -65,7 +71,7 @@ Adobe Campaign では、専用の&#x200B;**パーソナライゼーションブ�
 1. メールプロパティの「**[!UICONTROL 有効性]**」タブを参照します。
 1. 「**ミラーページの管理**」セクションで、「**[!UICONTROL モード]**」ドロップダウンリストを確認します。
 
-![&#x200B; ミラーページ管理モードのドロップダウンリストに4つの生成オプションが表示された「有効性」タブ &#x200B;](assets/mirror-page-generation.png){width="800"}
+![ ミラーページ管理モードのドロップダウンリストに4つの生成オプションが表示された「有効性」タブ ](assets/mirror-page-generation.png){width="800"}
 
 デフォルトモードのほかに、次のオプションを選択できます。
 
@@ -83,6 +89,6 @@ Adobe Campaign では、専用の&#x200B;**パーソナライゼーションブ�
 
 1. 受信者を選択し、「**[!UICONTROL このメッセージのミラーページを表示…]**」リンクをクリックします。
 
-   ![&#x200B; ログが選択され、左下の「このメッセージリンクのミラーページを表示」が表示された配信ログ &#x200B;](assets/mirror-page-display.png){width="800"}
+   ![ ログが選択され、左下の「このメッセージリンクのミラーページを表示」が表示された配信ログ ](assets/mirror-page-display.png){width="800"}
 
    ミラーページは、選択した受信者のパーソナライゼーションデータと共に、専用の画面に表示されます。

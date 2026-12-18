@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 78%
+source-wordcount: '365'
+ht-degree: 69%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** 「プレビュー」タブで受信者を選択し、「ポイント/ルール/説明」セクションを読んで、メールをスコアリングし、メッセージがスパムと見なされるリスクを実行するかどうかを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign は、メールスパムフィルタリングに使用されるサードパーティのサービスである、[SpamAssassin](https://spamassassin.apache.org){target="_blank"} と連携するように設定できます。 これを使用すると、メールを採点して、受信時に使用されるスパム対策ツールによってメッセージがスパムとみなされるリスクがあるかどうかを判断できます。
 
@@ -46,7 +52,7 @@ SpamAssassin は、次のような様々なスパム検出技法を活用しま�
 
 メール配信を作成して、そのコンテンツを定義したら、以下の手順に従って、リスクを評価します。
 
-配信の作成と設計について詳しくは、この[&#x200B; ページ &#x200B;](defining-the-email-content.md)を参照してください。
+配信の作成と設計について詳しくは、この[ ページ ](defining-the-email-content.md)を参照してください。
 
 
 1. 「**[!UICONTROL プレビュー]**」タブに移動します。
@@ -60,13 +66,13 @@ SpamAssassin は、次のような様々なスパム検出技法を活用しま�
 
 1. テストの結果が警告メッセージとして表示されます。 高レベルのリスクが検出された場合、次の警告メッセージが表示されます。
 
-   ![&#x200B; タブのプレビュー警告：迷惑メール対策チェックにより、このメールの高いリスクが検出されました。詳細リンク &#x200B;](assets/s_tn_del_preview_spamassassin_ko.png)
+   ![ タブのプレビュー警告：迷惑メール対策チェックにより、このメールの高いリスクが検出されました。詳細リンク ](assets/s_tn_del_preview_spamassassin_ko.png)
 
 1. 警告の隣にある&#x200B;**[!UICONTROL 詳細...]** リンクをクリックします。
 1. 「**[!UICONTROL スパム対策チェック]**」タブを選択します。
 1. 「**[!UICONTROL ポイント / ルール / 説明]**」セクションに移動して、このリスクの原因を表示します。
 
-   ![&#x200B; スパムスコア、最大承認スコア、およびポイント/ルール/説明リストを含むスパム対策チェックタブ &#x200B;](assets/s_tn_del_msg_spamassassin_ko.png)
+   ![ スパムスコア、最大承認スコア、およびポイント/ルール/説明リストを含むスパム対策チェックタブ ](assets/s_tn_del_msg_spamassassin_ko.png)
 
 >[!NOTE]
 >

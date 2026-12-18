@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1484'
-ht-degree: 98%
+source-wordcount: '1515'
+ht-degree: 96%
 ---
 # 書式設定{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;いつでも出力ドキュメントのプレビューを生成できるように、JavaScript テンプレート、XSL スタイルシート、参照画像、書式設定日を作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## JavaScript テンプレート {#javascript-templates}
 
@@ -590,7 +596,7 @@ HTML 出力ドキュメントに入力する画像は、絶対参照または相
 
 >[!NOTE]
 >
->**[!UICONTROL パブリックリソース]**&#x200B;とその設定および使用方法について詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}を参照してください。
+>**[!UICONTROL パブリックリソース]**&#x200B;とその設定および使用方法について詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}を参照してください。
 
 ## 日付の表示 {#date-display}
 

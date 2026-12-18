@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '941'
-ht-degree: 100%
+source-wordcount: '976'
+ht-degree: 96%
 ---
 # ユースケース：基準に基づいたシードアドレスの選択{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、シードアドレスデータスキーマを拡張し、入力フォームを更新し、動的条件を定義して、条件に基づいてシードアドレスを選択し、アドレスの設定と更新にかかる時間を節約する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信またはキャンペーンのフレームワーク内で、「**[!UICONTROL 動的条件を編集]**」リンクをクリックすると、特定の選択条件に基づいてシードアドレスを指定できます。
 

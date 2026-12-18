@@ -21,20 +21,24 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '450'
-ht-degree: 94%
+source-wordcount: '488'
+ht-degree: 86%
 ---
 # 購読サービス{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;購読サービス アクティビティを設定し、「購読」または「購読解除」アクションを選択し、確認メッセージを送信して、受信者にサービスの購読または購読解除を通知する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**購読サービス**」タイプのアクティビティでは、トランジションで指定された母集団の情報サービスに対する購読を作成または削除できます。
 
 購読サービスを設定するには、次の例に示すように、アクティビティを編集してラベルを入力します。その後、実行するアクション（購読または購読解除）と該当するサービスを選択します。
 
-![登録または購読解除を含むサブスクリプションサービスのアクティビティ、確認メッセージオプションおよびサービスリスト &#x200B;](assets/edit_service_inscription.png)
+![登録または購読解除を含むサブスクリプションサービスのアクティビティ、確認メッセージオプションおよびサービスリスト ](assets/edit_service_inscription.png)
 
 1. アクティビティのラベルを入力します。
 1. 実行の最後にトランジションを作成する場合は、「**[!UICONTROL アウトバウンドトランジションを生成]**」を選択します。
@@ -56,7 +60,7 @@ ht-degree: 94%
 >
 >手動で受信者をサービスに登録する前に、これらの受信者がメッセージを受けることを承諾していることを確認してください。
 
-![3つのクエリが積集合をフィードし、リストの更新とサブスクリプション サービス アクティビティ &#x200B;](assets/subscription_services_example.png)
+![3つのクエリが積集合をフィードし、リストの更新とサブスクリプション サービス アクティビティ ](assets/subscription_services_example.png)
 
 1. 次の 3 つのクエリを追加します。
 

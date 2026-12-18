@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '360'
 ht-degree: 2%
 ---
 # シグナルアクティビティのトリガー {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、トリガー URLとPOST リクエストを取得するためにGET リクエストを実行し、ソース属性とパラメーター属性を使用してCampaignの自動処理を外部システムと簡単に統合する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard ワークフローでは、1つ以上の&#x200B;**外部シグナル** アクティビティを設定できます。 これらのアクティビティは、トリガーされるのを待つ「リスナー」です。
 
@@ -118,7 +124,7 @@ Campaign Standard APIを使用すると、**外部信号** アクティビティ
 -d    "audience":"audience",
 -d    "email":"anna.varney@mail.com",
 -d    "template":"05",
--d    "contentURL":"http://www.adobe.com/jp",
+-d    "contentURL":"http://www.adobe.com",
 -d    "test":"true",
 -d    "segmentCode":"my segment",
 -d    "attribute":"2019-04-03 08:17:19.100Z"}

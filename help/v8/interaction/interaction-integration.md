@@ -5,6 +5,7 @@ description: Web ページでのオファーの追加方法を学ぶ
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1591'
-ht-degree: 88%
+source-wordcount: '1630'
+ht-degree: 86%
 ---
 # Web ページへのオファーの追加{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** HTML モードまたはXML モードでオファーエンジンを呼び出し、SOAPを使用して、対象となる要素でオファーコンテンツを返し、特定の連絡先のオファーを表示または更新できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Web ページでオファーエンジンを呼び出すには、ページに JavaScript コードの呼び出しを直接挿入します。 この呼び出しは、ターゲット要素のオファーコンテンツを返します。
 
@@ -107,7 +114,7 @@ HTML ページには、作成したオファースペースの内部名（&quot;
 
 ### 識別されたオファーの提示 {#presenting-an-identified-offer}
 
-特定された連絡先にオファーを提示するには、このセクション [&#128279;](#presenting-an-anonymous-offer)のの詳細と同様のプロセスを実行します。
+特定された連絡先にオファーを提示するには、このセクション ](#presenting-an-anonymous-offer)の[の詳細と同様のプロセスを実行します。
 
 Web ページのコンテンツには、オファーエンジンの呼び出し時にコンタクト先を識別する次のスクリプトを追加する必要があります。
 
@@ -141,7 +148,7 @@ HTML のオファー表示域を自動的に生成するには、レンダリン
 1. 「**[!UICONTROL HTML レンダリング関数をオーバーロード]**」を選択します。
 1. 「**[!UICONTROL HTML レンダリング]**」タブに移動し、オファースペースのオファーコンテンツ用に定義されたフィールドに合致する変数を挿入します。
 
-   ![&#x200B; オファースペースの「関数を編集」ダイアログ、「HTML レンダリング」タブ、「HTML レンダリング関数をオーバーロード」オプションおよびスクリプト &#x200B;](assets/interaction_htmlmode_002.png)
+   ![ オファースペースの「関数を編集」ダイアログ、「HTML レンダリング」タブ、「HTML レンダリング関数をオーバーロード」オプションおよびスクリプト ](assets/interaction_htmlmode_002.png)
 
    この例では、オファーは、バナーの形式で Web ページに表示され、オファーコンテンツで定義されたフィールドに合致する、クリック可能な画像とタイトルで構成されます。
 
@@ -186,7 +193,7 @@ Campaign **インタラクション**&#x200B;モジュールを使用すると�
 
    環境の作成について詳しくは、[Campaign インタラクション環境の操作](interaction-env.md)を参照してください。
 
-   オファースペースの作成について詳しくは、[&#x200B; キャンペーンインタラクションオファースペース &#x200B;](interaction-offer-spaces.md)を参照してください。
+   オファースペースの作成について詳しくは、[ キャンペーンインタラクションオファースペース ](interaction-offer-spaces.md)を参照してください。
 
 1. **オファースキーマを拡張して新しいフィールドを追加**
 
@@ -264,17 +271,17 @@ Campaign **インタラクション**&#x200B;モジュールを使用すると�
 
    オファー表示域フォームのレンダリングは、次のようになります。
 
-   ![HTML コンテンツエディターの上に、空のタイトル、宛先URL、画像URL フィールドを含む「オファーのコンテンツ」タブ &#x200B;](assets/interaction_xmlmode_form.png)
+   ![HTML コンテンツエディターの上に、空のタイトル、宛先URL、画像URL フィールドを含む「オファーのコンテンツ」タブ ](assets/interaction_xmlmode_form.png)
 
    「**[!UICONTROL Title 2]**」および「**[!UICONTROL Price]**」フィールドが追加され、「**[!UICONTROL 宛先 URL]**」フィールドは表示されません。
 
 1. **オファーを作成**
 
-   オファーの作成について詳しくは、[&#x200B; キャンペーンインタラクションオファー](interaction-offer.md)を参照してください。
+   オファーの作成について詳しくは、[ キャンペーンインタラクションオファー](interaction-offer.md)を参照してください。
 
    この例では、オファーは次のように入力されます。
 
-   ![&#x200B; タイトル、宛先URL、画像URLが入力されたオファーコンテンツタブと、recipient.firstName](assets/interaction_xmlmode_offer.png)を使用したHTML コンテンツ
+   ![ タイトル、宛先URL、画像URLが入力されたオファーコンテンツタブと、recipient.firstName](assets/interaction_xmlmode_offer.png)を使用したHTML コンテンツ
 
 1. **オファーを承認**
 
@@ -327,7 +334,7 @@ XML レンダリング関数を使用して、オファー表示域を作成で�
    } 
    ```
 
-![&#x200B; オファースペースの関数を編集ダイアログ、XML レンダリングタブ、XML レンダリング関数のオーバーロード オプションおよびスクリプト &#x200B;](assets/interaction_xmlmode_001.png)
+![ オファースペースの関数を編集ダイアログ、XML レンダリングタブ、XML レンダリング関数のオーバーロード オプションおよびスクリプト ](assets/interaction_xmlmode_001.png)
 
 ## SOAP 統合のセットアップ
 

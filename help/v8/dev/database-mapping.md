@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 94%
+source-wordcount: '411'
+ht-degree: 85%
 ---
 # データベースマッピング{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** スキーマのSQL名とフィールド制約の生成方法と、データベースの物理構造を変更せずにフィールドを追加できるようにXMLにフィールドを保存する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 サンプルスキーマの SQL マッピングでは、次の XML ドキュメントを入手できます。
 

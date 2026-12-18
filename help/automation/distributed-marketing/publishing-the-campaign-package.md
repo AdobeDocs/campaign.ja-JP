@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '586'
-ht-degree: 82%
+source-wordcount: '623'
+ht-degree: 77%
 ---
 # キャンペーンパッケージの公開{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、レビュアーの割り当て、他のレビュアーの追加、リマインダーによる承認タイムラインの設定、クライアントコンソールを介した承認の方法について説明します。これにより、ローカルエンティティに提供するキャンペーンを公開できます。
+
+>[!ENDSHADEBOX]
 
 セントラルエンティティのオペレーターは、ローカルエンティティに提供するキャンペーンを&#x200B;**[!UICONTROL キャンペーンパッケージのリスト]**&#x200B;にパブリッシュします。
 
@@ -33,7 +39,7 @@ ht-degree: 82%
 
 レビュー担当者を指定するには、キャンペーンパッケージの「**[!UICONTROL 承認パラメーター]**」リンクをクリックし、ドロップダウンリストからレビュー担当者を選択します。
 
-![&#x200B; レビュー担当者フィールドが一元管理グループに設定されたキャンペーンパッケージの承認パラメーターダイアログ。](assets/s_advuser_mkg_dist_define_valid.png)
+![ レビュー担当者フィールドが一元管理グループに設定されたキャンペーンパッケージの承認パラメーターダイアログ。](assets/s_advuser_mkg_dist_define_valid.png)
 
 「**[!UICONTROL パッケージを承認]**」をクリックして、承認プロセスを開始します。
 

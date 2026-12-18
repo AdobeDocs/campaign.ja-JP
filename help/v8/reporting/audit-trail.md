@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '716'
-ht-degree: 84%
+source-wordcount: '748'
+ht-degree: 80%
 ---
 # 監査記録{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;監査記録にアクセスする方法、エンティティに対して行われた最後の変更を確認する方法、特定のアクティビティに対して有効または無効にしてデータベース上のスペースを節約する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では、インスタンス内の重要なエンティティに対して行われたすべての変更（通常はインスタンスのスムーズな操作に大きな影響を与えるエンティティ）の詳細な記録を提供します。 リアルタイムログとして機能し、アクションとイベントが発生した際にその詳細なリストを取得します。
 
@@ -50,7 +56,7 @@ Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では�
 
 * **スキーマ監査記録**：スキーマに行った変更を調べて、変更を行ったユーザーとタイミングを特定できます。
 
-  スキーマについて詳しくは、この[&#x200B; ページ &#x200B;](../dev/schemas.md)を参照してください。
+  スキーマについて詳しくは、この[ ページ ](../dev/schemas.md)を参照してください。
 
 * **ワークフロー監査記録**&#x200B;では、以下を含む、ワークフローに関連するすべてのアクションを追跡します。
 
@@ -105,7 +111,7 @@ Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では�
 
 1. **[!UICONTROL 管理]**&#x200B;メニューで、「**[!UICONTROL 監査]**」、「**[!UICONTROL 監査記録]**」の順に選択します。
 
-   管理、監査、監査証跡が選択され、監査済みエンティティのリストが表示された![&#x200B; エクスプローラーツリー](assets/audit-trail-1.png)
+   管理、監査、監査証跡が選択され、監査済みエンティティのリストが表示された![ エクスプローラーツリー](assets/audit-trail-1.png)
 
 1. **[!UICONTROL 監査記録]**&#x200B;ウィンドウが開き、エンティティのリストが表示されます。 Adobe Campaign では、様々なエンティティの作成、編集、削除アクションを監査します。
 
@@ -119,7 +125,7 @@ Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では�
    * **[!UICONTROL アクション]**：このエンティティで最後に実行されたアクション（作成済み、変更済み、削除済み）。
    * **[!UICONTROL 変更日]**：このエンティティで最後に実行されたアクションの日付。
 
-   ![&#x200B; タイプ、エンティティ、変更者、アクションおよび変更日を示す監査エンティティの詳細](assets/audit-trail-2.png)
+   ![ タイプ、エンティティ、変更者、アクションおよび変更日を示す監査エンティティの詳細](assets/audit-trail-2.png)
 
 >[!NOTE]
 >
@@ -148,7 +154,7 @@ Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では�
    * 演算子の場合：**[!UICONTROL XtkAudit_Operator]**
    * すべてのエンティティの場合：**[!UICONTROL XtkAudit_Enable_All]**
 
-   ![管理下のオプション リスト、XtkAudit_Delivery オプションを選択した状態でXtkAudit_でフィルタリングされたプラットフォーム &#x200B;](assets/audit-trail-3.png)
+   ![管理下のオプション リスト、XtkAudit_Delivery オプションを選択した状態でXtkAudit_でフィルタリングされたプラットフォーム ](assets/audit-trail-3.png)
 
 1. エンティティを有効にする場合は&#x200B;**[!UICONTROL 値]**&#x200B;を 1 に、無効にする場合は 0 に変更します。
 

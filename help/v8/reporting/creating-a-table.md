@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2663'
-ht-degree: 100%
+source-wordcount: '2705'
+ht-degree: 98%
 ---
 # テーブルの作成{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** グループテーブルを使用してリストを作成する方法、行と列を追加する方法、セルの内容と形式を定義する方法、テーブル内のデータをグループ化して統計を生成できるように分類またはピボットテーブルを作成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポートにテーブルを追加して、データを表示できます。 追加できるテーブルには、キューブの測定に基づいて作成されたピボットテーブル、グループ化されたリスト、値の分類を含むテーブルがあります。
 

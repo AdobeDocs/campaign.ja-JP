@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 87%
+source-wordcount: '467'
+ht-degree: 81%
 ---
 # 増分クエリ{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**このページでは：**&#x200B;増分クエリをスケジュールし、履歴を日数で設定して、既にターゲットになっているユーザーを除外しながら、基準に基づいてターゲットを定期的に選択できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 増分処理クエリは、指標に基づいて定期的にターゲットを選択します。その際、過去にターゲティングされた人を除外します。
 
@@ -54,11 +58,11 @@ ht-degree: 87%
 
    **[!UICONTROL スケジュール編集ウィザード]**&#x200B;ウィンドウで、頻度のタイプと、イベントの繰り返し、イベントの有効期間を設定します。
 
-   ![&#x200B; スケジュール編集ウィザード：週単位の頻度、木曜日が選択され、有効期限が有効な開始日と終了日が設定されている期間。](assets/s_user_segmentation_wizard_11.png)
+   ![ スケジュール編集ウィザード：週単位の頻度、木曜日が選択され、有効期限が有効な開始日と終了日が設定されている期間。](assets/s_user_segmentation_wizard_11.png)
 
 1. 「**[!UICONTROL 完了]**」をクリックしてスケジュールを保存します。
 
-   ![&#x200B; スケジュールの説明、起動時間のリスト、終了ボタンを含むスケジュール編集ウィザードの概要ページ。](assets/s_user_segmentation_wizard_valid.png)
+   ![ スケジュールの説明、起動時間のリスト、終了ボタンを含むスケジュール編集ウィザードの概要ページ。](assets/s_user_segmentation_wizard_valid.png)
 
 1. 「**[!UICONTROL スケジュール設定と履歴]**」タブの下部セクションで、履歴として残す日数を選択できます。
 

@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '894'
-ht-degree: 100%
+source-wordcount: '937'
+ht-degree: 95%
 ---
 # 入力フォーム{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;対応するデータタイプに自動的に適応し、スキーマで定義されたラベルを使用する編集コントロールを取得し、それを書式設定してリストタイプのコントロールとコンテナを使用するように入力フォームを構成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign の入力フォーム使用に関する一般的な原理を一部紹介します。
 

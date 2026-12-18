@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '578'
-ht-degree: 100%
+source-wordcount: '616'
+ht-degree: 93%
 ---
 # グラフの作成{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、グラフを作成する方法、円グラフ、曲線と領域、ヒストグラム、funnelの種類から選択する方法、および統計情報を計算する方法を説明します。これにより、データベース内のデータをグラフで収集して表示できます。
+
+>[!ENDSHADEBOX]
 
 データベース内のデータを収集してグラフに表示することもできます。 Adobe Campaign では、様々なグラフ表示が可能です。 次に、それらの設定について説明します。
 

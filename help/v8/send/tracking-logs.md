@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 17%
+source-wordcount: '423'
+ht-degree: 16%
 ---
 # トラッキングログへのアクセス {#accessing-the-tracking-logs}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;受信者プロファイルと配信でトラッキングを表示する方法を説明します。また、受信者の行動を分析してエンゲージメント パターンを特定できるように、トラッキング技術ワークフローを確認してください。
+
+>[!ENDSHADEBOX]
 
 配信が送信され、トラッキングが有効化されると、**[!UICONTROL トラッキング]**&#x200B;テクニカルワークフローでトラッキングデータが取得されます。 デフォルトでは 1 時間ごとに取得されます。
 
@@ -45,7 +52,7 @@ ht-degree: 17%
 
 次の例に示すように、この情報は、配信のターゲットとなっている受信者のプロファイルの「**[!UICONTROL トラッキング]**」タブに表示されます。
 
-![日付、ラベル、種類、配信を含むクリック数と開封数を追跡した受信者プロファイルの「トラッキング」タブ &#x200B;](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
+![日付、ラベル、種類、配信を含むクリック数と開封数を追跡した受信者プロファイルの「トラッキング」タブ ](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
 
 このタブには、受信者によって追跡およびクリックされたすべてのURLが表示されます。次の項目を含みます。
 
@@ -60,7 +67,7 @@ ht-degree: 17%
 
 トラッキング情報には、配信の「**[!UICONTROL トラッキング]**」タブからもアクセスできます。
 
-日付、ラベル、タイプ、受信者を含む配信リストのトラッキングログの![&#x200B; トラッキングタブ &#x200B;](assets/s_ncs_user_select_tracking_tab_from_del.png)
+日付、ラベル、タイプ、受信者を含む配信リストのトラッキングログの![ トラッキングタブ ](assets/s_ncs_user_select_tracking_tab_from_del.png)
 
 このタブでは、次を表示できます。
 
@@ -73,7 +80,7 @@ ht-degree: 17%
 
 >[!NOTE]
 >
->配信の「**[!UICONTROL トラッキング]**」タブが表示されない場合は、トラッキングが有効化されていないことを意味します。 トラッキングの設定方法については、[&#x200B; トラッキングリンクの設定](tracked-links.md)を参照してください。
+>配信の「**[!UICONTROL トラッキング]**」タブが表示されない場合は、トラッキングが有効化されていないことを意味します。 トラッキングの設定方法については、[ トラッキングリンクの設定](tracked-links.md)を参照してください。
 
 ### トラッキングのテクニカルワークフローを確認する {#check-tracking-workflow}
 

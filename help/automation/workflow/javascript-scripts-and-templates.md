@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1398'
-ht-degree: 90%
+source-wordcount: '1436'
+ht-degree: 87%
 ---
 # JavaScript のスクリプトとテンプレート{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** ワークフローJavaScriptでグローバルオブジェクト、インスタンス、タスク変数およびイベント変数、初期化スクリプトを使用して、プロセス内の異なるタスク間で値を計算し、データを交換できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 スクリプトを使用すると、値を計算したり、プロセス内の異なるタスク間でデータを交換したりできるほか、SOAP コールを使用して個別の操作を実行することが可能です。
 
@@ -104,7 +108,7 @@ logInfo("Start date: " + task.creationDate)
 
 >[!NOTE]
 >
->ワークフローのその他のユースケースは、[&#x200B; ワークフローのユースケース &#x200B;](workflow-use-cases.md)で利用できます。
+>ワークフローのその他のユースケースは、[ ワークフローのユースケース ](workflow-use-cases.md)で利用できます。
 
 **例 1**
 
@@ -116,7 +120,7 @@ logInfo("Start date: " + task.creationDate)
 
    次に例を示します。`instance.vars.segmentpercent = 10;`
 
-   ![&#x200B; スクリプト instance.vars.segmentpercent = 10；のJavaScript コード アクティビティがスクリプト フィールドに入力されました。](assets/js_ex1.png)
+   ![ スクリプト instance.vars.segmentpercent = 10；のJavaScript コード アクティビティがスクリプト フィールドに入力されました。](assets/js_ex1.png)
 
 1. 必要に応じて、クエリアクティビティを追加し、受信者をターゲットにします。
 
@@ -180,7 +184,7 @@ logInfo("Start date: " + task.creationDate)
 
 1. インスタンス変数を作成し、**[!UICONTROL JavaScript コード]**&#x200B;の **instance.vars.deliveryIN = &quot;DM42&quot;** で配信の内部名を定義します。
 
-   ![&#x200B; スクリプト instance.vars.deliveryIN = &#39;DM42&#39;をスクリプト フィールドに含むJavaScript コード アクティビティ。](assets/wkf_js_activity_1.png)
+   ![ スクリプト instance.vars.deliveryIN = &#39;DM42&#39;をスクリプト フィールドに含むJavaScript コード アクティビティ。](assets/wkf_js_activity_1.png)
 
 1. ターゲティングディメンションとフィルタリングディメンションが受信者のクエリを作成します。 この変数で指定した配信を送信した先の受信者すべてを検索するように条件を指定します。
 

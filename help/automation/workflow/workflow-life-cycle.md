@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 89%
+source-wordcount: '314'
+ht-degree: 79%
 ---
 # ワークフローのライフサイクル {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;で、「編集中」、「開始」、「完了」のステータスの意味と、ワークフロー表示の読み取り方法を説明します。これにより、どのアクティビティが実行され、どのアクティビティが進行中かを特定できます。
+
+>[!ENDSHADEBOX]
 
 ワークフローサイクルには、3 つの主要なステップがあります。
 
@@ -50,4 +54,4 @@ ht-degree: 89%
 
 ワークフローは開始され、「**承認**」アクティビティ内に指定されたグループに属するオペレーターが意思決定するのを待機しています。 グループに属しているオペレーターが、メールアドレスまたはモバイル番号を登録している場合、通知が届きます。
 
-ワークフローの監視方法について詳しくは、[&#x200B; ワークフロー実行の監視](monitor-workflow-execution.md)を参照してください。
+ワークフローの監視方法について詳しくは、[ ワークフロー実行の監視](monitor-workflow-execution.md)を参照してください。

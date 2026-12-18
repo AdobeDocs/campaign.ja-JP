@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '784'
 ht-degree: 0%
 ---
 # トランザクションメッセージの管理 {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** REST トランザクションメッセージ APIを使用してトランザクションイベントを送信する方法を説明します。この方法では、リクエストのヘッダーと本文を設定し、イベントのステータスを確認して、イベントのトリガーをweb サイトに統合する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -40,8 +46,8 @@ ht-degree: 0%
 
 例えば、顧客のひとりがカート内の商品を購入する前にweb サイトを離れるたびに、「カート放棄」イベントがトリガーされるようにします。 これを行うには、Web開発者として、REST トランザクションメッセージ APIを使用する必要があります。
 
-1. POST メソッドに従ってリクエストを送信します。これにより、トランザクションイベント [&#128279;](#sending-a-transactional-event)の送信がトリガーされます。
-1. POST リクエストへのレスポンスにはプライマリキーが含まれており、GET リクエストを通じて1つまたは複数のリクエストを送信できます。 次に、[&#x200B; イベントステータス &#x200B;](#transactional-event-status)を取得できます。
+1. POST メソッドに従ってリクエストを送信します。これにより、トランザクションイベント ](#sending-a-transactional-event)の[送信がトリガーされます。
+1. POST リクエストへのレスポンスにはプライマリキーが含まれており、GET リクエストを通じて1つまたは複数のリクエストを送信できます。 次に、[ イベントステータス ](#transactional-event-status)を取得できます。
 
 ## トランザクションイベントの送信 {#sending-a-transactional-event}
 

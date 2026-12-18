@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '327'
+source-wordcount: '357'
 ht-degree: 7%
 ---
 # シードアドレス{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** nms:seedMember スキーマを拡張し、seedMember フォームを変更して、シードアドレスでカスタム受信者テーブルのフィールドを参照できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 受信者テーブルがカスタムテーブルの場合は、追加の設定が必要です。 **[!UICONTROL nms:seedMember]** スキーマを拡張する必要があります。 以下に示すように、適切なフィールドを定義するための追加のタブがシードアドレスに追加されます。
 
@@ -68,7 +72,7 @@ ht-degree: 7%
 
 次の手順に従います。
 
-1. **nms:seedMember** スキーマの拡張機能を作成します。 詳しくは、[&#x200B; スキーマの拡張](../dev/extend-schema.md)を参照してください。
+1. **nms:seedMember** スキーマの拡張機能を作成します。 詳しくは、[ スキーマの拡張](../dev/extend-schema.md)を参照してください。
 1. この新しい拡張機能では、次のパラメーターを使用して、**[!UICONTROL seedMember]**&#x200B;のルートに新しい要素を追加します。
 
    ```

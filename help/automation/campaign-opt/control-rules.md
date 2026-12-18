@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '486'
-ht-degree: 80%
+source-wordcount: '528'
+ht-degree: 73%
 ---
 # コントロールルール{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;標準ルールを使用して通常のチェックを実行する方法、制御ルールを作成する方法、SQLで制御式を入力する方法を説明します。これにより、配信前にメッセージの有効性と品質を保証できます。
+
+>[!ENDSHADEBOX]
 
 コントロールルールを使用すると、配信を実行する前に、メッセージの有効性と品質（文字の表示、SMS のサイズ、アドレスの形式など）を確認することができます。
 
@@ -52,11 +58,11 @@ ht-degree: 80%
 
 1. **[!UICONTROL コントロール]**&#x200B;タイポロジルールを作成します。 アラートレベルとして、「**[!UICONTROL 警告]**」を選択します。
 
-   ![&#x200B; タイポロジルール作成ダイアログ、一般タブ：ルールの種類、SMS チャネル、警告がハイライト表示されたレベル ドロップダウンを制御します。](assets/campaign_opt_create_control_01.png)
+   ![ タイポロジルール作成ダイアログ、一般タブ：ルールの種類、SMS チャネル、警告がハイライト表示されたレベル ドロップダウンを制御します。](assets/campaign_opt_create_control_01.png)
 
 1. 「**[!UICONTROL コード]**」タブで、以下の図のように、しきい値を適用するスクリプトを入力します。
 
-   配信ターゲットが100件を超えた場合に警告を記録するスクリプトが表示された![&#x200B; タイポロジ ルール コード タブ。](assets/campaign_opt_create_control_02.png)
+   配信ターゲットが100件を超えた場合に警告を記録するスクリプトが表示された![ タイポロジ ルール コード タブ。](assets/campaign_opt_create_control_02.png)
 
    このスクリプトは、配信ターゲットが 100 人を超えると、警告をトリガーします。
 
@@ -76,7 +82,7 @@ ht-degree: 80%
 
    アラートレベルをさらに引き上げると、配信は開始されません。
 
-   ![&#x200B; レベル ドロップダウンが開き、「警告」ではなく「エラー」が選択されたタイポロジルールの「一般」タブ。](assets/campaign_opt_create_control_05.png)
+   ![ レベル ドロップダウンが開き、「警告」ではなく「エラー」が選択されたタイポロジルールの「一般」タブ。](assets/campaign_opt_create_control_05.png)
 
    分析の最後に表示される「**[!UICONTROL 配信を確定]**」ボタンがクリックできなくなります。
 

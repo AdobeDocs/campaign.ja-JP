@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 78%
+source-wordcount: '685'
+ht-degree: 74%
 ---
 # 列挙タイプ計算フィールドの追加 {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;列挙型の計算フィールドをクエリに追加し、欠落している列挙値を警告またはエラーで処理して、クエリ結果を読みやすくする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ここでは、「**[!UICONTROL 列挙]**」タイプの計算フィールドを使用してクエリを作成します。 このフィールドでは、データのプレビューウィンドウに追加の列が生成されます。 この列では、各受信者について結果として返される数値（0、1 および 2）を指定します。 新しい列の各値に性別を割り当てます。「1」は「男性」、「2」は「女性」、値が「0」の場合は「不明」です。
 
@@ -56,7 +62,7 @@ ht-degree: 78%
 1. **[!UICONTROL データのフィルター]**&#x200B;で、「**[!UICONTROL フィルター条件]**」を選択します。
 1. **[!UICONTROL ターゲット要素]**&#x200B;ウィンドウで、英語を話す受信者を収集するフィルター条件を設定します。
 
-   フィルター条件が言語（@language）がENに等しい![&#x200B; ターゲット要素ウィンドウ。](assets/query_editor_nveau_74.png)
+   フィルター条件が言語（@language）がENに等しい![ ターゲット要素ウィンドウ。](assets/query_editor_nveau_74.png)
 
 1. **[!UICONTROL データフォーマット]**&#x200B;ウィンドウで、**[!UICONTROL 計算フィールドを追加]**&#x200B;をクリックします。
 
@@ -79,7 +85,7 @@ ht-degree: 78%
 
    「**[!UICONTROL OK]**」をクリックして計算フィールドを承認します。
 
-   ![&#x200B; ソース 0、1、2を示さない、男性と女性にマッピングする列挙値。ソース値を選択したままにします。](assets/query_editor_nveau_77.png)
+   ![ ソース 0、1、2を示さない、男性と女性にマッピングする列挙値。ソース値を選択したままにします。](assets/query_editor_nveau_77.png)
 
 1. **[!UICONTROL データフォーマット]**&#x200B;ウィンドウで、「**[!UICONTROL 次へ]**」をクリックします。
 1. プレビューウィンドウで、「**[!UICONTROL データのプレビューを開始]**」をクリックします。
@@ -90,7 +96,7 @@ ht-degree: 78%
    * 1 は「男性」
    * 2 は「女性」
 
-   ![性別と性別の仕様の列を含むデータのプレビュー（例：男性の場合は1、未表示の場合は0） &#x200B;](assets/query_editor_nveau_78.png)
+   ![性別と性別の仕様の列を含むデータのプレビュー（例：男性の場合は1、未表示の場合は0） ](assets/query_editor_nveau_78.png)
 
    例えば、「**[!UICONTROL 列挙値のリスト]**」で性別「2」を入力せず、「**[!UICONTROL 他のケースの場合]**」フィールドで「**[!UICONTROL 警告を生成して続行]**」機能を選択した場合、警告ログが生成されます。 このログは、性別「2」（女性）が入力されていないことを示します。 ログは、データのプレビューウィンドウの「**[!UICONTROL エクスポート中に生成されたログ]**」フィールドに表示されます。
 

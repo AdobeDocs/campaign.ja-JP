@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
-ht-degree: 76%
+source-wordcount: '478'
+ht-degree: 70%
 ---
 # PI の閲覧を制限{#restricting-pii-view}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、スキーマフィールドにaccessibleIf属性を適用し、ログテーブルを保護して、マーケティングユーザーから受信者の個人情報を非表示にし、データが不正使用されるのを防ぐ方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 概要 {#overview}
 

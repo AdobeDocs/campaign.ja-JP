@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3752'
-ht-degree: 87%
+source-wordcount: '3787'
+ht-degree: 86%
 ---
 # 頻度ルール{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;圧力ルールの作成方法、しきい値と重み付けの定義方法、期間の設定方法を説明します。これにより、マーケティング疲労とも呼ばれるデータベース内の母集団の過度の勧誘を避けることができます。
+
+>[!ENDSHADEBOX]
 
 営業の頻度管理を実施すると、マーケティング疲労と呼ばれる過度な勧誘がデータベースの母集団に対しておこなわれるのを防ぐことができます。 頻度管理では、各受信者宛てのメッセージの最大数を定義できます。 また、キャンペーンの判別ルールを適用して、ターゲットオーディエンスに最も適切なキャンペーンメッセージを送信することができます。
 
@@ -77,7 +83,7 @@ Adobe Campaign でキャンペーンの判別を設定するには、まずキ�
 1. 翌日再判別を実行した後もターゲティングを保存する場合は、「**[!UICONTROL 計算パラメーター]**」セクションで頻度を定義します。 [詳細情報](apply-rules.md#adjust-calculation-frequency)。
 1. 「**[!UICONTROL 頻度]**」タブをクリックし、タイポロジルールを適用する期間を選択します。
 
-   ![&#x200B; スライディング期間セクションと期間タイプリストのリストが表示された「圧力」タブ。グループ化オプションが表示されます。](assets/campaign_opt_create_a_rule_03.png)
+   ![ スライディング期間セクションと期間タイプリストのリストが表示された「圧力」タブ。グループ化オプションが表示されます。](assets/campaign_opt_create_a_rule_03.png)
 
    作成するルールは、連絡日がこの期間内に含まれる配信に適用されます。
 
@@ -338,7 +344,7 @@ Adobe Campaign でキャンペーンの判別を設定するには、まずキ�
 1. 頻度ルールを作成します。 [詳細情報](#create-a-pressure-rule)。
 1. 「**[!UICONTROL 一般]**」タブで、「**[!UICONTROL パーソナライゼーションの開始時にルールを再適用]**」オプションを選択します。
 
-   ![&#x200B; パーソナライゼーションの開始時にルールを再適用オプションが選択された圧力規則の「一般」タブ。](assets/campaign_opt_pressure_example_5.png)
+   ![ パーソナライゼーションの開始時にルールを再適用オプションが選択された圧力規則の「一般」タブ。](assets/campaign_opt_pressure_example_5.png)
 
    このオプションは、「**[!UICONTROL 頻度]**」フィールドに定義された値を無視し、パーソナライゼーションフェーズ中にルールを自動的に適用します。 [詳細情報](apply-rules.md#adjust-calculation-frequency)。
 

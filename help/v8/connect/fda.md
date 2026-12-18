@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '768'
-ht-degree: 94%
+source-wordcount: '801'
+ht-degree: 90%
 ---
 # Federated Data Access（FDA）{#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** CampaignをFDA コネクタを使用して外部データベースに接続する方法、ベストプラクティスと制限事項を適用する方法、Campaign Cloud データベースデータに影響を与えずにワークフローで外部データを使用する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 FDA コネクタ（Federated Data Access）を使用し、Campaign を 1 つ以上の&#x200B;**外部データベース**&#x200B;に接続して、Campaign クラウドデータベースデータに影響を与えることなく、それらに保存されている情報を処理できます。 その後、Adobe Campaign データの構造を変更せずに外部データにアクセスできます。
 

@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
-ht-degree: 96%
+source-wordcount: '899'
+ht-degree: 93%
 ---
 # レポートのベストプラクティス{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** レポートの作成、使用、耐久性を向上させるために、レポートのニーズを分析し、データ量、クエリ、パフォーマンスを最適化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## ニーズを分析{#analyzing-needs}
 
@@ -126,7 +130,7 @@ if(string(ctx@_historyId)!==""))
 
   インデックス付きのフィールドをすばやく見つけるには、Adobe Campaign のインターフェイスで列の名前に注目します。フィールドにインデックスが付いている場合、並べ替え矢印に赤の下線が付いています。
 
-  インデックスについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}を参照してください。
+  インデックスについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}を参照してください。
 
 * レポートに拡張性があることを確認します。時間の経過とともに、データ量が大幅に増加する可能性があります。
 
@@ -134,7 +138,7 @@ if(string(ctx@_historyId)!==""))
 
   最後に、データパージの遅延を認識して、データが操作しやすくなるように、必要に応じて遅延を調整する必要があります。
 
-  クリーンアップとデータ保持について詳しくは、[&#x200B; データモデルのベストプラクティス &#x200B;](../dev/datamodel-best-practices.md#data-retention)を参照してください。
+  クリーンアップとデータ保持について詳しくは、[ データモデルのベストプラクティス ](../dev/datamodel-best-practices.md#data-retention)を参照してください。
 
 ### レポートをエクスポート {#exporting-reports}
 

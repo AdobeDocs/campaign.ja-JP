@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '178'
-ht-degree: 74%
+source-wordcount: '214'
+ht-degree: 62%
 ---
 # 実行設定{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**このページでは：** Adobe Campaignのパフォーマンスを最適化し、発生する可能性のある誤動作を検出するために、優先度に基づいてシミュレーションをスケジュールし、ジャーナルにSQL クエリを記録する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 シミュレーションを作成する際には、必要に応じて実行設定を指定できます。 これらの設定を使用すると、優先度に応じて負荷が小さい時間帯にシミュレーションを実行したり、SQL クエリをログに記録したりできます。 このステージはオプションです。
 

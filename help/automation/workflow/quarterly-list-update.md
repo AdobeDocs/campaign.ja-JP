@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 94%
+source-wordcount: '334'
+ht-degree: 85%
 ---
 # 増分処理クエリを使用した四半期ごとのリスト更新 {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、増分クエリの履歴を設定し、その定期的な実行をスケジュールし、受信者の適格性の頻度を空にできるようにリストを更新する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 次の例では、[増分処理クエリ](incremental-query.md)を使用して、受信者リストを自動更新します。 これらの受信者は、季節ごとのマーケティングキャンペーンの一部としてターゲットされています。
 

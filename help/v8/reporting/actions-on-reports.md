@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 95%
+source-wordcount: '633'
+ht-degree: 90%
 ---
 # レポートに対するアクション{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** レポートをExcel、PDFまたはOpenOffice形式で書き出し、印刷し、レポート アーカイブを作成して、様々な期間でレポートを表示できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポートを表示している際に、ツールバーを使用すると、一定数のアクションを実行できます。 次に、それらについて説明します。
 
@@ -102,9 +106,9 @@ document.nl_waitBeforeRender = true;
 
 変更内容を設定に適用するには、**nlserver** サービスを再起動する必要があります。
 
-**serverConf.xml** ファイルについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}を参照してください。
+**serverConf.xml** ファイルについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}を参照してください。
 
-**nlserver** サービスについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}を参照してください。
+**nlserver** サービスについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}を参照してください。
 
 ## レポートの印刷 {#printing-a-report}
 

@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 50%
+source-wordcount: '426'
+ht-degree: 46%
 ---
 # Campaign と Experience Cloud トリガーの連携
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;トリガーのアーキテクチャと前提条件を確認し、OAuth プロジェクトを作成し、Adobe Campaignで資格情報を追加し、パイプラインを設定して、ユーザーアクションの直後にマーケティングアクションを実行できるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -61,4 +68,4 @@ Experience Cloud トリガーを使用すると、パイプラインを使用し
 
 ## 実装手順 {#implement}
 
-CampaignとExperience Cloud トリガーを実装するには、OAuth プロジェクトを作成し、Adobe Campaignに資格情報を追加してパイプラインを設定します。 設定手順について詳しくは、[&#x200B; パイプラインの設定](../integrations/configuring-pipeline.md)を参照してください。
+CampaignとExperience Cloud トリガーを実装するには、OAuth プロジェクトを作成し、Adobe Campaignに資格情報を追加してパイプラインを設定します。 設定手順について詳しくは、[ パイプラインの設定](../integrations/configuring-pipeline.md)を参照してください。

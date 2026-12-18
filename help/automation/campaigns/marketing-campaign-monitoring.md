@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 82%
+source-wordcount: '322'
+ht-degree: 73%
 ---
 # マーケティングキャンペーンの監視 {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;すべてのジョブとそのステータスを表示し、ターゲットとなる受信者のステータスや数などの主要指標にアクセスできるように、「トラッキング」タブと配信のリストを使用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## キャンペーンのトラッキング {#tracking-a-campaign}
 
@@ -38,11 +44,11 @@ ht-degree: 82%
 
 * 「**[!UICONTROL 監査]**」サブタブには、アクティビティジャーナルが表示されます。 ワークフローの作成または開始、承認、抽出、在庫管理など、キャンペーンで実行されるジョブが含まれます。
 
-  ![&#x200B; キャンペーン編集タブ、監査セクション、アクティビティジャーナルメッセージとログタイプを一覧表示するジャーナルサブタブ &#x200B;](assets/campaign-audit-tab.png)
+  ![ キャンペーン編集タブ、監査セクション、アクティビティジャーナルメッセージとログタイプを一覧表示するジャーナルサブタブ ](assets/campaign-audit-tab.png)
 
 * 「**[!UICONTROL 配信]**」サブタブには、キャンペーンのすべての配信が含まれます。 このビューから編集できます。 編集するには、配信を選択し、「**[!UICONTROL 詳細]**」アイコンをクリックします。
 
-  ![&#x200B; キャンペーン監査セクション、配信サブタブのリスト チャネル、ステータス、ターゲティングステータスおよびコンテンツステータス &#x200B;](assets/campaign-delivery-tab.png)
+  ![ キャンペーン監査セクション、配信サブタブのリスト チャネル、ステータス、ターゲティングステータスおよびコンテンツステータス ](assets/campaign-delivery-tab.png)
 
 * 「**[!UICONTROL 承認]**」サブタブには、キャンペーンのすべての承認プロセスが含まれます。 詳細とコメントを確認できます。
 
@@ -52,7 +58,7 @@ ht-degree: 82%
 
 配信のリストは、キャンペーンノードの「**[!UICONTROL 配信]**」リンクから表示できます。
 
-![&#x200B; ステータス フィルターのドロップダウン リストが編集中、処理中、完了済みのホームページの配信リスト &#x200B;](assets/filter-deliveries-from-homepage.png)
+![ ステータス フィルターのドロップダウン リストが編集中、処理中、完了済みのホームページの配信リスト ](assets/filter-deliveries-from-homepage.png)
 
 配信ごとに、このリストを使用して、ステータス、ターゲットとなる受信者数、リンクされたキャンペーンなどの主要指標にアクセスできます。
 

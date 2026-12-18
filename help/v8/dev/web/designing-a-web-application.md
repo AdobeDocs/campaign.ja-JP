@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 83%
+source-wordcount: '392'
+ht-degree: 76%
 ---
 # web アプリケーションの設計{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** 「プレビュー」サブタブを使用して、web アプリケーションのデザイン中にエラーを確認し、グラフと表を挿入し、概要タイプを認識してフォームタイプのWeb アプリケーションを編集する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Web アプリケーションは、[web フォーム](about-web-forms.md)と同じ原則に従って作成および管理されます。
 
@@ -47,21 +51,21 @@ Web アプリケーションは、[web フォーム](about-web-forms.md)と同�
 
 Web アプリケーションにグラフを含めることができます。 そのためには、ツールバーにあるグラフのドロップダウンリストを使用して、挿入するグラフのタイプを選択します。
 
-![&#x200B; ページエディターのツールバーチャートのドロップダウンリスト ヒストグラム、円、レーダー、領域、カーブ、Funnel](assets/s_ncs_admin_webapps_bar_graph.png)
+![ ページエディターのツールバーチャートのドロップダウンリスト ヒストグラム、円、レーダー、領域、カーブ、Funnel](assets/s_ncs_admin_webapps_bar_graph.png)
 
 また、**[!UICONTROL グラフを追加]**&#x200B;メニューを選択することもできます。
 
-![&#x200B; ヒストグラム、円、レーダー、領域、曲線、Funnelを一覧表示するグラフ サブメニューを追加したページのコンテキストメニュー](assets/s_ncs_admin_webapps_graph.png)
+![ ヒストグラム、円、レーダー、領域、曲線、Funnelを一覧表示するグラフ サブメニューを追加したページのコンテキストメニュー](assets/s_ncs_admin_webapps_graph.png)
 
 ## Web アプリケーションへのテーブルの挿入 {#inserting-tables-in-a-web-application}
 
 テーブルを追加するには、ツールバーにあるテーブルのドロップダウンリストを使用して、使用するテーブルのタイプを選択します。
 
-![&#x200B; ページエディターのツールバーテーブルのドロップダウンリスト ピボットテーブル、グループと配布を含むリスト。](assets/s_ncs_admin_webapps_bar_table.png)
+![ ページエディターのツールバーテーブルのドロップダウンリスト ピボットテーブル、グループと配布を含むリスト。](assets/s_ncs_admin_webapps_bar_table.png)
 
 また、ドロップダウンメニューでテーブルのタイプを選択することもできます。
 
-![&#x200B; ピボットテーブルを一覧表示するテーブル サブメニューを追加するページのコンテキストメニュー、グループと配布を含むリスト &#x200B;](assets/s_ncs_admin_webapps_table.png)
+![ ピボットテーブルを一覧表示するテーブル サブメニューを追加するページのコンテキストメニュー、グループと配布を含むリスト ](assets/s_ncs_admin_webapps_table.png)
 
 ## 概要タイプの Web アプリケーション {#overview-type-web-applications}
 

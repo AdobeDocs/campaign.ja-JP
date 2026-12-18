@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '344'
-ht-degree: 95%
+source-wordcount: '384'
+ht-degree: 85%
 ---
 # ワークフロー権限の管理{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ワークフローのオペレーターグループとワークフロー名がrightのワークフローを使用して、ワークフローを作成、開始、停止し、実行アカウントを設定して、実行を開始するオペレーターに関係なく承認をマッピングする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 管理者でない Adobe Campaign オペレーターは、ワークフローの作成や実行、変更でアクセス権が必要になります。
 

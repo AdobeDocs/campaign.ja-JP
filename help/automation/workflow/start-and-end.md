@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 77%
+source-wordcount: '213'
+ht-degree: 65%
 ---
 # 開始と終了{#start-and-end}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ワークフローの開始と終了を開始アクティビティと終了アクティビティでマークする方法、進行中のタスクを中断する方法、不要な負荷を避けるために最後の移行を無効にする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL 開始]**」アクティビティおよび「**[!UICONTROL 終了]**」アクティビティを使用して、ワークフローの開始と終了を視覚的に示します。 これらのアクティビティは、機能上の影響はないので、省略可能です。
 
@@ -32,7 +36,7 @@ ht-degree: 77%
 
   ワークフローの実行は、インバウンドトランジションのないアクティビティと、「開始」タイプアクティビティから開始します。
 
-  ![開始アクティビティ、配信、承認、配信コントロールおよび2つの終了アクティビティを含むワークフロー（承認結果ごとに1つ） &#x200B;](assets/s_user_segmentation_start_stop.png)
+  ![開始アクティビティ、配信、承認、配信コントロールおよび2つの終了アクティビティを含むワークフロー（承認結果ごとに1つ） ](assets/s_user_segmentation_start_stop.png)
 
 * **[!UICONTROL 終了]**
 
@@ -42,4 +46,4 @@ ht-degree: 77%
 
   ワークテーブル内のデータは、「終了」アクティビティが有効になると自動的に削除されます。 データを削除する必要がなく、不要な負荷を避けたい場合は、最後のアクティビティ出力でトランジションを無効にすることもできます。 例えば、配信出力でプロセスが何もスケジュールされていない場合、次に示す関連オプションのチェックを外します。
 
-  ![&#x200B; アウトバウンドトランジションを生成オプションがクリアされた配信アクティビティのプロパティ。](assets/s_advuser_delivery_option_no_output.png)
+  ![ アウトバウンドトランジションを生成オプションがクリアされた配信アクティビティのプロパティ。](assets/s_advuser_delivery_option_no_output.png)

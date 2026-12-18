@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '562'
-ht-degree: 93%
+source-wordcount: '593'
+ht-degree: 88%
 ---
 # 分析するデータの収集{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** データベース スキーマ、インポートされたリスト、またはキューブからレポート データを収集する方法を説明します。また、クエリをフィルタリングして、データベース全体でクエリを実行しないようにします。
+
+>[!ENDSHADEBOX]
 
 レポートの作成に使用するデータは、レポートページで直接選択することも（詳しくは、[コンテキストの使用](using-the-context.md)を参照）、1 つまたは複数のクエリで収集することもできます。
 

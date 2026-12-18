@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1288'
-ht-degree: 78%
+source-wordcount: '1329'
+ht-degree: 75%
 ---
 
 # ファイルの圧縮と暗号化 {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：**&#x200B;書き出し前にファイルをzipまたは暗号化し、読み込み前に解凍または復号化する方法を説明します。これにより、暗号化されたファイルでSFTP サーバーにデータを書き出し、外部システムで暗号化されたデータを読み込むことができます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、圧縮または暗号化されたファイルを書き出したり、圧縮または暗号化されたファイルを読み込んだりできます。 ファイルを書き出す際に後処理を適用するか、ファイルを読み込む前に前処理を適用します。
 
@@ -60,7 +66,7 @@ Adobe Campaignでは、圧縮または暗号化されたファイルを書き出
    >
    >Campaign コントロールパネルは、管理者ユーザーのみがアクセスできます。 ユーザーに管理者アクセス権を付与する手順については、[このページ](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=ja#discover-control-panel){target="_blank"}で詳しく説明しています。 [Campaign コントロールパネルの詳細](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=ja){target="_blank"}。
 
-1. 必要なユーティリティ（GPGやGZIPなど）をサーバーにインストールするには、[Adobe カスタマーケア &#x200B;](https://helpx.adobe.com/jp/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}にお問い合わせください。
+1. 必要なユーティリティ（GPGやGZIPなど）をサーバーにインストールするには、[Adobe カスタマーケア ](https://helpx.adobe.com/jp/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}にお問い合わせください。
 
 ## 書き出し前にファイルを圧縮または暗号化する {#zipping-or-encrypting-a-file}
 
@@ -126,7 +132,7 @@ Adobe Campaign では、圧縮されたファイルや暗号化されたファ�
 
 このビデオでは、GPG キーを使用してデータを暗号化する方法を説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/41329?captions=jpn&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## インポート前にファイルを解凍または復号する {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -203,4 +209,4 @@ Adobe Campaign では、圧縮されたファイルや暗号化されたファ�
 
 このビデオでは、GPG キーを使用してデータを復号化する方法を紹介します。
 
->[!VIDEO](https://video.tv.adobe.com/v/41360?captions=jpn&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

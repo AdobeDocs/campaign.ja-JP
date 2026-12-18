@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 69%
+source-wordcount: '175'
+ht-degree: 54%
 ---
 # キャンペーンワークフロー {#campaign-workflows}
 
+>[!BEGINSHADEBOX]
+
+**このページ：** キャンペーンの「ターゲティングとワークフロー」タブからワークフローを作成し、Campaign ワークフローノードでワークフローを見つけて、利用可能なすべてのチャネルの配信を作成および設定できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
+
 キャンペーンごとに、「**[!UICONTROL ターゲティングとワークフロー]**」タブから実行されるワークフローを作成できます。 これらのワークフローは、各キャンペーンに固有です。
 
-ワークフローリストとクエリ、分割、配信を含む図を示すキャンペーンの「![&#x200B; ターゲティングとワークフロー」タブ。](assets/wf-in-op-edit-delivery-tab.png)
+ワークフローリストとクエリ、分割、配信を含む図を示すキャンペーンの「![ ターゲティングとワークフロー」タブ。](assets/wf-in-op-edit-delivery-tab.png)
 
 このタブには、すべてのワークフロー用のものと同じアクティビティが含まれます。 [詳細情報](#implementation-steps-)
 
@@ -49,4 +55,4 @@ ht-degree: 69%
 
 ![管理/実稼動/自動的に作成されたオブジェクト/Campaign ワークフローノードを選択したエクスプローラー](assets/campaigns_wf.png)
 
-キャンペーンのワークフローと実装例について詳しくは、[&#x200B; マーケティングキャンペーンのターゲットオーディエンス &#x200B;](../campaigns/marketing-campaign-target.md)を参照してください。
+キャンペーンのワークフローと実装例について詳しくは、[ マーケティングキャンペーンのターゲットオーディエンス ](../campaigns/marketing-campaign-target.md)を参照してください。

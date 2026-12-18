@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 2%
+source-wordcount: '214'
+ht-degree: 1%
 ---
 # カスタムリソース {#custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** profileAndServicesExt エンドポイントを使用して、Profile テーブルにリンクされた購入テーブルや製品テーブルなどのカスタムリソースにアクセスし、返されたリソース URLを使用してAPI タスクを実行できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignには事前定義済みのデータモデルが用意されており、データはさまざまなリソースを通じて定義されます。 リソースを拡張して、独自のカスタムフィールドやカスタムテーブル（購入テーブルや製品テーブルなど）を追加することで、提供されるデータモデルを強化できます。
 

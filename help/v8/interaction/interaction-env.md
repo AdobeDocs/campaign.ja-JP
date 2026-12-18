@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 31f38870-1781-4185-9022-d4fd6a31c94a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/SQgbIgxLE5Ef10i6wI07XBeEgBsTpxpMrFIMjgv5Lwo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '519'
-ht-degree: 82%
+source-wordcount: '557'
+ht-degree: 77%
 ---
 # 環境の操作{#work-with-environments}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、デザイン環境とライブ環境の仕組みと、匿名のインタラクション用の環境を作成して、この連絡先が識別されたかどうかに応じて、連絡先に異なるオファーを提供できるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## ライブ／デザイン環境{#live-design-environments}
 
@@ -41,7 +48,7 @@ ht-degree: 82%
 * **[!UICONTROL デザイン環境]**：編集の対象となる、変更可能なオファーを含んだオファー環境。 これらのオファーは、承認サイクルを経ておらず、コンタクト先には配信されません。
 * **[!UICONTROL ライブ環境]**：コンタクト先に提示される承認済みのオファーを含んだオファー環境。 この環境のオファーは、読み取り専用です。
 
-デザインおよびライブのオファー環境を含む![&#x200B; エクスプローラーツリー。各オファースペースと管理フォルダーが含まれます。](assets/offer_environments_overview_001.png)
+デザインおよびライブのオファー環境を含む![ エクスプローラーツリー。各オファースペースと管理フォルダーが含まれます。](assets/offer_environments_overview_001.png)
 
 各&#x200B;**[!UICONTROL デザイン]**&#x200B;環境は、**[!UICONTROL ライブ]**&#x200B;環境にリンクされています。 オファーの作成が完了すると、そのコンテンツと実施要件ルールは、承認サイクルに進みます。 承認サイクルを完了したオファーは、**[!UICONTROL ライブ]**&#x200B;環境に自動的にデプロイされ、 その瞬間から、配信できるようになります。
 
@@ -51,7 +58,7 @@ ht-degree: 82%
 >
 >受信者テーブルをターゲットにするには、ターゲットマッピングアシスタントを使用して環境を作成する必要があります。 [詳細情報](#creating-an-offer-environment)。
 
-![&#x200B; デザインタイプとそのリンクされたライブ環境フィールドがハイライト表示された「デザイン環境一般」タブ。](assets/offer_environments_overview_002.png)
+![ デザインタイプとそのリンクされたライブ環境フィールドがハイライト表示された「デザイン環境一般」タブ。](assets/offer_environments_overview_002.png)
 
 配信責任者は、**[!UICONTROL ライブ]**&#x200B;環境のみを表示可能で、オファーを活用して配信できます。 オファーマネージャーは、**[!UICONTROL デザイン]**&#x200B;環境を表示および使用したり、**[!UICONTROL ライブ]**&#x200B;環境を表示したりできます。 [詳細情報](interaction-operators.md)
 
@@ -63,7 +70,7 @@ Campaign には、受信者テーブル（識別されたオファー）をタ�
 
 1. **[!UICONTROL 管理]**／**[!UICONTROL Campaign 管理]**／**[!UICONTROL ターゲットマッピング]**&#x200B;を表示し、使用するターゲットマッピングを右クリックして、**[!UICONTROL アクション]**／**[!UICONTROL ターゲティングディメンションのオプションを変更]**&#x200B;を選択します。
 
-   「アクション」メニューと「ターゲットディメンションのオプションを変更」が選択された![&#x200B; ターゲットマッピングリスト。](assets/offer_env_anonymous_001.png)
+   「アクション」メニューと「ターゲットディメンションのオプションを変更」が選択された![ ターゲットマッピングリスト。](assets/offer_env_anonymous_001.png)
 
 1. 「**[!UICONTROL 次へ]**」をクリックし、「**[!UICONTROL 提案のストレージスキーマを生成]**」オプションを選択して、「**[!UICONTROL 保存]**」をクリックします。
 

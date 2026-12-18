@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1101'
-ht-degree: 77%
+source-wordcount: '1139'
+ht-degree: 74%
 ---
 # Web フォームの回答{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**このページ：** データベース フィールドまたはローカル変数に回答を保存する方法、収集した情報をフィールドとラベルで再利用する方法、および回答をストレージ ボックスに保存してページ間でフォーム データを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 回答ストレージフィールド {#response-storage-fields}
 
@@ -35,11 +40,11 @@ ht-degree: 77%
 
 フォームの各入力フィールドについて、次のストレージオプションを使用できます。
 
-![&#x200B; ストレージを編集リンクと、ストレージ ダイアログに「受信者を編集」オプションと「変数」オプションが表示されている姓の入力フィールド。](assets/s_ncs_admin_survey_select_storage.png)
+![ ストレージを編集リンクと、ストレージ ダイアログに「受信者を編集」オプションと「変数」オプションが表示されている姓の入力フィールド。](assets/s_ncs_admin_survey_select_storage.png)
 
 * **[!UICONTROL 受信者を編集]**
 
-  データベースのフィールドを選択できます。ユーザーの回答はこのフィールドに格納されます。 各ユーザーについて、最後に入力された値のみが保存されます。その値はプロファイルに追加されます。 「[&#x200B; データベースにデータを保存する](#storing-data-in-the-database)」を参照してください。
+  データベースのフィールドを選択できます。ユーザーの回答はこのフィールドに格納されます。 各ユーザーについて、最後に入力された値のみが保存されます。その値はプロファイルに追加されます。 「[ データベースにデータを保存する](#storing-data-in-the-database)」を参照してください。
 
 * **[!UICONTROL 変数]**
 
@@ -49,7 +54,7 @@ ht-degree: 77%
 
 データベースの既存のフィールドにデータを保存するには、**[!UICONTROL 式を編集]**&#x200B;アイコンをクリックして、利用可能なフィールドのリストから選択します。
 
-![&#x200B; フィールド セレクターを開く式を編集するストレージ ダイアログ。姓（@lastName）が選択されています。](assets/s_ncs_admin_survey_storage_type1.png)
+![ フィールド セレクターを開く式を編集するストレージ ダイアログ。姓（@lastName）が選択されています。](assets/s_ncs_admin_survey_storage_type1.png)
 
 >[!NOTE]
 >
@@ -61,7 +66,7 @@ ht-degree: 77%
 
 これは、未保存のフィールドの値を使用して、ページ上のオプションのグループの表示を承認できることを意味します。 次のページでは、車両のタイプはデータベースに格納されていません。
 
-![&#x200B; ストレージが変数typeVに設定され、ストレージを編集リンクが設定されている車のコンボボックスのタイプ。](assets/s_ncs_admin_survey_no_storage_variable.png)
+![ ストレージが変数typeVに設定され、ストレージを編集リンクが設定されている車のコンボボックスのタイプ。](assets/s_ncs_admin_survey_no_storage_variable.png)
 
 ドロップダウンボックスが作成される際に選択される必要がある変数か、「**[!UICONTROL ストレージを編集]**」リンクを使用して格納されます。
 
@@ -85,11 +90,11 @@ ht-degree: 77%
 
 ユーザーが自家用車を選択すると、Web フォームは次のオプションを提供します。
 
-![車の予約フォームページに、Select、Compact、Intermediate、Standardの車の種類ドロップダウンリストが表示されています。](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Select、コンパクト、中級、標準の車の種類ドロップダウンリストを表示する車の予約フォームページ。](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 商用車に関するデータを保持するコンテナは、表示条件に表されるように、Professional オプションが選択された場合に表示されます。
 
-![&#x200B; トラック/バン コンテナの表示条件：発信元がトラックと等しい。](assets/s_ncs_admin_survey_view_a_condition.png)
+![ トラック/バン コンテナの表示条件：発信元がトラックと等しい。](assets/s_ncs_admin_survey_view_a_condition.png)
 
 つまり、ユーザーが商用車を選択すると、フォームは次のオプションを提供します。
 
@@ -145,7 +150,7 @@ ht-degree: 77%
 
 ただし、この動作を変更できます。 これをおこなうには、要素のルートを選択して、ドロップダウンリストから実行する操作を選択します。
 
-![&#x200B; ストレージアクティビティ操作リスト：紐付けのみ、更新または挿入、挿入、更新および削除](assets/s_ncs_admin_survey_save_operation.png)
+![ ストレージアクティビティ操作リスト：紐付けのみ、更新または挿入、挿入、更新および削除](assets/s_ncs_admin_survey_save_operation.png)
 
 紐付けについて検索フォルダーを選択したり、新しいプロファイルについて作成フォルダーを選択したりできます。 これらのフィールドが空の場合、プロファイルについてオペレーターのデフォルトフォルダーを検索したり、そこにプロファイルを作成したりします。
 
@@ -153,4 +158,4 @@ ht-degree: 77%
 >
 >実行できる操作は、**[!UICONTROL シンプルな紐付け]**、**[!UICONTROL 更新または挿入]**、**[!UICONTROL 挿入]**、**[!UICONTROL 更新]**、**[!UICONTROL 削除]**&#x200B;です。\
 >オペレーターのデフォルトのフォルダーは、オペレーターが書き込み権限を持つ最初のフォルダーです。\
->[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}を参照してください。
+>[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}を参照してください。

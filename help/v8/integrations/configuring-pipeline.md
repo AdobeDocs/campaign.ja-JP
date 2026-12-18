@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '890'
-ht-degree: 94%
+source-wordcount: '927'
+ht-degree: 92%
 ---
 # パイプラインの設定 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** Adobe Developer プロジェクトの作成方法、パイプラインオプションとコンシューマーパラメーターの設定方法、およびメールを送信するキャンペーンワークフローでトリガーがターゲティングに使用されるように設定を検証する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 顧客 ID、秘密鍵、認証エンドポイントなどの認証パラメーターは、インスタンス設定ファイルで設定します。
 
@@ -60,13 +66,13 @@ ht-degree: 94%
 * 組織への開発者のアクセス
 * Adobe Analytics での有効なトリガー設定
 
-パイプラインが[!DNL Adobe CX Enterprise]でホストされているため、認証が必要です。 Adobe Developer プロジェクト経由でサポートされている認証を使用します。
+パイプラインは [!DNL Adobe CX Enterprise] でホストされるので、認証が必要です。 Adobe Developer プロジェクト経由でサポートされている認証を使用します。
 
 ## 手順 1：Adobe Developer プロジェクトを作成／更新 {#creating-adobe-io-project}
 
 トリガー統合用の Adobe Developer アカウントトークンを使用して、組織を有効にする必要があります。
 
-アドビのテクニカルアカウントの作成方法については、[このページ](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}を参照してください。 Adobe Developer 資格情報に API を追加する際に、「**[!UICONTROL Adobe Analytics]**」を選択する必要があります。
+アドビのテクニカルアカウントの作成方法については、[このページ](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}を参照してください。 Adobe Developer 資格情報に API を追加する際に、「**[!UICONTROL Adobe Analytics]**」を選択する必要があります。
 
 ## 手順 2：パイプラインオプションを設定 {#configuring-nmspipeline}
 
@@ -173,7 +179,7 @@ ht-degree: 94%
 
 ### パイプライン化されたプロセスの再起動 {#pipelined-process-restart}
 
-変更を有効にするには、パイプライン化されたプロセスを再起動する必要があります。 [Adobe カスタマーケア &#x200B;](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html){target="_blank"}に連絡して再起動してください。
+変更を有効にするには、パイプライン化されたプロセスを再起動する必要があります。 [Adobe カスタマーケア ](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html){target="_blank"}に連絡して再起動してください。
 
 ## 手順 4：検証 {#step-validation}
 

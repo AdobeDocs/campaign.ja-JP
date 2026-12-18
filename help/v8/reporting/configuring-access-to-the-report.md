@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 100%
+source-wordcount: '859'
+ht-degree: 95%
 ---
 # レポートへのアクセスの設定{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**このページで：**&#x200B;表示コンテキストとアクセス権限を設定し、レポートへのリンクを作成してプレビューし、公開して、他のオペレーターと共有し、使用可能なレポートのリストに表示できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## レポートの表示コンテキスト {#report-display-context}
 

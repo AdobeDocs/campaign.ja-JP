@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 94%
+source-wordcount: '802'
+ht-degree: 89%
 ---
 # ワークフローのプロパティ{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;優先度またはアクティビティの少ない期間でキャンペーンワークフローをスケジュールする方法、ジャーナルにSQL クエリを記録する方法、エラー管理を設定する方法を説明します。ワークフローのステータスが「失敗」に変更されたときにスーパーバイザーに電子メールで通知できるようにします。
+
+>[!ENDSHADEBOX]
 
 ## 「実行」タブ {#execution-tab}
 
@@ -65,7 +71,7 @@ ht-degree: 94%
 
   このオプションが有効な場合、キャンペーンワークフローを除くワークフローや「**[!UICONTROL プロパティ]**」アクティビティに追加される「**[!UICONTROL SQL ログ]**」タブに、クエリが表示されます。 「**[!UICONTROL 監査]**」タブには、SQL クエリが含まれます。
 
-  「ダイアグラム」タブと「監査」タブの横に「SQL ログ」タブが強調表示された![&#x200B; ワークフローウィンドウ。](assets/wf_tab_log_sql.png)
+  「ダイアグラム」タブと「監査」タブの横に「SQL ログ」タブが強調表示された![ ワークフローウィンドウ。](assets/wf_tab_log_sql.png)
 
 * **[!UICONTROL エンジン内で実行]**
 
@@ -102,7 +108,7 @@ ht-degree: 94%
 
   該当するオペレーターには、プロファイルにメールアドレスが記入されている場合、メールで通知されます。 ワークフロースーパーバイザーを定義するには、プロパティ（「**[!UICONTROL 一般]**」タブ）の「**[!UICONTROL スーパーバイザー]**」フィールドに移動します。
 
-  ![&#x200B; スーパーバイザーのドロップダウンリストが開き、ワークフロースーパーバイザーがハイライト表示された「一般」タブ。](assets/wf-properties_select-supervisors.png)
+  ![ スーパーバイザーのドロップダウンリストが開き、ワークフロースーパーバイザーがハイライト表示された「一般」タブ。](assets/wf-properties_select-supervisors.png)
 
   ログオン後に受信者が問題の解決にあたれるよう、「**[!UICONTROL ワークフロースーパーバイザーへの通知]**」デフォルトテンプレートには、Web 経由で Adobe Campaign クライアントコンソールにアクセスするためのリンクがあります。
 

@@ -36,14 +36,20 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 91%
+source-wordcount: '295'
+ht-degree: 81%
 ---
 # コンテンツ管理について{#about-content-management}
 
-Adobe Campaign Content Manager モジュールは、定期的なニュースレターまたはweb サイトを作成するためにインストールできる特定の[組み込みパッケージ &#x200B;](../architecture/built-in-packages.md)です。 このモジュールを使用して、メッセージを作成、検証、パブリッシュできます。
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、メッセージの作成、検証、公開を行うために、コンテンツ管理モジュールが提供する、複数の形式での構造化メッセージの編集やドキュメントの生成などの機能とその制約について説明します。
+
+>[!ENDSHADEBOX]
+
+Adobe Campaign Content Manager モジュールは、定期的なニュースレターまたはweb サイトを作成するためにインストールできる特定の[組み込みパッケージ ](../architecture/built-in-packages.md)です。 このモジュールを使用して、メッセージを作成、検証、パブリッシュできます。
 
 >[!NOTE]
 >

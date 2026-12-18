@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 97%
+source-wordcount: '518'
+ht-degree: 90%
 ---
 # レポートのプロパティ{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、一般的なプロパティの編集、アクセスの制御、レポートの翻訳、HTML レンダリングとエラーページのパーソナライズを行い、ニーズに合わせてレポートを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 必要に応じて、レポートを完全にパーソナライズしたり、設定したりできます。 それには、レポートのプロパティを編集します。 レポートのプロパティには、アクティビティ順序チャートの上にある「**[!UICONTROL プロパティ]**」ボタンをクリックしてアクセスします。
 
@@ -69,7 +73,7 @@ ht-degree: 97%
 
 * **[!UICONTROL 匿名アクセス]**：このオプションでは、レポートへの無制限アクセスが可能になります。 ただし、操作はできません。
 
-  「Web アプリ」テクニカルオペレーターの権限は、レポート要素を表示するために使用されます。 詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}を参照してください。
+  「Web アプリ」テクニカルオペレーターの権限は、レポート要素を表示するために使用されます。 詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}を参照してください。
 
 * **[!UICONTROL アクセス制御]**：このオプションでは、Adobe Campaign オペレーターがログオン後にレポートにアクセスできるようになります。
 * **[!UICONTROL 特定のアカウントを使用]**：このオプションでは、「**[!UICONTROL オペレーター]**」フィールドで選択したオペレーターの権限でレポートを実行できるようになります。

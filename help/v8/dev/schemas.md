@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1383'
-ht-degree: 86%
+source-wordcount: '1417'
+ht-degree: 84%
 ---
 # スキーマの操作{#gs-ac-schemas}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、スキーマの識別方法、列挙、キー、属性、リンクの定義方法、データベース構造の更新方法を説明します。これにより、データ オブジェクトが基礎となるデータベース テーブルにどのように関連付けられるかを定義できます。
+
+>[!ENDSHADEBOX]
 
 アプリケーションに格納されるデータの物理的および論理的構造は、XML で記述されます。 **スキーマ**&#x200B;と呼ばれる Adobe Campaign 特有の文法に従います。
 
@@ -97,7 +104,7 @@ Campaignの組み込みテーブルとそのインタラクションについて
 >
 >エンティティのルート要素はスキーマと同じ名前を持ちます。
 
-![&#x200B; スキーマは、受信者データのXML構造を定義します。エンティティは、その後に続く特定のレコードです。](assets/schema_and_entity.png)
+![ スキーマは、受信者データのXML構造を定義します。エンティティは、その後に続く特定のレコードです。](assets/schema_and_entity.png)
 
 **`<element>`** タグはエンティティ要素の名前を定義します。 スキーマの **`<attribute>`** タグは、リンク先の **`<element>`** タグの属性の名前を定義します。
 
@@ -137,7 +144,7 @@ Adobe Campaign に存在しないまったく新しいタイプのデータ（�
 
 詳しくは、[新しいスキーマの作成](create-schema.md)を参照してください。
 
-![&#x200B; データスキーマ作成ウィザード、スキーマタイプの手順、新しいテーブルとスキーマオプションの拡張が強調表示されている。](assets/schemaextension_1.png)
+![ データスキーマ作成ウィザード、スキーマタイプの手順、新しいテーブルとスキーマオプションの拡張が強調表示されている。](assets/schemaextension_1.png)
 
 
 作業するスキーマを作成または拡張したら、その XML コンテンツ要素を以下に示すのと同じ順序で定義することをお勧めします。
@@ -221,7 +228,7 @@ For more on indexes, refer to the [Indexed fields](database-mapping.md#indexed-f
 >
 >スキーマを新しく作成するときや、スキーマを拡張するときは、スキーマ全体で同じプライマリキーのシーケンス値（@pkSequence）を保持する必要があります。
 
-キーの詳細については、[Campaign データベース マッピング &#x200B;](database-mapping.md)を参照してください。
+キーの詳細については、[Campaign データベース マッピング ](database-mapping.md)を参照してください。
 
 ## 属性（フィールド） {#attributes--fields-}
 
@@ -231,7 +238,7 @@ For more on indexes, refer to the [Indexed fields](database-mapping.md#indexed-f
 
 すべての属性のリストについては、 [Campaign Classic v7 ドキュメント](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/elements-attributes/attribute.html?lang=ja#content-model){target="_blank"}の `<attribute>` 要素の節を参照してください。 よく使用される属性には、**@advanced**、**@dataPolicy**、**@default**、**@desc**、**@enum**、**@expr**、**@label**、**@length**、**@name**、**@notNull**、**@required**、**@ref**、**@xml**、**@type** などがあります。
 
-各属性について詳しくは、[Campaign Classic v7 ドキュメント &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/elements-attributes/schema-introduction.html?lang=ja#configuring-campaign-classic){target="_blank"}の属性の説明を参照してください。
+各属性について詳しくは、[Campaign Classic v7 ドキュメント ](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/elements-attributes/schema-introduction.html?lang=ja#configuring-campaign-classic){target="_blank"}の属性の説明を参照してください。
 
 ### 例 {#examples}
 
@@ -311,9 +318,9 @@ For more on indexes, refer to the [Indexed fields](database-mapping.md#indexed-f
 
 変更を完了して保存したらデータベースに適用する必要がありますが、この変更は SQL 構造に影響を与える可能性があります。 データベースに適用するには、データベース更新アシスタントを使用します。
 
-![&#x200B; ツール、スキーマの変更を適用するために「データベース構造を更新」が選択されたコンソールの詳細メニュー。](assets/schemaextension_3.png)
+![ ツール、スキーマの変更を適用するために「データベース構造を更新」が選択されたコンソールの詳細メニュー。](assets/schemaextension_3.png)
 
-詳しくは、[&#x200B; データベース構造の更新](update-database-structure.md)を参照してください。
+詳しくは、[ データベース構造の更新](update-database-structure.md)を参照してください。
 
 >[!NOTE]
 >

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 2%
+source-wordcount: '553'
+ht-degree: 1%
 ---
 # ターゲットマッピング{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** カスタムテーブルにリンクされたスキーマを作成し、ターゲットマッピング作成アシスタントを実行し、マッピングを配信のターゲットとして使用してカスタムテーブルを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ターゲットマッピングの作成は、次の2つの場合に必要です。
 
@@ -50,7 +56,7 @@ ht-degree: 2%
 
 1. 使用するカスタムテーブルのフィールドを統合する新しいデータスキーマを作成します。
 
-   詳しくは、[&#x200B; スキーマリファレンス （xtk:srcSchema） &#x200B;](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}を参照してください。
+   詳しくは、[ スキーマリファレンス （xtk:srcSchema） ](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}を参照してください。
 
    この例では、顧客スキーマ、ID、名、姓、メールアドレス、携帯電話番号のフィールドを含む非常にシンプルなテーブルを作成します。 目的は、このテーブルに保存されている個人に電子メールまたはSMS アラートを送信できるようにすることです。
 
@@ -71,7 +77,7 @@ ht-degree: 2%
    </srcSchema>
    ```
 
-1. =&quot;true&quot;属性を使用して、スキーマを外部ビューとして宣言します。 [&#x200B; ビュー属性](schema-characteristics.md#the-view-attribute)を参照してください。
+1. =&quot;true&quot;属性を使用して、スキーマを外部ビューとして宣言します。 [ ビュー属性](schema-characteristics.md#the-view-attribute)を参照してください。
 
    ```
     <srcSchema desc="External recipient table" namespace="cus" view="true"....>

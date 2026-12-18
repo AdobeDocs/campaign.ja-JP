@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
-ht-degree: 63%
+source-wordcount: '535'
+ht-degree: 57%
 ---
 # 特定の FFDA Campaign API{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** ワークフローまたはSOAP呼び出しでxtk.session.ingest APIとxtk.session.ingestExt APIを使用して、Enterprise （FFDA）デプロイメントでCampaign ローカルデータベースとCloud データベース間のデータを管理できるように、データを挿入、更新、または削除する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 [エンタープライズ（FFDA）デプロイメント](enterprise-deployment.md)のコンテキストでは、Campaign v8 には、Campaign のローカルデータベースと Cloud データベースの間のデータを管理するための 2 つの特定の API が付属しています。 それらを使用するための前提条件は、スキーマ上でステージングメカニズムを有効にすることです。 [詳細情報](staging.md)
 
@@ -102,7 +108,7 @@ logInfo(strUuid);
 
 その結果、ステージングテーブルが期待どおりに供給されます。
 
-![&#x200B; ステージング スキーマのサンプル テーブル （ステージング） コンテンツに、テスト列1とテスト列2の値を含む4つのレコードが一覧表示されています](assets/no-reconciliation.png)
+![ ステージング スキーマのサンプル テーブル （ステージング） コンテンツに、テスト列1とテスト列2の値を含む4つのレコードが一覧表示されています](assets/no-reconciliation.png)
 
 ### 紐付けして挿入
 
@@ -122,7 +128,7 @@ logInfo(strUuid);
 
 ワークフローが実行されると、ステージングテーブルが期待どおりにフィードされます。
 
-![&#x200B; ステージング スキーマのサンプル テーブル （ステージング） コンテンツに、ABC12345およびABDCD321](assets/with-reconciliation.png)を含む6つのレコードが一覧表示されるようになりました
+![ ステージング スキーマのサンプル テーブル （ステージング） コンテンツに、ABC12345およびABDCD321](assets/with-reconciliation.png)を含む6つのレコードが一覧表示されるようになりました
 
 
 **SOAP 呼び出しから**
@@ -183,7 +189,7 @@ xtk.session.IngestExt(xmlStagingRecipient);
 
 ワークフローが実行されると、ステージングテーブルが期待どおりに更新されます。
 
-![&#x200B; レコード ABC12345にtestValue A （更新）とtestValue B （更新）が表示されるステージング テーブル コンテンツ &#x200B;](assets/updated-data.png)
+![ レコード ABC12345にtestValue A （更新）とtestValue B （更新）が表示されるステージング テーブル コンテンツ ](assets/updated-data.png)
 
 **SOAP 呼び出しから**
 

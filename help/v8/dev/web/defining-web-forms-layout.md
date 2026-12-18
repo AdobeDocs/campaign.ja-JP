@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 72%
+source-wordcount: '742'
+ht-degree: 68%
 ---
 # web フォームレイアウトの定義{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、コンテナを作成し、列とセルにフィールドを配置し、ラベルの位置を定義して、ページのフィールドを組み合わせてレイアウトを設定できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## コンテナの作成 {#creating-containers}
 
@@ -36,19 +40,19 @@ ht-degree: 72%
 
 フォームの各ページで、ツールバーの&#x200B;**[!UICONTROL コンテナ]**&#x200B;ボタンを使用してコンテナを作成します。
 
-![&#x200B; コンテナーツールバーボタンを開いたWeb フォームページエディター。標準コンテナーオプションを提供](assets/s_ncs_admin_survey_containers_add.png)
+![ コンテナーツールバーボタンを開いたWeb フォームページエディター。標準コンテナーオプションを提供](assets/s_ncs_admin_survey_containers_add.png)
 
 コンテナを使用して、最終レンダリングにラベルを追加せずに、ページの要素をグループ化します。 要素は、コンテナサブツリーにグループ化されます。 標準コンテナを使用すると、レイアウトを管理できます。
 
 次に例を示します。
 
-![2つのコンテナ、一般情報と契約書、およびそれらのフォームフィールドのツリーを含むページプロパティ &#x200B;](assets/s_ncs_admin_survey_containers_std_arbo.png)
+![2つのコンテナ、一般情報と契約書、およびそれらのフォームフィールドのツリーを含むページプロパティ ](assets/s_ncs_admin_survey_containers_std_arbo.png)
 
 ラベルの位置は、階層のコンテナの下に配置された要素に適用されます。 必要に応じて、各要素についてオーバーロードできます。 列を追加または削除して、レイアウトを変更します。 [ページへのフィールドの配置](#positioning-the-fields-on-the-page)を参照してください。
 
 上記の例では、レンダリングは次のようになります。
 
-![2つのコンテナを含むレンダリングされたフォームページ：個人情報フィールドと契約チェックボックスリスト、および検証ボタン &#x200B;](assets/s_ncs_admin_survey_containers_std_ex.png)
+![2つのコンテナを含むレンダリングされたフォームページ：個人情報フィールドと契約チェックボックスリスト、および検証ボタン ](assets/s_ncs_admin_survey_containers_std_ex.png)
 
 ## ページへのフィールドの配置 {#positioning-the-fields-on-the-page}
 
@@ -62,11 +66,11 @@ Web フォームのレイアウトは、各コンテナでページごとに定�
 
 次の例では、デフォルトの設定が維持されています。 ページは、4 つのコンテナを含む単一の列を占有します。
 
-![4つのコンテナと列数が1つのハイライト表示されたページのプロパティ &#x200B;](assets/s_ncs_admin_survey_container_ex0.png)
+![4つのコンテナと列数が1つのハイライト表示されたページのプロパティ ](assets/s_ncs_admin_survey_container_ex0.png)
 
 各コンテナは 1 列を占有し、各要素は 1 つのセルを占有します。
 
-![表示設定でセル数が1に設定された情報要素のプロパティ &#x200B;](assets/s_ncs_admin_survey_container_ex0a.png)
+![表示設定でセル数が1に設定された情報要素のプロパティ ](assets/s_ncs_admin_survey_container_ex0a.png)
 
 レンダリングは次のようになります。
 
@@ -74,7 +78,7 @@ Web フォームのレイアウトは、各コンテナでページごとに定�
 
 表示パラメーターを適応させて、次のようなレンダリングを取得できます。
 
-![&#x200B; コンテナ 1と3が左側の列に配置され、コンテナ 2と4が右側に配置される2列のページレンダリング &#x200B;](assets/s_ncs_admin_survey_container_ex1_rend.png)
+![ コンテナ 1と3が左側の列に配置され、コンテナ 2と4が右側に配置される2列のページレンダリング ](assets/s_ncs_admin_survey_container_ex1_rend.png)
 
 このレンダリングの例では、各入力フィールド、タイトルおよび画像は、コンテナの列の 1 つのセルを占有します。
 

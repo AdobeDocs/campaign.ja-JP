@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 95%
+source-wordcount: '668'
+ht-degree: 89%
 ---
 # バイラルおよびソーシャルマーケティング{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ソーシャル ネットワーク共有リンクを追加する方法、メッセージを友人に転送する方法、ソーシャル ネットワーク共有を追跡して、配信受信者またはweb サイト訪問者がネットワークと情報を共有できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、バイラルマーケティングを促進するツールを設定できます。
 

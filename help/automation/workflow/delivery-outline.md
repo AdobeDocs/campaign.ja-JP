@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 93%
+source-wordcount: '304'
+ht-degree: 81%
 ---
 # 配信の概要{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;配信の概要と予定連絡日を選択し、タイポロジルールを追加し、オファーエンジンを呼び出して、現在のキャンペーンから配信の概要で参照されているオファーを表示する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **配信の概要**&#x200B;では、キャンペーンワークフローに概要を使用できます。 概要は、あらかじめキャンペーン内に作成しておく必要があります。
 
@@ -55,4 +61,4 @@ ht-degree: 93%
 
    プレビューでは、配信で指定されたオファーの数が考慮されます。 ワークフローを実行する際に考慮されるのは、配信の概要で指定されたオファーの数です。
 
-   ![&#x200B; オファーを選択した配信アウトラインアクティビティ、提案の数、オファースペース、フィルタールールテーブル &#x200B;](assets/int_compo_offre_wf1.png)
+   ![ オファーを選択した配信アウトラインアクティビティ、提案の数、オファースペース、フィルタールールテーブル ](assets/int_compo_offre_wf1.png)

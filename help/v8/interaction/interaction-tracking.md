@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 83947f69-9f8e-4829-9a64-fd734d0cde37
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LnD-S-HBatlyWX-Tbjf6QVdWetgY--eqUxshYlMNq-8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '239'
-ht-degree: 60%
+source-wordcount: '274'
+ht-degree: 52%
 ---
 # リアルタイムのインタラクション履歴およびレポート
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファー、受信者プロファイルまたはオファースペースの提案履歴を表示する方法と、オファー分析レポートを参照して、承認済みまたは却下された提案の概要を確認する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -44,15 +51,15 @@ ht-degree: 60%
 
 * オファーのレベルで、「**[!UICONTROL 編集]**」タブの「**[!UICONTROL 提案]**」をクリックします。
 
-  ![&#x200B; イベントの日付、スペース、ステータスを含むオファーに対して作成されたオファーのリスト提案の「提案」タブ &#x200B;](assets/offer_followup_006.png)
+  ![ イベントの日付、スペース、ステータスを含むオファーに対して作成されたオファーのリスト提案の「提案」タブ ](assets/offer_followup_006.png)
 
 * 受信者のプロファイルから、「**[!UICONTROL 提案]**」タブをクリックします。
 
-  イベントの日付、ステータス、オファースペース、配信を含む受信者プロファイルリストの「![提案」タブ &#x200B;](assets/offer_followup_002.png)
+  イベントの日付、ステータス、オファースペース、配信を含む受信者プロファイルリストの「![提案」タブ ](assets/offer_followup_002.png)
 
 * オファースペースのレベルで、「**[!UICONTROL 提案]**」タブをクリックします。
 
-  ランキング、重み付け、ステータスで作成された提案を一覧表示するオファースペースの「![提案」タブ &#x200B;](assets/offer_space_prop_001_b.png)
+  ランキング、重み付け、ステータスで作成された提案を一覧表示するオファースペースの「![提案」タブ ](assets/offer_space_prop_001_b.png)
 
 ## オファー分析レポート{#offer-analysis-report}
 
@@ -62,14 +69,14 @@ ht-degree: 60%
 
 * 日付別：
 
-  ![&#x200B; オファー分析レポート、日別統計、提案のカウント、承認済みおよび拒否された率、およびグラフ &#x200B;](assets/offer_report_perdate.png)
+  ![ オファー分析レポート、日別統計、提案のカウント、承認済みおよび拒否された率、およびグラフ ](assets/offer_report_perdate.png)
 
 * スペース別：
 
-  ![&#x200B; オファー分析レポート、スペースごとの統計、チャネル別の承認済み率と拒否された率、および棒グラフ &#x200B;](assets/offer_report_perspaces.png)
+  ![ オファー分析レポート、スペースごとの統計、チャネル別の承認済み率と拒否された率、および棒グラフ ](assets/offer_report_perspaces.png)
 
 * 配信別：
 
-  ![&#x200B; オファー分析レポート、配信ごとの統計、提案、受け入れ済み数および拒否された数（配信別） &#x200B;](assets/offer_report_perdeliveries.png)
+  ![ オファー分析レポート、配信ごとの統計、提案、受け入れ済み数および拒否された数（配信別） ](assets/offer_report_perdeliveries.png)
 
 レポートの上部で使用できる様々な条件に基づいて、データをフィルタリングできます。 目的の基準を選択して、「**[!UICONTROL 更新]**」リンクをクリックすると、レポートに適用されます。

@@ -19,20 +19,26 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 85%
+source-wordcount: '388'
+ht-degree: 76%
 ---
 # 和集合{#union}
 
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;複数のクエリの結果を和集合アクティビティと組み合わせる方法、キーのみの紐付け方法を選択し、最終的な母集団のサイズを制限して、結果を単一のターゲットにグループ化する方法を説明します。
+
+>[!ENDSHADEBOX]
+
 **[!UICONTROL 和集合]**&#x200B;は、複数のインバウンドアクティビティの結果を 1 つのターゲットにグループ化します。 ターゲットは、受信したすべての結果から作成されます。そのため、すべての先行アクティビティは、和集合が実行される前に完了している必要があります。
 
-![紐付けオプションを使用した和集合アクティビティ。生成された母集団のサイズを制限チェックボックスと結果ラベル &#x200B;](assets/s_user_segmentation_union.png)
+![紐付けオプションを使用した和集合アクティビティ。生成された母集団のサイズを制限チェックボックスと結果ラベル ](assets/s_user_segmentation_union.png)
 
 >[!NOTE]
 >
->**[!UICONTROL Union]** アクティビティの設定と使用について詳しくは、[複数のターゲットを組み合わせる（Union） &#x200B;](targeting-workflows.md#combine-several-targets--union-)を参照してください。
+>**[!UICONTROL Union]** アクティビティの設定と使用について詳しくは、[複数のターゲットを組み合わせる（Union） ](targeting-workflows.md#combine-several-targets--union-)を参照してください。
 
 ## 和集合の例 {#union-example}
 

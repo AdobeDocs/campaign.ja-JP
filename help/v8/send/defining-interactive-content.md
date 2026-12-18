@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
-ht-degree: 85%
+source-wordcount: '1600'
+ht-degree: 83%
 ---
 # インタラクティブコンテンツの定義{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、豊富で実用的なコンテンツを使用してメール体験を向上できるように、メール コンテンツ用AMPを構築し、配信要件を満たし、AMP メールをターゲットにして送信する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、インタラクティブな[AMP for Email](https://amp.dev/ja/about/email/)形式を使用できます。これにより、特定の条件の下で動的なメールを送信できます。
 
@@ -39,7 +45,7 @@ AMP for Email を使用して、次のことができます。
 * 適切に設定された特定のアドレスに対する AMP メールの配信をテストする
 * 対応するプロバイダーに登録した後、AMP メールを Gmail または Mail.ru アドレスに配信します。
 
-AMP メールのテストと送信について詳しくは、[AMP メールのターゲット &#x200B;](#targeting-amp-email)を参照してください。
+AMP メールのテストと送信について詳しくは、[AMP メールのターゲット ](#targeting-amp-email)を参照してください。
 
 この機能は、Adobe Campaign の専用パッケージで使用できます。 権限とデプロイメントモデルに応じて、このパッケージをインストールするか、Adobeに連絡してインストールできます。
 
@@ -56,7 +62,7 @@ AMP for Email は、既存のメールと互換性があります。 メッセ�
 
 AMP 用メールフォーマット、仕様および要件について詳しくは、[AMP 開発者向けドキュメント](https://amp.dev/ja/documentation/guides-and-tutorials/learn/email-spec/amp-email-format/?format=email)を参照してください。
 
-![電子メール用AMP ビデオの再生アイコン &#x200B;](assets/do-not-localize/how-to-video.png) [&#x200B; ビデオでこの機能を見つける](#amp-email-video)
+![電子メール用AMP ビデオの再生アイコン ](assets/do-not-localize/how-to-video.png) [ ビデオでこの機能を見つける](#amp-email-video)
 
 ## Adobe Campaign で AMP for Email を使用するための主要な手順 {#key-steps-to-use-amp}
 
@@ -67,7 +73,7 @@ Adobe Campaign で AMPメールを正常にテストして送信するには、�
 
    >[!NOTE]
    >
-   >現在、AMP メールを配信できるのは、[特定のメールアドレス &#x200B;](#testing-amp-delivery-for-selected-addresses) （テスト目的）またはサポートされているメールクライアントとの[登録](#delivering-amp-emails-by-registering)以降のみです。
+   >現在、AMP メールを配信できるのは、[特定のメールアドレス ](#testing-amp-delivery-for-selected-addresses) （テスト目的）またはサポートされているメールクライアントとの[登録](#delivering-amp-emails-by-registering)以降のみです。
 
 1. 通常どおりにメールを送信します。 [AMPメールの送信](#sending-amp-email)を参照してください。
 
@@ -99,7 +105,7 @@ AMP フォーマットを使用してメールを作成するには、以下の�
 
 1. 必要に応じて AMP コンテンツをパーソナライズします。通常、Adobe Campaign で HTML フォーマットに対しておこなう場合と同様に、パーソナライゼーションフィールドとパーソナライゼーションブロックを使用します。
 
-   ![&#x200B; コードで受信者の名のパーソナライゼーションフィールドが強調表示されたAMP コンテンツエディター](assets/amp_tab_perso.png)
+   ![ コードで受信者の名のパーソナライゼーションフィールドが強調表示されたAMP コンテンツエディター](assets/amp_tab_perso.png)
 
 1. 編集が完了したら、AMP コンテンツ全体を選択して、[AMP Web ベースのバリデーター](https://validator.ampproject.org)または類似の Web サイトにコピー＆ペーストします。
 
@@ -216,4 +222,4 @@ AMP コンテンツとフォールバックの準備が整い、互換性のあ�
 
 ビデオでは、Adobe Campaign で AMP をアクティブ化する方法を説明し、使用法を紹介しています。
 
->[!VIDEO](https://video.tv.adobe.com/v/35081?captions=jpn&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on)

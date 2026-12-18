@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
-ht-degree: 98%
+source-wordcount: '1824'
+ht-degree: 96%
 ---
 # ワークフローでの JavaScript コードの例{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データベースへの書き込み、データベースのクエリ、JavaScript コードとE4X拡張機能を使用したワークフローのトリガー方法を説明します。これにより、同じスクリプトでJavaScript呼び出しとXML プリミティブを組み合わせることができます。
+
+>[!ENDSHADEBOX]
 
 これらの例は、ワークフローで JavaScript コードを使用する方法を示しています。
 
@@ -71,7 +77,7 @@ ht-degree: 98%
    1. `xtk:session` スキーマの `Write` メソッドを呼び出します。
 
       >[!IMPORTANT]
-      > Adobe Campaign v8 を使用する場合は、Snowflake テーブルの `Write` メソッドの&#x200B;**取り込み**&#x200B;および&#x200B;**データの更新／削除** API でステージングメカニズムを使用することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
+      > Adobe Campaign v8 を使用する場合は、Snowflake テーブルの `Write` メソッドの&#x200B;**取り込み**&#x200B;および&#x200B;**データの更新／削除** API でステージングメカニズムを使用することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
 
    1. XML コードを書き込みリクエストの引数として渡します。
 
@@ -581,7 +587,7 @@ for each (var w in res.recipient)
 * `delete` 操作
 
 >[!IMPORTANT]
-> Adobe Campaign v8 を使用する場合は、Snowflake テーブルの `Write` メソッドの&#x200B;**取り込み**&#x200B;および&#x200B;**データの更新／削除** API でステージングメカニズムを使用することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/ja/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
+> Adobe Campaign v8 を使用する場合は、Snowflake テーブルの `Write` メソッドの&#x200B;**取り込み**&#x200B;および&#x200B;**データの更新／削除** API でステージングメカニズムを使用することをお勧めします。 [詳細情報](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/architecture/ffda/new-apis){target="_blank"}。
 
 #### 例 1：レコードを挿入または更新する
 

@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 084607f6-47d8-40c0-89ba-bfbb88fc2e53
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lF4AHDlqHrKUs5Vp5ycT8aCX-EzMzJG5mdULfZIl0ZY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '904'
-ht-degree: 95%
+source-wordcount: '938'
+ht-degree: 92%
 ---
 # トランザクションメッセージの送信と監視 {#delivery-execution}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** トランザクションメッセージを送信および監視し、Message Center レポートと監視しきい値を使用して、実行インスタンスのアクティビティとスムーズな実行を制御できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## メッセージの送信{#send-transactional-msg}
 
@@ -71,7 +78,7 @@ Adobe Campaign では、実行インスタンスのアクティビティとス�
 
 これらの Message Center レポートは、**コントロールインスタンス**&#x200B;の「**[!UICONTROL レポート]**」タブからアクセスできます。
 
-![3つのメッセージセンターレポートがハイライト表示された「レポート」タブのグローバルレポートページ &#x200B;](assets/mc-reports.png)
+![3つのメッセージセンターレポートがハイライト表示された「レポート」タブのグローバルレポートページ ](assets/mc-reports.png)
 
 ### Message Center のイベント履歴 {#history-events}
 
@@ -86,7 +93,7 @@ Adobe Campaign では、実行インスタンスのアクティビティとス�
 
 **[!UICONTROL Message Center の処理時間]**&#x200B;レポートには、リアルタイムキューに関する主な指標が表示されます。 このレポートには、コントロールインスタンスの「**[!UICONTROL 監視]**」タブからもアクセスできます。
 
-チャネル、インスタンス、期間のフィルター、インジケーター、グラフを含む![Message Center処理時間レポート &#x200B;](assets/mc-processing-time-report.png)
+チャネル、インスタンス、期間のフィルター、インジケーター、グラフを含む![Message Center処理時間レポート ](assets/mc-processing-time-report.png)
 
 グローバルな統計を表示するか、特定の実行インスタンスに関連する統計を表示するかを選択できます。 チャネル別や、特定の期間でデータをフィルタリングすることもできます。
 
@@ -135,4 +142,4 @@ Adobe Campaign では、実行インスタンスのアクティビティとス�
 1. **実行インスタンス**&#x200B;でデプロイメントウィザードを開き、**[!UICONTROL Message Center]** ページを参照します。
 1. 矢印でしきい値を変更します。
 
-   実行インスタンス設定と警告およびアラートのしきい値を含む![Message Center設定ウィザード &#x200B;](assets/mc-thresholds.png)
+   実行インスタンス設定と警告およびアラートのしきい値を含む![Message Center設定ウィザード ](assets/mc-thresholds.png)

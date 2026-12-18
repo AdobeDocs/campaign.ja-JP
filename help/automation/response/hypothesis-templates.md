@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1957'
-ht-degree: 78%
+source-wordcount: '1993'
+ht-degree: 76%
 ---
 # 仮説テンプレート{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、仮説テンプレートを作成し、その実行設定、トランザクション、およびスコープを設定して、配信またはオファーの場合を問わず、反応を測定するためのコンテキストを定義する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 仮説モデルの作成 {#creating-a-hypothesis-model}
 
@@ -46,7 +50,7 @@ ht-degree: 78%
 
 1. Adobe Campaign エクスプローラーで、**[!UICONTROL リソース／テンプレート／仮説テンプレート]**&#x200B;をクリックします。
 
-   ![&#x200B; リソース/テンプレート/仮説テンプレートを選択したエクスプローラーで、「一般」タブで仮説テンプレートを開きます。](assets/response_hypothesis_model_creation_001.png)
+   ![ リソース/テンプレート/仮説テンプレートを選択したエクスプローラーで、「一般」タブで仮説テンプレートを開きます。](assets/response_hypothesis_model_creation_001.png)
 
 1. **[!UICONTROL 新規]**&#x200B;をクリックするか、テンプレートのリストを右クリックし、ドロップダウンリストで「**[!UICONTROL 新規]**」を選択します。
 1. 仮説ラベルを入力します。
@@ -88,7 +92,7 @@ ht-degree: 78%
 
 * **[!UICONTROL チャネル]**：ドロップダウンリストで特定のチャネルを選択するか、「**[!UICONTROL すべてのチャネル]**」を選択して仮説テンプレートを Adobe Campaign コンソールのすべてのチャネルで使用できるようにします。 テンプレートを特定のチャネル用に設定すると、仮説の作成時に配信がチャネルごとに自動的にフィルターされます。 [詳細情報](creating-hypotheses.md)
 
-  ![&#x200B; チャンネルドロップダウンが開き、「すべてのチャンネル」がハイライト表示された仮説テンプレートの「一般」タブ。](assets/response_properties_001.png)
+  ![ チャンネルドロップダウンが開き、「すべてのチャンネル」がハイライト表示された仮説テンプレートの「一般」タブ。](assets/response_properties_001.png)
 
 * **[!UICONTROL 実行フォルダー]**：仮説の実行フォルダーを指定します。
 * **[!UICONTROL キャンペーンの ROI の計算で考慮]**：関連するキャンペーンの ROI 計算で仮説の結果を考慮します。
@@ -99,7 +103,7 @@ ht-degree: 78%
 
 * **[!UICONTROL 低アクティビティ時の実行をスケジュール]**：仮説の開始をスケジュールして、Adobe Campaign のパフォーマンスを最適化できます。 このオプションをオンにすると、キャンペーンの処理ワークフローにより、仮説の計算がダウンタイム中に実行されます。
 
-  ![&#x200B; アクティビティが少ない時間の実行をスケジュールする仮説テンプレートの実行設定をチェックしました。](assets/response_exec_settings_002.png)
+  ![ アクティビティが少ない時間の実行をスケジュールする仮説テンプレートの実行設定をチェックしました。](assets/response_exec_settings_002.png)
 
 * **[!UICONTROL 優先順位]**：同時に実行される仮説の計算がある場合に計算間隔を開けるために、仮説にレベルを適用します。
 
@@ -113,11 +117,11 @@ ht-degree: 78%
 
   1. 「**[!UICONTROL 実行頻度...]**」リンクをクリックし、「**[!UICONTROL 変更...]**」ボタンをクリックします。
 
-     ![&#x200B; タスクのスケジュールを示す仮説ダイアログが定義されておらず、「変更」ボタンで頻度が定義されています。](assets/response_frequency_execution_001.png)
+     ![ タスクのスケジュールを示す仮説ダイアログが定義されておらず、「変更」ボタンで頻度が定義されています。](assets/response_frequency_execution_001.png)
 
   1. 頻度、関連するイベントおよび有効期間を設定します。
 
-     ![&#x200B; スケジュール編集ウィザード：週単位、水曜日と金曜日を選択し、有効期間から有効です。](assets/response_frequency_execution_002.png)
+     ![ スケジュール編集ウィザード：週単位、水曜日と金曜日を選択し、有効期間から有効です。](assets/response_frequency_execution_002.png)
 
   1. 「**[!UICONTROL 完了]**」をクリックしてスケジュールを保存します。
 
@@ -134,7 +138,7 @@ ht-degree: 78%
 
 ### トランザクション {#transactions}
 
-このタブには、トランザクションの観点から受信者の反応の履歴を保存できる様々なフィールドとテーブルが含まれています。 応答管理専用のテーブルについて詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}を参照してください。
+このタブには、トランザクションの観点から受信者の反応の履歴を保存できる様々なフィールドとテーブルが含まれています。 応答管理専用のテーブルについて詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/about-schema-reference){target="_blank"}を参照してください。
 
 * **[!UICONTROL スキーマ（反応ログストレージ）]**：受信者の反応テーブルを選択します。 Adobe Campaign の組み込みテーブルは、**NmsRemaMatchRcp** です。
 * **[!UICONTROL トランザクションスキーマ]**：仮説で使用するテーブル（トランザクションまたは購入テーブル）を選択します。
@@ -158,7 +162,7 @@ ht-degree: 78%
 * **[!UICONTROL 追加の測定とデータ]**：追加のレポート測定または複数のテーブル内のフィールドの軸を指定できます。
 * **[!UICONTROL オファーの提案ステータスを更新]**：仮説でオファーの受信者が特定される場合に、オファーの提案のステータスを変更できます。
 
-  ![&#x200B; トランザクション タブ提案セクション。オファーの提案の更新ステータスがチェックされ、「ステータス」ドロップダウンが開いています。](assets/response_offer_status_001.png)
+  ![ トランザクション タブ提案セクション。オファーの提案の更新ステータスがチェックされ、「ステータス」ドロップダウンが開いています。](assets/response_offer_status_001.png)
 
 ### 仮説境界 {#hypothesis-perimeter}
 
@@ -168,15 +172,15 @@ ht-degree: 78%
 
   1. 「**[!UICONTROL クエリを編集]**」リンクをクリックします。
 
-     ![&#x200B; リアクションにリンクされたトランザクションのフィルタリングの下にあるクエリを編集リンクを含む「範囲」タブ。](assets/response_scope_filtering_001.png)
+     ![ リアクションにリンクされたトランザクションのフィルタリングの下にあるクエリを編集リンクを含む「範囲」タブ。](assets/response_scope_filtering_001.png)
 
   1. フィルター条件を指定します。
 
-     ![&#x200B; クエリの編集ウィザード：条件を選択した後、式の編集ボタンとフィールド選択ツリーをフィルタリングします。](assets/response_scope_filtering_002.png)
+     ![ クエリの編集ウィザード：条件を選択した後、式の編集ボタンとフィールド選択ツリーをフィルタリングします。](assets/response_scope_filtering_002.png)
 
   1. 仮説で使用するトランザクションを選択します。
 
-     ![&#x200B; クエリフィルター条件を編集：購入行は次のように存在し、購入は値リストと同じです。](assets/response_scope_filtering_003.png)
+     ![ クエリフィルター条件を編集：購入行は次のように存在し、購入は値リストと同じです。](assets/response_scope_filtering_003.png)
 
 * **受信者をフィルターする場合**：「**[!UICONTROL スコープ]**」タブで、仮説のスコープをメッセージにリンクされた情報のみに制限できます（配信、受信者、メールアドレス、サービスなど）。
 
@@ -225,11 +229,11 @@ ht-degree: 78%
 
 1. 「**[!UICONTROL トランザクション]**」タブで、受信者の反応テーブルを選択します。
 
-   ![&#x200B; スキーマを選択ダイアログと受信者の反応スキーマが選択されたトランザクション タブ。](assets/response_hypothesis_model_example_006.png)
+   ![ スキーマを選択ダイアログと受信者の反応スキーマが選択されたトランザクション タブ。](assets/response_hypothesis_model_example_006.png)
 
 1. 「**[!UICONTROL トランザクションスキーマ]**」フィールドで、購入テーブルを選択します。
 
-   購買と購入でフィルターされた「文書を選択」ダイアログが選択された![&#x200B; トランザクション タブ。](assets/response_hypothesis_model_example_007.png)
+   購買と購入でフィルターされた「文書を選択」ダイアログが選択された![ トランザクション タブ。](assets/response_hypothesis_model_example_007.png)
 
 1. 「**[!UICONTROL 条件スキーマ]**」フィールドで購入ラインを選択します。
 

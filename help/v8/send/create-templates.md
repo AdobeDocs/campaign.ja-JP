@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1190'
-ht-degree: 88%
+source-wordcount: '1225'
+ht-degree: 85%
 ---
 # 配信テンプレートの操作 {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;組み込みテンプレートの複製、配信の変換、テンプレートの作成、テンプレートを使用して、設定を再利用して実装を容易にし、標準化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 配信テンプレートの基本を学ぶ
 
@@ -59,7 +66,7 @@ ht-degree: 88%
 * コンテンツ、会社のロゴまたは署名
 * リソースの有効性、再試行パラメーター、強制隔離設定など、その他の配信プロパティ。
 
-![&#x200B; ビデオリンクの再生アイコン &#x200B;](assets/do-not-localize/how-to-video.png) [&#x200B; ビデオでこの機能を見つける](#delivery-template-video)
+![ ビデオリンクの再生アイコン ](assets/do-not-localize/how-to-video.png) [ ビデオでこの機能を見つける](#delivery-template-video)
 
 配信テンプレートは、エクスプローラーの&#x200B;**[!UICONTROL リソース／テンプレート／配信テンプレート]**&#x200B;フォルダーに保存されます。 Adobe Campaign では、次の 2 つのタイプのテンプレートを使用できます。
 
@@ -69,7 +76,7 @@ ht-degree: 88%
 
 >[!NOTE]
 >
->使用できるテンプレートの種類は、ユーザー自身が持つアクセス権、ユーザーのインスタンス設定およびコンテキストによって異なります。 例えば、情報サービスを作成する際に、確認メッセージ用の配信テンプレートをリンクするとします。その場合にアクセスできるテンプレートは、ターゲットマッピングが購読マッピングであるテンプレートのみです。 このコンテキストでは、他のテンプレートは表示されません。 詳しくは、[&#x200B; ターゲットマッピングの操作](../audiences/target-mappings.md)および[&#x200B; サブスクリプションとサブスクリプション解除の管理](../start/subscriptions.md)を参照してください。
+>使用できるテンプレートの種類は、ユーザー自身が持つアクセス権、ユーザーのインスタンス設定およびコンテキストによって異なります。 例えば、情報サービスを作成する際に、確認メッセージ用の配信テンプレートをリンクするとします。その場合にアクセスできるテンプレートは、ターゲットマッピングが購読マッピングであるテンプレートのみです。 このコンテキストでは、他のテンプレートは表示されません。 詳しくは、[ ターゲットマッピングの操作](../audiences/target-mappings.md)および[ サブスクリプションとサブスクリプション解除の管理](../start/subscriptions.md)を参照してください。
 
 
 ## テンプレートの作成 {#create-a-delivery-template}
@@ -88,11 +95,11 @@ Campaign には、各チャネル用の一連のビルトインのテンプレ�
 1. ビルトインの配信テンプレートを選択します。 ビルトインのテンプレートはリスト内で太字で表示されています。
 1. 右クリックして、「**[!UICONTROL 複製]**」を選択します。
 
-   右クリックメニューを開き、組み込みテンプレートで「複製」を選択した![配信テンプレートリスト &#x200B;](assets/duplicate-built-in-template.png)
+   右クリックメニューを開き、組み込みテンプレートで「複製」を選択した![配信テンプレートリスト ](assets/duplicate-built-in-template.png)
 
 1. テンプレート設定を定義し、新しいテンプレートを保存します。
 
-   ![&#x200B; ラベル、送信元アドレス、件名、HTML コンテンツを含む重複した電子メールテンプレートのプロパティ &#x200B;](assets/delivery-template-new.png)
+   ![ ラベル、送信元アドレス、件名、HTML コンテンツを含む重複した電子メールテンプレートのプロパティ ](assets/delivery-template-new.png)
 
 このテンプレートが配信テンプレートのリストに追加されます。 これで、新しい配信を作成する際にテンプレートを選択できます。
 
@@ -112,7 +119,7 @@ Campaign には、各チャネル用の一連のビルトインのテンプレ�
 
 1. 配信プロパティを編集し、（「**[!UICONTROL フォルダー]**」フィールドに）新しいテンプレートを保存する必要があるフォルダーと、（「**[!UICONTROL 実行フォルダー]**」フィールドに）このテンプレートに基づいて作成された配信を作成する必要があるフォルダーを選択します。
 
-   ![新しいテンプレートの実行フォルダー、フォルダー、ルーティング フィールドを含む配信プロパティ &#x200B;](assets/template-select-folders.png)
+   ![新しいテンプレートの実行フォルダー、フォルダー、ルーティング フィールドを含む配信プロパティ ](assets/template-select-folders.png)
 
 ### 新しいテンプレートの作成 {#create-a-new-template}
 
@@ -144,7 +151,7 @@ Campaign には、各チャネル用の一連のビルトインのテンプレ�
 
 テンプレートが表示されない場合は、フィールドの右にある&#x200B;**[!UICONTROL リンクを選択]**&#x200B;フォルダーをクリックし、Campaign フォルダーを参照します。
 
-配信テンプレートを表示する![&#x200B; フォルダー選択ダイアログ。配信テンプレートフィールドから開きます](assets/browse-templates.png)
+配信テンプレートを表示する![ フォルダー選択ダイアログ。配信テンプレートフィールドから開きます](assets/browse-templates.png)
 
 目的のディレクトリを「**[!UICONTROL フォルダー]**」フィールドから選択するか、**[!UICONTROL サブレベルを表示]**&#x200B;アイコンをクリックして現在のディレクトリのサブツリーに含まれるディレクトリのコンテンツを表示します。
 
@@ -172,18 +179,18 @@ Campaign には、各チャネル用の一連のビルトインのテンプレ�
 
 次のビデオでは、アドホック配信用のテンプレートを設定する方法について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3409248?captions=jpn&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/342082?quality=12)
 
 ### 配信テンプレートのプロパティの設定方法
 
 次のビデオでは、配信テンプレートのプロパティを設定する方法と各プロパティの詳細について説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3443402?captions=jpn&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12)
 
 ### アドホック配信テンプレートのデプロイ方法
 
 このビデオでは、アドホックメール配信テンプレートを導入する方法と、メール配信と配信ワークフローの違いについて説明します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444958?captions=jpn&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12)
 
 Campaign に関するその他のハウツービデオは[こちら](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=ja){target="_blank"}で参照できます。
