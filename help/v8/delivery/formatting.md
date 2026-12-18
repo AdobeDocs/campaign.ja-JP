@@ -596,7 +596,7 @@ HTML 出力ドキュメントに入力する画像は、絶対参照または相
 
 >[!NOTE]
 >
->**[!UICONTROL パブリックリソース]**&#x200B;とその設定および使用方法について詳しくは、[この節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}を参照してください。
+>**[!UICONTROL パブリックリソース]**&#x200B;とその設定および使用方法について詳しくは、[この節](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"}を参照してください。
 
 ## 日付の表示 {#date-display}
 
