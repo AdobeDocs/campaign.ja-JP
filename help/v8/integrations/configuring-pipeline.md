@@ -179,7 +179,7 @@ ht-degree: 92%
 
 ### パイプライン化されたプロセスの再起動 {#pipelined-process-restart}
 
-変更を有効にするには、パイプライン化されたプロセスを再起動する必要があります。 [Adobe カスタマーケア ](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html){target="_blank"}に連絡して再起動してください。
+変更を有効にするには、パイプライン化されたプロセスを再起動する必要があります。 [Adobe カスタマーケア &#x200B;](https://helpx.adobe.com/jp/enterprise/using/support-for-experience-cloud.html){target="_blank"}に連絡して再起動してください。
 
 ## 手順 4：検証 {#step-validation}
 

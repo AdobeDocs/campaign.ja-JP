@@ -38,7 +38,7 @@ ht-degree: 81%
 
 「**[!UICONTROL 繰り返し配信]**」アクティビティでは、キャンペーン固有の配信テンプレートの発生件数を設定できます。
 
-![ ビデオリンクの再生ボタンアイコン。](assets/do-not-localize/how-to-video.png) [ビデオでこの機能を確認する](#recurring-delivery-video)
+![&#x200B; ビデオリンクの再生ボタンアイコン。](assets/do-not-localize/how-to-video.png) [ビデオでこの機能を確認する](#recurring-delivery-video)
 
 このアクティビティは、キャンペーン内の「**[!UICONTROL ターゲティングとワークフロー]**」タブでのみ使用できます。
 

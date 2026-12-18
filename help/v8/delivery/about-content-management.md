@@ -49,7 +49,7 @@ ht-degree: 81%
 
 >[!ENDSHADEBOX]
 
-Adobe Campaign Content Manager モジュールは、定期的なニュースレターまたはweb サイトを作成するためにインストールできる特定の[組み込みパッケージ ](../architecture/built-in-packages.md)です。 このモジュールを使用して、メッセージを作成、検証、パブリッシュできます。
+Adobe Campaign Content Manager モジュールは、定期的なニュースレターまたはweb サイトを作成するためにインストールできる特定の[組み込みパッケージ &#x200B;](../architecture/built-in-packages.md)です。 このモジュールを使用して、メッセージを作成、検証、パブリッシュできます。
 
 >[!NOTE]
 >
