@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 82%
+source-wordcount: '781'
+ht-degree: 78%
 ---
 # Web アプリケーショントラッキングのオプトアウト{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オプトアウトバナーを設定し、APIを使用してオプトアウトクッキーを設定する方法を説明します。これにより、クッキーまたはweb ビーコンを介して行動トラッキングをオプトアウトするエンドユーザーのweb行動のトラッキングを停止できます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignを使用すると、Cookieまたはweb ビーコンを使用して行動トラッキングをオプトアウトするエンドユーザーのweb行動トラッキングを停止できます。 これには、エンドユーザーにその選択肢を提示するため、バナーを表示する機能が含まれています。このバナーは Web アプリケーションやランディングページに追加することができます。
 

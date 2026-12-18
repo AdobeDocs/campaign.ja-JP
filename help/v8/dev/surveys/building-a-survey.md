@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1034'
-ht-degree: 77%
+source-wordcount: '1071'
+ht-degree: 74%
 ---
 # 調査の設計{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：**&#x200B;調査を作成し、フィールドを追加し、複数の選択肢コントロールと質問コンテナを設定して、調査をユーザーが利用できるようにし、データベースで回答を収集およびアーカイブする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

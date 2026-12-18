@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 3ee068c0bb8fd8516218711ed2e0efa1cb12c643
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
-ht-degree: 98%
+source-wordcount: '1824'
+ht-degree: 96%
 ---
 # ワークフローでの JavaScript コードの例{#javascript-in-workflows}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データベースへの書き込み、データベースのクエリ、JavaScript コードとE4X拡張機能を使用したワークフローのトリガー方法を説明します。これにより、同じスクリプトでJavaScript呼び出しとXML プリミティブを組み合わせることができます。
+
+>[!ENDSHADEBOX]
 
 これらの例は、ワークフローで JavaScript コードを使用する方法を示しています。
 

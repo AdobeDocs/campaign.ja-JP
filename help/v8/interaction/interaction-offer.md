@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 72%
+source-wordcount: '1183'
+ht-degree: 70%
 ---
 # オファーの作成
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファーの作成方法、実施期間とフィルターの設定方法、重みを割り当てて、エンジンが複数のオファーを決定し、そのコンテンツを定義し、プレビューできるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーを作成するには、以下の手順に従います。
 
@@ -70,7 +77,7 @@ ht-degree: 72%
 
 フィルターを適用するには、「**[!UICONTROL クエリを編集]**」リンクをクリックし、適用するフィルターを選択します。
 
-![適格性タブのクエリを編集リンクから開いたターゲティングフィルター条件を選択ウィザード。](assets/offer_eligibility_create_003.png)
+![Select ターゲティングフィルタリング条件ウィザード。実施要件タブの「クエリを編集」リンクから開きます。](assets/offer_eligibility_create_003.png)
 
 定義済みのフィルターが既に作成されている場合は、それをユーザーフィルターのリストから選択できます。 [詳細情報](interaction-predefined-filters.md)
 

@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 82%
+source-wordcount: '491'
+ht-degree: 76%
 ---
 # ターゲットマッピングの操作{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;組み込みのターゲットマッピングを確認し、カスタムターゲットマッピングを作成して、カスタム受信者テーブルまたは別のフィルタリングディメンションで配信をターゲットにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 メールと SMS 配信のデフォルトのターゲットは「**[!UICONTROL 受信者]**」です。 したがって、ターゲットマッピングには **nms:recipient** テーブルのフィールドが使用されます。
 
@@ -79,7 +86,7 @@ Adobe Campaign ターゲットマッピング作成ウィザードを使用す�
 
 1. 新しいターゲットマッピングを作成し、カスタムスキーマをターゲティングディメンションとして選択します。
 
-   ![新しいターゲットマッピングウィザードのターゲティングディメンション手順を選択します。ラベルクライアントとターゲティングディメンション契約が含まれます。](assets/new-target-mapping.png)
+   ![新しいターゲットマッピングウィザードのSelect ターゲティングディメンション手順（ラベルクライアントおよびターゲティングディメンション契約を含む） &#x200B;](assets/new-target-mapping.png)
 
 
 1. プロファイル情報が格納されるフィールド（姓、名、メール、住所など）を指定します。

@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '450'
-ht-degree: 94%
+source-wordcount: '488'
+ht-degree: 86%
 ---
 # 購読サービス{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;購読サービス アクティビティを設定し、「購読」または「購読解除」アクションを選択し、確認メッセージを送信して、受信者にサービスの購読または購読解除を通知する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**購読サービス**」タイプのアクティビティでは、トランジションで指定された母集団の情報サービスに対する購読を作成または削除できます。
 

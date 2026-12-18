@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2799'
-ht-degree: 87%
+source-wordcount: '2825'
+ht-degree: 86%
 ---
 # 承認プロセスの設定と管理 {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;操作が必要な場合にオペレーターに通知できるように、承認を有効にし、レビュー担当者を選択し、配信をレビューおよび承認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 マーケティングキャンペーンの作成と承認の方法と担当者は、各組織によって異なります。 キャンペーンの承認プロセスでは、デジタルマーケター、配信担当者、コンテンツ管理者、パートナーやサプライヤーなどの外部オーナーなど、複数の関係者との調整が必要です。
 

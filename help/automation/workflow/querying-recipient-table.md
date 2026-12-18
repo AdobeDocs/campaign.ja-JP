@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '588'
-ht-degree: 76%
+source-wordcount: '624'
+ht-degree: 72%
 ---
 # 受信者テーブルのクエリ {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;出力列の選択、結果の並べ替え、フィルター条件の組み合わせ、汎用クエリエディターでのクエリ結果のプレビューを行い、複数の条件を満たす受信者を復元する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、メールドメインが「orange.co.jp」で、横浜市に住んでいない受信者の名前とメールを収集します。
 

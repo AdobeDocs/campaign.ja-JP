@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1664'
-ht-degree: 100%
+source-wordcount: '1697'
+ht-degree: 98%
 ---
 # 最初の記述的分析レポートの作成 {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;記述的分析アシスタントを起動する方法、データの一部に関する統計を生成できるようにフィルターを定義する方法、および定性分布テンプレートと定量分布テンプレートを設定する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 記述的分析レポートを作成するには、専用のアシスタントを使用します。 設定は、分析するデータおよび希望するレンダリングによって異なります。
 

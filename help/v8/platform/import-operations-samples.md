@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 100%
+source-wordcount: '1150'
+ht-degree: 96%
 ---
 # 一般的なインポートのサンプル {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;受信者のリストを読み込む、テキストファイルから新しいレコードを読み込む、レコードを更新、挿入、またはエンリッチする方法を説明します。これにより、データベースまたはテキストファイル内の値を優先できます。
+
+>[!ENDSHADEBOX]
 
 ## 受信者のリストからのインポート {#example--import-from-a-list-of-recipients}
 

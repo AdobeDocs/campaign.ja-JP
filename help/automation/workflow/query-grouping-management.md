@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 78%
+source-wordcount: '425'
+ht-degree: 71%
 ---
 # グループ管理を使用したクエリ {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**このページで：**&#x200B;汎用クエリエディターを開き、プライマリキー数を含む出力列を選択し、+を適用してデータをグループ化し、グループ化されたデータを選択できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、クエリを実行して、以前の配信でターゲットとされた回数が 30 回を超えるすべてのメールドメインを検索します。
 

@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 88%
+source-wordcount: '858'
+ht-degree: 84%
 ---
 # 送信時間の最適化と予測エンゲージメントスコアリング{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;予測送信時間の最適化と予測エンゲージメントスコアリングモデルがManaged Cloud Servicesのお客様にどのような機能を提供しているかを説明します。これにより、最適な送信時間と、受信者がメッセージを送信したりオプトアウトしたりする可能性を予測できます。
+
+>[!ENDSHADEBOX]
 
 AI と機械学習を活用した、Adobe Campaign の送信時間最適化と予測エンゲージメントスコアリングでは、過去のエンゲージメント指標に基づいて、開封率、最適な送信時間および予想されるチャーンを分析して予測できます。
 

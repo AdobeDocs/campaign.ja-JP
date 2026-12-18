@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 88%
+source-wordcount: '904'
+ht-degree: 85%
 ---
 # メールの送信と監視  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;電子メール配信を監視し、Campaign MTAについて理解し、電子メールフィードバックサービスのステータスに従って、メッセージが正しく送信されたことを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信の設定が終わり、送信準備が整ったら、必ず配信分析を実行してください。 [詳細情報](delivery-analysis.md)
 

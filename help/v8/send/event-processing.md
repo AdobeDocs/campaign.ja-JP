@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Intermediate
 exl-id: c1deb0a1-aeba-4813-b674-a6a164b98b02
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Vg4aM-iHsB0c8MagdCuYkyseUBaN-T252-Lk9P5klB8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '760'
-ht-degree: 80%
+source-wordcount: '793'
+ht-degree: 77%
 ---
 # イベントの処理 {#event-processing}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、トランザクションメッセージイベントの収集、テンプレートへの転送、イベントステータスの確認、イベントのリサイクルの方法を説明します。これにより、ターゲットとなる各受信者にパーソナライズされたメッセージを配信できます。
+
+>[!ENDSHADEBOX]
 
 トランザクションメッセージのコンテキストでは、イベントは外部の情報システムによって生成され、**[!UICONTROL PushEvent]** および **[!UICONTROL PushEvents]** メソッドを介して Adobe Campaign に送信されます。 これらのメソッドについては、[&#x200B; イベントの説明の理解](event-description.md)で説明しています。
 

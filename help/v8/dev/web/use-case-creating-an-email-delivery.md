@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 79%
+source-wordcount: '954'
+ht-degree: 75%
 ---
 # ユースケース：メール配信の作成{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** コンテンツを選択し、メッセージをデザインし、ミラーページリンクを追加して、受信者がWeb ブラウザーで配信コンテンツを表示できるように、デジタルコンテンツエディターでメール配信をデザインする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 このユースケースでは、Adobe Campaign デジタルコンテンツエディター（DCE）を使用してメール配信をデザインする手順について説明します。
 

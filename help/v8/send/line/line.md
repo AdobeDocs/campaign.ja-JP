@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1746'
-ht-degree: 69%
+source-wordcount: '1781'
+ht-degree: 68%
 ---
 # LINE 配信の作成
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、LINE メッセージを送信し、配信の効果を測定できるように、LINE チャネルの設定、配信の作成、コンテンツ タイプの定義、レポートへのアクセス方法について説明します。
+
+>[!ENDSHADEBOX]
 
 LINE は、無料のインスタントメッセージ、音声およびビデオ通話用のアプリケーションで、すべてのモバイルデバイスと PC で利用できます。 Adobe Campaign を使用して、LINE メッセージを送信できます。
 
@@ -136,7 +142,7 @@ LINE は、無料のインスタントメッセージ、音声およびビデオ
 
 1. 「**[!UICONTROL 追加]**」をクリックして、「**[!UICONTROL 配信ターゲット母集団]**」を選択します。
 
-   ![配信ターゲット母集団の「追加」ボタンが付いた「ターゲットダイアログ、メインターゲット」タブを選択](assets/line_message_09.png)
+   配信ターゲット母集団の「追加」ボタンが表示された![Select ターゲットダイアログ、「メイン」ターゲットタブ &#x200B;](assets/line_message_09.png)
 
 1. [!DNL LINE] 購読者を直接ターゲットするか [!DNL LINE] 購読に応じてユーザーをターゲットするかを選択し、「**[!UICONTROL 次へ]**」をクリックします。 この例では、「**[!UICONTROL LINE V2 購読別]**」を選択しています。
 
@@ -262,7 +268,7 @@ LINE は、無料のインスタントメッセージ、音声およびビデオ
 
    詳しくは、[ターゲット母集団の識別](../../start/create-message.md#target-population)を参照してください。
 
-   ![宛先リンクを含む配信と、ターゲット母集団を定義する「追加」ボタンを表示するターゲットを選択ダイアログ &#x200B;](assets/line_usecase_02.png)
+   ![宛先リンクと、ターゲット母集団を定義する「追加」ボタンを表示するSelect ターゲットダイアログを含む配信](assets/line_usecase_02.png)
 
 1. 「**[!UICONTROL 追加]**」をクリックしてメッセージを作成し、**[!UICONTROL コンテンツタイプ]**&#x200B;を選択します。
 

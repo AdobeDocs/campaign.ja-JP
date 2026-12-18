@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '537'
-ht-degree: 100%
+source-wordcount: '574'
+ht-degree: 93%
 ---
 # レポートでのコンテキストの使用{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、テーブルやグラフでデータを直接フィルタリングし、レポートコンテキストからデータを使用して、別のクエリを使用せずにレポートに表示するデータを事前に選択できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 データを&#x200B;**[!UICONTROL テーブル]**&#x200B;や&#x200B;**[!UICONTROL グラフ]**&#x200B;の形式で表す場合は、新しいクエリ（[データに対する直接フィルターの定義](#defining-a-direct-filter-on-data)を参照）またはレポートコンテキスト（[コンテキストデータの使用](#using-context-data)を参照）の 2 つのソースからデータを取得できます。
 

@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '814'
-ht-degree: 90%
+source-wordcount: '851'
+ht-degree: 86%
 ---
 # SMS 配信設定 {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;配信テンプレートで、SMS タブフィールド（送信者のアドレス、送信モード、メッセージあたりのSMSの最大数など）を設定して、各SMS配信の設定を繰り返さないようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 SMS配信に必要な技術設定は次のとおりです。
 

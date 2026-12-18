@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
-ht-degree: 85%
+source-wordcount: '439'
+ht-degree: 78%
 ---
 # データソースを変更 {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;作業用テーブルをデフォルトのCampaign ローカルデータベースに移動し、Cloud データベースに戻して、さまざまなデータソースのデータをより柔軟に管理できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL データソースを変更]**&#x200B;アクティビティを使用すると、[ワークフローのワークテーブル](use-workflow-data.md#work-table)のデータソースを変更できます。 このアクティビティでは、Federated Data Access（FDA）、Campaign Cloud データベース（FFDA）、Campaign ローカルデータベースなどの様々なデータソースを対象に、より柔軟にデータを管理できます。
 

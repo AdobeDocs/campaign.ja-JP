@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 100%
+source-wordcount: '416'
+ht-degree: 90%
 ---
 
 # パイプラインオプション NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** メッセージ名またはワイルドカードを使用してNmsPipeline_Config オプションを設定し、各トリガーに一意のコンシューマーパラメーターを割り当てて、メッセージのコピーを各インスタンスに配信する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 認証が機能したら、[!DNL pipelined] でイベントを取得して処理できます。 Adobe Campaign で設定されたトリガーのみを処理し、他のトリガーは無視します。 トリガーは、事前に Analytics から生成され、パイプラインに追加されている必要があります。
 また、名前に関係なく、すべてのトリガーを取得するように、ワイルドカードを使用して設定することもできます。

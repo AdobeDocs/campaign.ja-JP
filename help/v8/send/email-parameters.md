@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1095'
-ht-degree: 55%
+source-wordcount: '1131'
+ht-degree: 53%
 ---
 # メールパラメーター {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、レピュテーションを保護しながら、特殊文字を適切に表示し、苦情率を下げることができるように、メッセージ形式の選択、文字エンコーディングの設定、ワンクリックでリスト登録解除を有効にする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この節では、メール配信に固有の配信プロパティで使用できるオプションとパラメーターについて説明します。
 

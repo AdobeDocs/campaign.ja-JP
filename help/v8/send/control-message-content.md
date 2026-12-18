@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '782'
-ht-degree: 95%
+source-wordcount: '815'
+ht-degree: 91%
 ---
 # メッセージコンテンツの制御{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;送信者のアドレス、パーソナライゼーション、オプトアウトリンク、受信トレイのレンダリング、およびSpamAssassinのメッセージコンテンツのルールに従って、電子メールの配信率を向上させる方法について説明します。
+
+>[!ENDSHADEBOX]
 
 メールが受信者に確実に届くようにし、メールの配信品質率を向上させるには、メールがいくつかのルールに従う必要があります。 従わない場合は、特定のメッセージのコンテンツがスパムとして検出される可能性があります。 Adobe Campaign には、コンテンツがこれらのルールに従うようにするためのツールがいくつか用意されています。
 

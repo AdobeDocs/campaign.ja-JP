@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1397'
-ht-degree: 87%
+source-wordcount: '1435'
+ht-degree: 85%
 ---
 # データ読み込み (ファイル){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** ファイルの事前処理、ファイル形式の定義、収集したファイルからのデータベースの更新方法を説明します。これにより、外部データのソースに直接アクセスし、Adobe Campaignで使用できるようになります。
+
+>[!ENDSHADEBOX]
 
 ## 用途 {#use}
 

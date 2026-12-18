@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1273'
-ht-degree: 82%
+source-wordcount: '1306'
+ht-degree: 80%
 ---
 # インタラクションのベストプラクティス {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;適格性ルールと提案テーブルに関するベストプラクティスに従う方法と、問題を回避してパフォーマンスを向上させるために、電子メールでオファースペースを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## 一般的なレコメンデーション {#general-recommendations}
 

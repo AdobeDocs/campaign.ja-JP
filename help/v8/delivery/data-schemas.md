@@ -39,12 +39,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
-ht-degree: 100%
+source-wordcount: '611'
+ht-degree: 93%
 ---
 # Campaign でのデータスキーマの使用{#data-schemas}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;要素の定義を因数分解して、同じ構造を持つ他の要素で再利用できるように、データ型、プロパティ、コレクション要素、要素参照を使用してコンテンツ管理スキーマを構造化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign のデータスキーマ使用に関する一般的な原理を一部紹介します。
 

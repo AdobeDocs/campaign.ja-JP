@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 17%
+source-wordcount: '423'
+ht-degree: 16%
 ---
 # トラッキングログへのアクセス {#accessing-the-tracking-logs}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;受信者プロファイルと配信でトラッキングを表示する方法を説明します。また、受信者の行動を分析してエンゲージメント パターンを特定できるように、トラッキング技術ワークフローを確認してください。
+
+>[!ENDSHADEBOX]
 
 配信が送信され、トラッキングが有効化されると、**[!UICONTROL トラッキング]**&#x200B;テクニカルワークフローでトラッキングデータが取得されます。 デフォルトでは 1 時間ごとに取得されます。
 

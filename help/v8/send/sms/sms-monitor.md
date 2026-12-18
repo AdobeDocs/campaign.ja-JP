@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '317'
-ht-degree: 52%
+source-wordcount: '354'
+ht-degree: 46%
 ---
 # SMSの監視と追跡
+
+>[!BEGINSHADEBOX]
+
+**このページ：** SMS配信ダッシュボードの「概要」、「配信」、「除外」、「トラッキング」および「監査」タブを読み、SMSの失敗を理解して、配信を送信した後に何が起こるかを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 マーケティング施策を効率的に進めるためには、SMS配信を監視することが重要です。
 

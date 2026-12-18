@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '773'
-ht-degree: 82%
+source-wordcount: '814'
+ht-degree: 78%
 ---
 # ユースケース：ワークフローの監視{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;一時停止、停止、またはエラーが発生したワークフローをモニターし、スーパーバイザーにメッセージを送信できるように、JavaScript クエリ、テスト アクティビティ、配信テンプレートを使用してモニタリング ワークフローを作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、一連のワークフローの状態（一時停止、停止、エラーあり）を監視するワークフローの作成について詳しく説明します。
 

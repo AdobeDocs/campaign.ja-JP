@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3752'
-ht-degree: 87%
+source-wordcount: '3787'
+ht-degree: 86%
 ---
 # 頻度ルール{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;圧力ルールの作成方法、しきい値と重み付けの定義方法、期間の設定方法を説明します。これにより、マーケティング疲労とも呼ばれるデータベース内の母集団の過度の勧誘を避けることができます。
+
+>[!ENDSHADEBOX]
 
 営業の頻度管理を実施すると、マーケティング疲労と呼ばれる過度な勧誘がデータベースの母集団に対しておこなわれるのを防ぐことができます。 頻度管理では、各受信者宛てのメッセージの最大数を定義できます。 また、キャンペーンの判別ルールを適用して、ターゲットオーディエンスに最も適切なキャンペーンメッセージを送信することができます。
 

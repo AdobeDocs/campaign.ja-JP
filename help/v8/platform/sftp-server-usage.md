@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1079'
-ht-degree: 94%
+source-wordcount: '1117'
+ht-degree: 91%
 ---
 # SFTP サーバーのベストプラクティスとトラブルシューティング {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** SFTP サーバーの推奨事項を適用する方法について説明します。ストレージのベストプラクティスに従って、以降のアップロードでファイルが切り捨てられるのを防ぎ、外部SFTP サーバーのパスを指定し、AdobeでホストされているSFTP サーバーとの接続の問題をトラブルシューティングします。
+
+>[!ENDSHADEBOX]
 
 ## SFTP サーバーのグローバルなレコメンデーション {#global-recommendations}
 

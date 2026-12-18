@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 61%
+source-wordcount: '212'
+ht-degree: 51%
 ---
 # シミュレーションのトラッキング{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、「結果」タブと「オファーのランク別内訳」レポートでシミュレーション結果を分析し、それらを書き出して、ランクごと、受信者ごとに提案の内訳を取得する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 シミュレーションが完了したら、シミュレーション ウィンドウに追加された「**[!UICONTROL 結果]**」タブと、シミュレーション ダッシュボードで利用できる「**[!UICONTROL ランク別オファーの内訳]**」レポートを使用して、その結果を分析できます。
 

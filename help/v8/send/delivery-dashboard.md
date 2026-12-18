@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
-ht-degree: 60%
+source-wordcount: '1364'
+ht-degree: 58%
 ---
 # Campaign UIでの配信の監視 {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;配信リストにアクセスする方法、配信ダッシュボードのタブを使用する方法、および低速な配信をトラブルシューティングする方法を説明します。これにより、配信と、メッセージの送信中に発生した問題を監視できます。
+
+>[!ENDSHADEBOX]
 
 配信を監視することは、キャンペーンを効率的に実施し、顧客にリーチするために不可欠です。 Adobe Campaignには、配信リストと配信ダッシュボードを通じて、配信にアクセスし、そのパフォーマンスを監視するためのツールが用意されています。
 
@@ -189,4 +195,4 @@ HTMLのコンテンツが大きく、画像が組み込まれているか、大�
 
 >[!NOTE]
 >
->Campaign v8 Managed Cloud Services ユーザーの場合、サーバーインフラストラクチャの監視はAdobeによって管理されます。 配信送信で永続的なパフォーマンスの問題が発生した場合は、Adobe カスタマーケアに配信ログを送信します。
+>Campaign v8 Managed Cloud Services ユーザーの場合、サーバーインフラストラクチャのモニタリングはAdobeによって管理されます。 配信送信で永続的なパフォーマンスの問題が発生した場合は、Adobe カスタマーケアに配信ログを送信します。

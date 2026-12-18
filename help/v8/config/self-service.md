@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Campaign コントロールパネル {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** Campaign Campaign コントロールパネルにアクセスし、SFTPの管理、サブドメインと証明書の監視、インスタンス設定の管理に使用する方法について説明します。これにより、Adobeに連絡せずに設定を変更できます。
+
+>[!ENDSHADEBOX]
 
 Campaign コントロールパネルを使用すると、各インスタンスの設定を管理したり使用状況をトラッキングしたりできるので、Adobe Campaign の製品管理者としての作業を効率化できます。 直感的なインターフェイスにより、主要なアセットの使用状況を簡単に監視できるうえ、IP アドレスの許可リスト登録、SFTP ストレージの監視、鍵の管理などの管理タスクを実行できます。
 
@@ -81,7 +87,7 @@ Campaign コントロールパネルの FAQ にアクセスするには、[こ�
 
 コントロールパネルには、インスタンスを監視し、最適なパフォーマンスを確保するのに役立つ機能がいくつか用意されています。 [ここをクリック](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=ja){target="_blank"}
 
-Campaign v8 Managed Cloud Servicesの場合、Adobeはインフラストラクチャ、プラットフォーム、ソフトウェアプロセスもユーザーに代わって監視します。 [Adobeが管理する監視](../start/monitor.md#adobe-cloud-monitoring)の詳細をご覧ください。
+Campaign v8 Managed Cloud Servicesの場合、Adobeはインフラストラクチャ、プラットフォーム、ソフトウェアプロセスをユーザーに代わってモニタリングします。 [Adobeが管理する監視](../start/monitor.md#adobe-cloud-monitoring)の詳細をご覧ください。
 
 
 ## インスタンス設定

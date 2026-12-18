@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '887'
-ht-degree: 73%
+source-wordcount: '917'
+ht-degree: 71%
 ---
 # オファーの承認と有効化{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オファーのコンテンツと適格性を承認し、承認を追跡し、オファーを公開して、ライブ環境に複製して配信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 オファーコンテンツが完成したら、オファーを承認して、ライブ環境への複製と配信が実行されるようにする必要があります。 承認は、オファーのコンテンツおよび実施要件に関しておこなわれます。
 

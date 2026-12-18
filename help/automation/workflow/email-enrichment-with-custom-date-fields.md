@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '883'
-ht-degree: 69%
+source-wordcount: '924'
+ht-degree: 66%
 ---
 # カスタム日付フィールドを使用したメールエンリッチメント{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;分割アクティビティを使用して受信者をターゲットにする方法、エンリッチメントアクティビティを使用してカスタム日付フィールドを追加する方法、および特別オファーの電子メールの有効期限として使用できるように電子メール配信をデザインする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、今月の誕生日を祝う受信者にカスタム日付フィールドを含むメールを送信します。 メールには、誕生日の前後 1 週間有効なクーポンが含まれます。
 

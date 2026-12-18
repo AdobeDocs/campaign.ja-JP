@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1606'
-ht-degree: 79%
+source-wordcount: '1637'
+ht-degree: 78%
 ---
 # コンテンツの編集{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**このページで：**&#x200B;表示条件を定義し、フォームフィールドをデータベースフィールドにリンクし、アクションとリンクを追加して、条件に応じてページ要素を表示できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 表示条件の定義 {#defining-a-visibility-condition}
 

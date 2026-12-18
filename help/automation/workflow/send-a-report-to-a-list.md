@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
-ht-degree: 77%
+source-wordcount: '930'
+ht-degree: 74%
 ---
 # リストへのレポートの送信{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;受信者リスト、配信テンプレート、ワークフローを作成して、毎月PDF形式でトラッキング指標レポートを生成し、受信者のリストに送信する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、標準の月次「**[!UICONTROL トラッキング指標]**」レポートを PDF 形式で作成する方法と、そのレポートをリストに記載の受信者に送信する方法を詳しく説明します。
 

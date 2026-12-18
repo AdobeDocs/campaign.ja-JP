@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '727'
+source-wordcount: '765'
 ht-degree: 6%
 ---
 # メッセージトラッキングのテスト {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、テスト配信の作成と送信方法、トラッキングワークフローとログの確認方法、および受信者のトラッキングタブを確認して、キャンペーンが公開される前にトラッキングの問題を特定して修正する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信をオーディエンス全体に送信する前に、トラッキング機能をテストして、すべてのリンクが正しく動作し、トラッキングデータが適切に取得されていることを確認することが重要です。 この検証プロセスは、キャンペーンが公開される前にトラッキングの問題を特定して修正し、リンクリダイレクト、トラッキングピクセルの読み込み、データ収集に関する潜在的な問題を防ぐのに役立ちます。
 
@@ -85,11 +92,11 @@ ht-degree: 6%
 1. **[!UICONTROL トラッキング]** ワークフローを開きます。
 1. ワークフローを開始するか、**[!UICONTROL スケジューラー]** アクティビティを右クリックし、**[!UICONTROL 保留中のタスクを今すぐ実行]**&#x200B;を選択します。
 1. ワークフローがトラッキングログを処理するのに約30秒待ちます。
-1. ワークフローの「**[!UICONTROL 監査]**」タブを選択します。 トラッキングログレコードが少なくとも1つ見つかっていることを確認します。 新しいログが表示されていない場合は、「**[!UICONTROL 更新]**」をクリックします。
+1. ワークフローの「**[!UICONTROL 監査]**」タブをSelectします。 トラッキングログレコードが少なくとも1つ見つかっていることを確認します。 新しいログが表示されていない場合は、「**[!UICONTROL 更新]**」をクリックします。
 
 1. 配信のトラッキングログを確認します。
    * 配信に戻ります
-   * 「**[!UICONTROL トラッキング]**」タブを選択します
+   * 「**[!UICONTROL トラッキング]**」タブをSelectします
    * クリックしたURLやその他のトラッキングイベントと共にトラッキングログのリストが表示されることを確認します
 
    ラベル、クリックして開くタイプ、受信者を示すトラッキングログのリストが表示された![配信トラッキングタブ &#x200B;](assets/s_ncs_user_delivery_tracking_tab.png)
@@ -99,7 +106,7 @@ ht-degree: 6%
 1. テストに使用した受信者のプロファイルページに移動します。 [&#x200B; プロファイルの表示について](../audiences/view-profiles.md)
    * 受信者のプロファイルページは、デフォルトでは、**[!UICONTROL プロファイルとターゲット／受信者]**&#x200B;フォルダーにあります。
 
-1. 「**[!UICONTROL トラッキング]**」タブを選択します。 [&#x200B; トラッキングログの詳細](tracking-logs.md)
+1. 「**[!UICONTROL トラッキング]**」タブをSelectします。 [&#x200B; トラッキングログの詳細](tracking-logs.md)
 
    ![日付、ラベル、種類、配信を含むトラッキングログを一覧表示する受信者プロファイルの「トラッキング」タブ &#x200B;](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
 

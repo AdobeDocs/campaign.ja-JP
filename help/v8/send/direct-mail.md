@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1024'
-ht-degree: 76%
+source-wordcount: '1063'
+ht-degree: 73%
 ---
 # ダイレクトメール配信の作成
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ダイレクトメール配信の作成方法、オーディエンスとファイルコンテンツの定義方法、およびファイルの検証方法を説明します。これにより、抽出ファイルをターゲット母集団にメッセージを配信するプロバイダーと共有できます。
+
+>[!ENDSHADEBOX]
 
 ダイレクトメール配信では、ターゲット母集団に関するデータを含む抽出ファイルを生成できます。 その後、このファイルを、ターゲット母集団にメッセージを配信するプロバイダーと共有できます。
 

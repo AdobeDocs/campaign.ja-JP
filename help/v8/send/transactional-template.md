@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 76%
+source-wordcount: '1586'
+ht-degree: 74%
 ---
 # トランザクションメッセージ用のテンプレートの作成と公開{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** テンプレートとそのコンテンツを作成し、シードアドレス、プレビューおよびプルーフでテストし、公開して、リアルタイムおよびバッチイベントにリンクされたメッセージを送信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 各イベントは、パーソナライズされたメッセージをトリガーできます。 そのためには、各イベントタイプと一致するメッセージのテンプレートを作成する必要があります。 テンプレートには、トランザクションメッセージをパーソナライズするのに必要な情報が含まれています。 また、テンプレートを使用すると、メッセージのプレビューを検証したり、最終ターゲットへ配信する前にシードアドレスを使用した配達確認を送信することもできます。
 
@@ -113,7 +120,7 @@ ht-degree: 76%
 
    ラベル、電子メール、外部識別子フィールドが![&#128279;](assets/messagecenter_create_seed_2.png)に入力された シードアドレスダイアログ
 
-1. テストデータを挿入します。 [Campaign Classic v7 ドキュメントのパーソナライゼーションデータの詳細情報](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. テストデータを挿入します。 [Campaign Classic v7 ドキュメントのパーソナライゼーションデータの詳細情報](https://experienceleague.adobe.com/ja/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![&#x200B; イベントコンテキストのXMLとして書き込まれた、コンテンツセクションのテストデータを含むシードアドレスダイアログ &#x200B;](assets/messagecenter_create_custo_3.png)
 

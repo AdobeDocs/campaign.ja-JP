@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 31f38870-1781-4185-9022-d4fd6a31c94a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/SQgbIgxLE5Ef10i6wI07XBeEgBsTpxpMrFIMjgv5Lwo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '519'
-ht-degree: 82%
+source-wordcount: '557'
+ht-degree: 77%
 ---
 # 環境の操作{#work-with-environments}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、デザイン環境とライブ環境の仕組みと、匿名のインタラクション用の環境を作成して、この連絡先が識別されたかどうかに応じて、連絡先に異なるオファーを提供できるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## ライブ／デザイン環境{#live-design-environments}
 

@@ -35,12 +35,18 @@ topic_v2:
     internal-label: Email marketing
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '350'
-ht-degree: 84%
+source-wordcount: '383'
+ht-degree: 77%
 ---
 # CRM と Campaign の接続 {#gs-crm}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** コネクタを使用してAdobe CampaignをCRMに接続し、専用のワークフローアクティビティとデータを同期して、任意のチャネルでCRM データをアクティブ化できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、Adobe Campaign プラットフォームをサードパーティのシステムにリンクするための様々な CRM コネクタが提供されています。 これらの CRM コネクタにより、連絡先、アカウント、購入などを同期したり、アプリケーションを様々なサードパーティおよびビジネスアプリケーションと簡単に統合したりすることができます。
 

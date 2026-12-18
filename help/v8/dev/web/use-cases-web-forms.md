@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1470'
-ht-degree: 62%
+source-wordcount: '1504'
+ht-degree: 60%
 ---
 # ユースケース：web フォーム{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;で、ダブルオプトインを使用して購読フォームを作成し、不適切なコミュニケーションを避け、受信者が意図的に購読していることを確認し、選択した値に応じて異なるオプションを表示する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 二重のオプトインを備えた購読フォームの作成 {#create-a-subscription--form-with-double-opt-in}
 

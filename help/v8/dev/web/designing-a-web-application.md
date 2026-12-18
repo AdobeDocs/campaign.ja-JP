@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 83%
+source-wordcount: '392'
+ht-degree: 76%
 ---
 # web アプリケーションの設計{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** 「プレビュー」サブタブを使用して、web アプリケーションのデザイン中にエラーを確認し、グラフと表を挿入し、概要タイプを認識してフォームタイプのWeb アプリケーションを編集する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Web アプリケーションは、[web フォーム](about-web-forms.md)と同じ原則に従って作成および管理されます。
 

@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2765'
-ht-degree: 84%
+source-wordcount: '2800'
+ht-degree: 83%
 ---
 # ターゲティングワークフローの作成{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;複数の配信ターゲットを作成できるように、ターゲティングとフィルタリングのディメンションを設定する方法、追加のデータを使用してクエリを作成する方法、結合、積集合、除外と分割を使用してデータをセグメント化する方法、データを管理する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ワークフローを使用すると、データベースに対するクエリを実行し、データをセグメント化できます。 キャンペーンワークフローモジュールは、データ管理アクティビティの実行、データの抽出、強化、変換、オーディエンスの管理、母集団の調整を行う強力なツールです。
 
@@ -106,7 +112,7 @@ ht-degree: 84%
 
 「**詳細選択**」ボタンをクリックします。
 
-![受信者フィールドを一覧表示する式ウィンドウを選択します。下部に「詳細選択」ボタンがあります。](assets/query_add_an_output_column_formula.png)
+![Select受信者フィールドを一覧表示するエクスプレッションウィンドウ。下部に「詳細選択」ボタンがあります。](assets/query_add_an_output_column_formula.png)
 
 例えば集計など、追加するフィールドの計算モードを定義します。
 
@@ -138,7 +144,7 @@ ht-degree: 84%
 
 式を選択し、確定します。
 
-![積集合の式ウィンドウを選択し、アカウント番号が選択されたターゲティングディメンションの下にフィールドを一覧表示します。](assets/select-column-and-join-2.png)
+![Selectが積集合の式ウィンドウです。アカウント番号を選択したターゲティングディメンションの下にフィールドが一覧表示されます。](assets/select-column-and-join-2.png)
 
 
 ### サブセットの作成 {#create-subsets}

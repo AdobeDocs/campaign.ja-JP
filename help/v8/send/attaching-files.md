@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1397'
-ht-degree: 79%
+source-wordcount: '1428'
+ht-degree: 77%
 ---
 # メールへのファイルの添付{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;添付ファイルのガードレールに従い、ローカルファイルを添付し、計算された添付ファイルを作成して、受信者ごとに添付ファイルの内容をパーソナライズする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## メールの添付ファイルについて {#about-email-attachments}
 

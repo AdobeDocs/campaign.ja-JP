@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 83947f69-9f8e-4829-9a64-fd734d0cde37
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/LnD-S-HBatlyWX-Tbjf6QVdWetgY--eqUxshYlMNq-8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '239'
-ht-degree: 60%
+source-wordcount: '274'
+ht-degree: 52%
 ---
 # リアルタイムのインタラクション履歴およびレポート
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファー、受信者プロファイルまたはオファースペースの提案履歴を表示する方法と、オファー分析レポートを参照して、承認済みまたは却下された提案の概要を確認する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

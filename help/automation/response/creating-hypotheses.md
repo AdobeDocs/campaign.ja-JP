@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1439'
-ht-degree: 75%
+source-wordcount: '1475'
+ht-degree: 73%
 ---
 # 仮説の作成{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;配信に関する仮説を作成する方法を説明します。配信が送信されると自動的に開始されるように、キャンペーン配信内の仮説を参照し、オファーに関する仮説を作成します。
+
+>[!ENDSHADEBOX]
 
 キャンペーンのオファーや配信に仮説を作成、リンクする方法はいくつかあります。
 

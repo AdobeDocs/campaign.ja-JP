@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 82%
+source-wordcount: '442'
+ht-degree: 75%
 ---
 # 配信コンテンツの読み込み{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;外部アカウントを定義し、S3、FTPまたはSFTP サーバーからHTML ファイルをダウンロードし、配信アクティビティスクリプトを使用して読み込む方法を説明します。これにより、このコンテンツをAdobe Campaign配信に簡単に読み込むことができます。
+
+>[!ENDSHADEBOX]
 
 Amazon S3、FTP または SFTP サーバー上の HTML ファイルに配信コンテンツが格納されている場合、このコンテンツを Adobe Campaign 配信に容易に読み込むことができます。
 

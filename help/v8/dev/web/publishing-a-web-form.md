@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1571'
-ht-degree: 82%
+source-wordcount: '1607'
+ht-degree: 80%
 ---
 # web フォームの公開{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** Web フォームの影響を監視できるように、フォームデータのプリロード、フォームのライフサイクルの管理、公開、電子メールによる配信、および応答のログを作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## フォームデータのプリロード {#pre-loading-the-form-data}
 

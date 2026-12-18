@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1195'
-ht-degree: 81%
+source-wordcount: '1235'
+ht-degree: 78%
 ---
 # Adobe Campaign ランディングページからの Adobe Experience Platform プロファイルの更新 {#ac-aep-lp}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ランディングページとAdobe Experience Platform間でプロファイルデータをシームレスに同期できるように、OAuth接続、HTTP API Source接続、認証オプション、JavaScript コード、およびランディングページのワークフローを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign と Adobe Experience Platform の統合により、Adobe Campaign ランディングページと Adobe Experience Platform の間でシームレスにプロファイルデータを同期できます。 この統合により、次のことができます。
 

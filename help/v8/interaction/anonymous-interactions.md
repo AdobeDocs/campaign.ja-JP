@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 79%
+source-wordcount: '519'
+ht-degree: 73%
 ---
 # 匿名インタラクション {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、匿名の環境を作成し、ブラウザーの履歴から訪問者を特定し、未特定の訪問者のデータを保存して、このタイプの訪問者に特化したオファーを提案する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 匿名インタラクション向けの環境 {#environment-for-anonymous-interactions}
 

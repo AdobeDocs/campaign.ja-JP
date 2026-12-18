@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1623'
-ht-degree: 85%
+source-wordcount: '1663'
+ht-degree: 83%
 ---
 # Campaign と CRM の間のデータ同期 {#data-synchronization}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;自動インデックスを使用してCRMからオブジェクトをインポートする方法、データをCRMに一括でエクスポートする方法、エラーを処理する方法を説明します。これにより、エラーが発生した場合に、より高速なエクスポートを実行し、プロセスを安全に開始できます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign と CRM 間のデータ同期は、**CRM コネクタ**&#x200B;ワークフローアクティビティで管理されます。
 

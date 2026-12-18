@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '156'
-ht-degree: 79%
+source-wordcount: '194'
+ht-degree: 63%
 ---
 # オーディエンスへの SMS 配信の送信 {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;検証済みのSMS配信をオーディエンスに送信し、送信アクションを選択して分析を実行し、配信が確認される前にオーディエンスの実際のボリュームを確認できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 SMS が検証されると、オーディエンスに送信できるようになります。
 

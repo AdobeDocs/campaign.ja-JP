@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 76%
+source-wordcount: '237'
+ht-degree: 67%
 ---
 # オファーテンプレートの管理{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オファーの作成時にテンプレートが提供されるように、オファーテンプレートを作成し、既存のテンプレートを複製する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーテンプレートは、Adobe Campaignですぐに使用できます。 テンプレートは、オファーを作成または複製した後や、ニーズに合わせて設定を変更した後にも使用できます。 また、独自のテンプレートを作成することもできます。 オファーテンプレートは、**リソース**／**テンプレート**／**オファーテンプレート**&#x200B;フォルダーに格納されています。
 

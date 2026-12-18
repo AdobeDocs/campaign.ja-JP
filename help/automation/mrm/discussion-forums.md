@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '626'
-ht-degree: 93%
+source-wordcount: '659'
+ht-degree: 88%
 ---
 # ディスカッションフォーラム{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** フォーラムにアクセスして投稿する方法と、フォーラムに登録して、メッセージが投稿されるたびに通知メールを受信できるようにするための方法を説明します。また、通知の配信のトラブルシューティングを行います。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign のオペレーターは、ディスカッションフォーラムを使用して情報を共有できます。 プラン、プログラム、キャンペーン、マーケティングリソース、シミュレーション、在庫の各要素には、それぞれ独自のディスカッションフォーラムがあります。 各オペレーターにも個人用のフォーラムがあります。 個人用フォーラムも含め、すべてのディスカッションは公開されています。
 

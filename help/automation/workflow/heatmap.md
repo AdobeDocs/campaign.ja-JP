@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1356'
-ht-degree: 84%
+source-wordcount: '1396'
+ht-degree: 82%
 ---
 # ワークフローヒートマップ {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、インスタンスの負荷を監視し、それに応じてワークフローを計画し、アクティビティの速度を低下させる可能性がある最も長いワークフローを見つけることができるように、Workflow HeatMapをCampaign管理者としてカスタマイズおよび解釈する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign ワークフローヒートマップは、現在実行中のすべてのワークフローを色分けしてわかりやすく表示します。 **キャンペーン管理者**&#x200B;のみが使用できます。
 

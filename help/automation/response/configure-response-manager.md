@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '856'
-ht-degree: 91%
+source-wordcount: '892'
+ht-degree: 88%
 ---
 # Campaign Response Manager の設定{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;標準データモデルをAdobe Campaign外部のトランザクションテーブルの固有の性質に合わせることができるように、Campaign Response Managerのスキーマを設定し、指標を管理する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この節は反応管理の設定担当者向けです。 スキーマの拡張、ワークフローの定義および SQL プログラミングについて、ある程度の知識があることを前提としています。
 

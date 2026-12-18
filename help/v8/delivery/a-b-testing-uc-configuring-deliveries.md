@@ -23,12 +23,18 @@ subfeature_v2:
     internal-label: A/B testing
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 100%
+source-wordcount: '292'
+ht-degree: 85%
 ---
 # A/B テスト：ワークフローでの配信の設定 {#step-4--configuring-the-deliveries-in-the-workflow}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：**&#x200B;分割アクティビティを母集団AおよびBのメール配信にリンクする方法、テンプレートを選択し、配信AおよびBの結果を確認できるように5日間の待機アクティビティを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 [母集団が作成されたら](a-b-testing-uc-population-samples.md)、配信を設定できます。 このユースケースでは、最初の 2 つの配信によって、母集団 A と母集団 B に異なるコンテンツを送信できます。3 番目の配信はフォールバック配信です。A にも B にも属さない受信者に送信されます。そのコンテンツはスクリプトで計算され、開封率が最も高い受信者に応じて A または B のいずれかと同じになります。 3 番目の配信の待機期間を設定し、配信 A、配信 B の結果を特定する必要があります。そのため、3 番目の配信には「**[!UICONTROL 待機]**」アクティビティを実装します。
 

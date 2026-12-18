@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '182'
-ht-degree: 85%
+source-wordcount: '220'
+ht-degree: 70%
 ---
 # オファー（セル別）{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オファースペースを選択し、フィルタリングと制限ルールを使用してサブセットを定義し、インタラクションで各サブセットのオファーを選択して、各セグメントに提示するオファーを指定できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL オファー（セル別）]**」アクティビティでは、インバウンド母集団（例：クエリから）を複数のセグメントに分散させ、それらの各セグメントに提示するオファーを指定できます。
 

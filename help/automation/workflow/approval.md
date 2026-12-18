@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '631'
-ht-degree: 90%
+source-wordcount: '668'
+ht-degree: 85%
 ---
 # 承認{#approval}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、オペレーターに承認タスクを割り当てる方法、受信するメッセージをカスタマイズする方法、およびワークフローが返信を待っている間に他のタスクを実行できるように考えられる回答を定義する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **承認**&#x200B;タスクは、オペレーターの関与を必要とします。 オペレーターにはタスクが割り当てられ、メールメッセージ内にリンクされた Web ページを使用するか、コンソールを使用して回答できます。
 

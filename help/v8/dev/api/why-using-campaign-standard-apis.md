@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
+source-wordcount: '528'
 ht-degree: 0%
 ---
 # Campaign Standard APIを使用する理由 {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：** Campaign Standard APIを使用して、既存のシステムとCampaign プラットフォームを統合し、リアルタイムで実際の問題を解決する方法と、事前にデザインされたAPI リクエストをPostmanに読み込む方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standardには、既存のシステムとAdobe Campaignの基盤を連携し、実際の課題をリアルタイムで解決するためのAPIが用意されています。
 
@@ -72,7 +78,7 @@ Campaign Standard API リクエストについて理解するのに役立つリ�
 
    ![alt text](assets/postman_collection.png)
 
-1. 「**プロファイルの作成**」リクエストを選択し、POST リクエストと「**ヘッダー**」タブを独自の情報（&lt;ORGANIZATION>、&lt;API_KEY>、&lt;ACCESS_TOKEN>）で更新します。 詳しくは、[API アクセスの設定](setting-up-api-access.md)を参照してください。
+1. **プロファイルの作成** リクエストをSelectしてから、POST リクエストと&#x200B;**Headers** タブを独自の情報（&lt;ORGANIZATION>、&lt;API_KEY>、&lt;ACCESS_TOKEN>）で更新します。 詳しくは、[API アクセスの設定](setting-up-api-access.md)を参照してください。
 
    ![alt text](assets/postman_uc1.png)
 

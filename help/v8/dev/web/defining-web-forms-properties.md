@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1774'
-ht-degree: 78%
+source-wordcount: '1807'
+ht-degree: 76%
 ---
 # web フォームプロパティの定義{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、フォームデータの保存、エラーページ、レンダリング、アクセス制御、およびURL パラメーターを設定して、要件を満たすweb フォームを完全に設定およびパーソナライズする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Web フォームの設定とパーソナライズを完全に行い、要件を満たすことができます。 パラメーターは、プロパティウィンドウで入力する必要があります。
 

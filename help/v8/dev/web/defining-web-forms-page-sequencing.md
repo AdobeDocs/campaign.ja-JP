@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '975'
-ht-degree: 76%
+source-wordcount: '1014'
+ht-degree: 73%
 ---
 # web フォームページの順番の定義{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;別のページまたはフォームにジャンプを挿入する方法、テストボックスを使用する方法、およびスクリプトを追加する方法を説明します。これにより、フォームを順序付けし、ユーザーが提供する回答に応じて異なるページを表示できます。
+
+>[!ENDSHADEBOX]
 
 フォームには、1 つ以上のページを含めることができます。 ページ、テスト、スクリプト実行、ページジャンプ、記録の各ステップのシーケンスを記述できるダイアグラムを使用して作成されます。 グローバルダイアグラム設定モードは、キャンペーンワークフローの場合と同じです。
 

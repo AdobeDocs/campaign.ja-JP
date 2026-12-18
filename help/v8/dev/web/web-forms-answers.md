@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1101'
-ht-degree: 77%
+source-wordcount: '1139'
+ht-degree: 74%
 ---
 # Web フォームの回答{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**このページ：** データベース フィールドまたはローカル変数に回答を保存する方法、収集した情報をフィールドとラベルで再利用する方法、および回答をストレージ ボックスに保存してページ間でフォーム データを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 回答ストレージフィールド {#response-storage-fields}
 
@@ -85,7 +90,7 @@ ht-degree: 77%
 
 ユーザーが自家用車を選択すると、Web フォームは次のオプションを提供します。
 
-![車の予約フォームページに、Select、Compact、Intermediate、Standardの車の種類ドロップダウンリストが表示されています。](assets/s_ncs_admin_survey_no_storage_conda.png)
+![Select、コンパクト、中級、標準の車の種類ドロップダウンリストを表示する車の予約フォームページ。](assets/s_ncs_admin_survey_no_storage_conda.png)
 
 商用車に関するデータを保持するコンテナは、表示条件に表されるように、Professional オプションが選択された場合に表示されます。
 

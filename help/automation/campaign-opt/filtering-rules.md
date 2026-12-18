@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '687'
-ht-degree: 78%
+source-wordcount: '721'
+ht-degree: 74%
 ---
 # フィルタリングルール{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、クエリで定義された条件に基づいてメッセージを除外するフィルタリングルールを作成し、リンクされた配信または配信のアウトラインに条件を設定し、フィルタリングタイポロジを使用する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 フィルタールールを使用して、クエリで定義された条件に基づいて除外するメッセージを選択します。 これらのルールは、ターゲティングディメンションにリンクされます。
 

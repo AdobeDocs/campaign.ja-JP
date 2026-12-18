@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 13%
+source-wordcount: '242'
+ht-degree: 11%
 ---
 # ワークフローを使用したプロファイルリストの作成{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、クエリ アクティビティとリスト更新アクティビティを使用してターゲティング ワークフローを構築し、新しい受信者テーブルに基づいてリスト タイプ リスト リストを作成できるように実行する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 新しい受信者テーブルに基づいて&#x200B;**[!UICONTROL リスト]**&#x200B;型リストを作成するには、リストを生成するターゲティングワークフローを作成する必要があります。
 

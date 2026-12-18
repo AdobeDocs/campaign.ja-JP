@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1398'
-ht-degree: 90%
+source-wordcount: '1436'
+ht-degree: 87%
 ---
 # JavaScript のスクリプトとテンプレート{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** ワークフローJavaScriptでグローバルオブジェクト、インスタンス、タスク変数およびイベント変数、初期化スクリプトを使用して、プロセス内の異なるタスク間で値を計算し、データを交換できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 スクリプトを使用すると、値を計算したり、プロセス内の異なるタスク間でデータを交換したりできるほか、SOAP コールを使用して個別の操作を実行することが可能です。
 

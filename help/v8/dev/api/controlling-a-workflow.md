@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # ワークフローの制御 {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ワークフローIDを含むPOST リクエストでワークフローを開始、一時停止、再開、停止する方法を説明します。これにより、REST APIから直接ワークフローを制御できます。
+
+>[!ENDSHADEBOX]
 
 ワークフローIDと必要な実行コマンドを含むPOST リクエストを使用して、REST APIから直接ワークフローを制御できます。
 

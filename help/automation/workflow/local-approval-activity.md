@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 80%
+source-wordcount: '1838'
+ht-degree: 78%
 ---
 # ローカルの承認アクティビティを使用{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、データ配信テンプレートの作成方法、ローカル承認アクティビティと待機アクティビティを使用したターゲティングワークフローの構築方法、承認タスクのトラッキング方法を説明します。これにより、配信を送信する前に受信者の承認プロセスを設定できます。
+
+>[!ENDSHADEBOX]
 
 ターゲティングワークフローに統合されている&#x200B;**[!UICONTROL ローカルの承認]**&#x200B;アクティビティでは、配信の前に受信者の認証プロセスを設定することができます。
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '412'
-ht-degree: 88%
+source-wordcount: '449'
+ht-degree: 81%
 ---
 # 除外{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;除外アクティビティの設定方法、メインの受信者セットの選択方法、および補集合の生成方法を説明します。これにより、1つ以上の他のターゲットを抽出した後で、メイン ターゲットからターゲットを作成できます。
+
+>[!ENDSHADEBOX]
 
 「**除外**」タイプのアクティビティでは、別のターゲットを 1 つ以上抽出したメインターゲットからターゲットを作成します。
 

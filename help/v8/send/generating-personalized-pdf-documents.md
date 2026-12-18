@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 92%
+source-wordcount: '590'
+ht-degree: 87%
 ---
 # パーソナライズされた PDF ドキュメントの生成{#generating-personalized-pdf-documents}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;電子メールの添付ファイル用にPDF ドキュメントを作成する方法、動的テーブルを作成する方法、および外部画像を挿入する方法を説明します。これにより、電子メールのパーソナライゼーションと同じJavaScript機能を持つドキュメントをパーソナライズできます。
+
+>[!ENDSHADEBOX]
 
 ## 様々な PDF ドキュメントについて {#about-variable-pdf-documents}
 

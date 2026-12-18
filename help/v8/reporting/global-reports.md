@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2115'
-ht-degree: 85%
+source-wordcount: '2151'
+ht-degree: 83%
 ---
 # グローバルレポート {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** 「レポート」タブからグローバルレポートを開く方法、配信スループットやユーザーアクティビティなどのレポートを読む方法、配信アクティビティとサブスクリプションを監視できるようにサブスクリプション追跡を使用する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 これらのレポートは、データベース全体のデータのアクティビティを基に生成されています。 レポートダッシュボードを表示するには、「**[!UICONTROL レポート]**」タブに移動します。
 

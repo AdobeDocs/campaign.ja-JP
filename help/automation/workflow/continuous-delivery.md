@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '398'
-ht-degree: 94%
+source-wordcount: '433'
+ht-degree: 86%
 ---
 # 連続配信{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;継続的な配信アクション、処理エラー、設定を使用して、新しい受信者を既存の配信に追加し、毎回新しい配信を作成しないようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**連続配信**」タイプアクションでは、既存の配信に新しい受信者を追加できます。 この配信タイプでは、毎回新しい配信を作成する必要がなくなります。このモードは、特に、容量不足のアラートや通知を必要に応じて送信する場合にはより効率的です。
 

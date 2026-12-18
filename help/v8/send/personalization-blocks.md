@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '773'
-ht-degree: 80%
+source-wordcount: '802'
+ht-degree: 77%
 ---
 # パーソナライゼーションブロックの使用{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;組み込みのパーソナライゼーションブロックを挿入し、カスタムのブロックを作成して、特定のレンダリングを含む動的コンテンツを配信に追加する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 パーソナライゼーションブロックは、配信に挿入できる特定のレンダリングが格納されている動的コンテンツです。 例えば、ロゴ、挨拶メッセージまたはミラーページへのリンクを追加できます。
 

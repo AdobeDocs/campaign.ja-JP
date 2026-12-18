@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1224'
-ht-degree: 74%
+source-wordcount: '1261'
+ht-degree: 72%
 ---
 # 回答の管理{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;収集した回答をアーカイブされたフィールドに保存し、生の回答をアーカイブし、スコアを割り当てて、収集した回答の生のコピーを保存し、テストまたはスクリプトでスコアを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2105'
-ht-degree: 83%
+source-wordcount: '2139'
+ht-degree: 81%
 ---
 # データパッケージの使用{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データ設定を書き出して別のAdobe Campaign環境に統合できるように、パッケージの種類の選択、パッケージの書き出し、パッケージ定義の管理、パッケージの読み込みを行う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## パッケージの基本を学ぶ {#gs-data-packages}
 
@@ -134,7 +140,7 @@ XML ドキュメントの先頭と末尾には必ず `<package>` 要素を記述
 
    >[!CAUTION]
    >
-   >**[!UICONTROL オファーカテゴリ]**、**[!UICONTROL オファー環境]**、**[!UICONTROL プログラム]**&#x200B;または&#x200B;**[!UICONTROL プラン]**&#x200B;の種類のフォルダーを書き出す場合、データが失われる可能性があるため、**xtk:folder**&#x200B;を選択しないでください。 フォルダーに対応するエンティティを選択します。オファーカテゴリの場合は&#x200B;**nms:offerCategory**、オファー環境の場合は&#x200B;**nms:offerEnv**、プログラムの場合は&#x200B;**nms:program**、プランの場合は&#x200B;**nms:plan**。
+   >**[!UICONTROL オファーカテゴリ]**、**[!UICONTROL オファー環境]**、**[!UICONTROL プログラム]**&#x200B;または&#x200B;**[!UICONTROL プラン]**&#x200B;の種類のフォルダーを書き出す場合、データが失われる可能性があるため、**xtk:folder**&#x200B;を選択しないでください。 オファーカテゴリのフォルダーに対応するエンティティはSelectです。オファーカテゴリの場合は&#x200B;**nms:offerCategory**、オファー環境の場合は&#x200B;**nms:offerEnv**、プログラムの場合は&#x200B;**nms:program**、プランの場合は&#x200B;**nms:plan**。
 
    エンティティのエクスポート処理の流れは、依存関係メカニズムによってコントロールされます。 詳しくは、[依存関係の管理](#manage-dependencies)を参照してください。
 

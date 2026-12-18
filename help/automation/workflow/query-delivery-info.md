@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2074'
-ht-degree: 75%
+source-wordcount: '2114'
+ht-degree: 73%
 ---
 # 配信情報のクエリ {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;特定の配信のクリック数をカウントする方法、配信を開いた受信者または開かなかった受信者を見つける方法、および受信者の行動によって受信者を分割して、受信者の行動に応じて最初の配信をフォローアップできるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## 特定の配信のクリック数 {#number-of-clicks-for-a-specific-delivery}
 

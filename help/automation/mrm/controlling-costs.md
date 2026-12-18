@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3121'
-ht-degree: 79%
+source-wordcount: '3158'
+ht-degree: 78%
 ---
 # コスト管理{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;予算を作成し、費用カテゴリを追加する方法を説明します。また、同じビューから割り当て、予約、確定、および支出の金額を監視できるように、コストの確定、計算、および課金の方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、マーケティングリソース管理モジュールを使用して、スケジュール済み、コミット済みおよび請求済みのマーケティングコストを管理し、カテゴリ別に分類できます。
 

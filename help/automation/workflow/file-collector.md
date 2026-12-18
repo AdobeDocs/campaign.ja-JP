@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
-ht-degree: 94%
+source-wordcount: '640'
+ht-degree: 88%
 ---
 # ファイルコレクター{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ディレクトリ内のファイルの到着を監視し、受信した各ファイルのトランジションをアクティブ化できるように、ファイル コレクタ アクティビティの設定、エラーの処理、ファイルの順次処理をループで実行する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **ファイルコレクター**&#x200B;は、ディレクトリへの 1 つまたは複数のファイルの到着を監視し、それぞれの受信ファイルのトランジションを有効化します。 各イベントに関して、変数 **[!UICONTROL filename]** に受信したファイルの完全名が含まれます。 収集したファイルは、アーカイブの目的で別のディレクトリに移され、1 回のみとしてカウントされます。
 

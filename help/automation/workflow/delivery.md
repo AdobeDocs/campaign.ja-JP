@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 83%
+source-wordcount: '1286'
+ht-degree: 81%
 ---
 # 配信{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;配信、受信者、コンテンツ、および実行するアクションを選択して、配信アクティビティを設定し、配信のプルーフを作成、準備、開始、または送信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**配信**」タイプのアクティビティで配信アクションを作成できます。 入力要素を使用して構築できます。
 
@@ -59,7 +65,7 @@ ht-degree: 83%
 
      このリストには、デフォルトで、「**配信**」フォルダー内にある終了していない配信が表示されます。 その他のキャンペーンにアクセスするには、「**[!UICONTROL リンクを選択]**」アイコンをクリックします。
 
-     明示的に選択された![配信セクションと、配信フィールドの横にあるリンクを選択アイコン &#x200B;](assets/diffusion_edit_1.png)
+     明示的に選択された![配信セクションと、配信フィールドの横にあるSelect リンクアイコン &#x200B;](assets/diffusion_edit_1.png)
 
      「**[!UICONTROL フォルダー]**」フィールドのドロップダウンリストからキャンペーンを選択するか、「**[!UICONTROL サブレベルを表示]**」をクリックしてサブフォルダー内に含まれているすべての配信を表示します。
 

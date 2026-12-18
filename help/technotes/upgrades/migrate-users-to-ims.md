@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 82%
 ---
 # Campaign オペレーターの Adobe ID 管理システム（IMS）への移行 {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;影響を受けるかどうかを確認する方法、主要な移行手順に従う方法、およびAdobe Identity Management Systemで環境が安全で標準化されるようにネイティブ演算子にメールを追加する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign v8.6 以降、Campaign v8 への認証プロセスが改善されています。 すべてのオペレーターは、[Adobe Identity Management System （IMS） &#x200B;](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}**only**&#x200B;を使用してCampaignに接続します。 ユーザー／パスワードを使用した接続（別名ネイティブ認証）は許可されなくなります。 アドビでは、Campaign v8.6 にスムーズに移行できるように、Campaign v8.5.2 でこの移行を実行することをお勧めします。
 
@@ -32,7 +38,7 @@ Campaign v8 では、すべての標準ユーザーは、Adobe ID 管理シス�
 
 組織内のオペレーターが Campaign クライアントコンソールにログイン／パスワード（別名 ネイティブ認証）を使用して接続している場合は影響を受けるので、以下で説明するようにこれらのオペレーターを Adobe IMS に移行する必要があります。
 
-[Adobe Identity Management System （IMS） &#x200B;](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は、環境を安全で標準化するためのセキュリティ上の必須要素です。他の[!DNL Adobe CX Enterprise]のソリューションやアプリのほとんどは既にIMS上にあります。
+[Adobe Identity Management System（IMS）](https://helpx.adobe.com/jp/enterprise/using/identity.html){target="_blank"}への移行は環境のセキュリティを確保し、標準化するのに不可欠なセキュリティです。他の [!DNL Adobe CX Enterprise] ソリューションおよびアプリのほとんどは既に IMS に準拠しています。
 
 >[!IMPORTANT]
 >

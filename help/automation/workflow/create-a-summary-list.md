@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
-ht-degree: 78%
+source-wordcount: '1374'
+ht-degree: 76%
 ---
 # 概要リストの作成{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** ファイルを読み込み、参照テーブルへのリンクを介してデータをエンリッチし、調整後にデータベースを更新し、サマリーリストを作成して、エンリッチメントされたデータのグローバル ビューを作成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、ファイルや以下に示すいくつかのエンリッチメントの収集後にサマリーリストを作成できるワークフローについて、作成の手順を詳しく説明します。 この例では、店舗で購入をおこなった顧客の連絡先のリストをベースにします。
 
@@ -99,7 +105,7 @@ Phone;500;London 5
 
 1. 「**[!UICONTROL データを追加]**」をクリックし、「**[!UICONTROL リンク]**」オプションを選択します。
 
-   ![A リンク オプションを選択したウィンドウを追加するデータのタイプを選択します。](assets/uc2_enrich_enrich2.png)
+   ![Selectは、A リンク オプションを選択したウィンドウを追加するデータの種類です。](assets/uc2_enrich_enrich2.png)
 
 1. 「**[!UICONTROL コレクションを定義]**」オプションを選択します。
 1. ターゲットとして「店舗」スキーマを選択します。
@@ -160,7 +166,7 @@ Phone;500;London 5
 1. **[!UICONTROL 追加するフィールドを選択]**&#x200B;ウィンドウで、「**[!UICONTROL フィルタリングディメンションにリンクされたデータ]**」オプションをクリックします。
 1. 「**[!UICONTROL 購入]**」ノードを選択し、「**[!UICONTROL 次へ]**」をクリックします。
 
-   ![選択したフィルタリングディメンションにリンクされたデータを含むウィンドウを追加するフィールドを選択し、「購入」ノードを強調表示します。](assets/uc2_enrich_enrich9.png)
+   ![Select フィールドを使用して、フィルタリングディメンションにリンクされたデータを選択し、「購入」ノードをハイライト表示したウィンドウを追加します。](assets/uc2_enrich_enrich9.png)
 
 1. 「**[!UICONTROL 集計]**」オプションを選択して、「**[!UICONTROL 収集されたデータ]**」フィールドを変更します。
 

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '338'
-ht-degree: 100%
+source-wordcount: '373'
+ht-degree: 90%
 ---
 # パーソナライゼーションフィールドの追加{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、パーソナライズされたコンテンツを1対1で配信できるように、パーソナライゼーションタグの構文の記述、パーソナライゼーションフィールドの挿入、メールの件名と本文のパーソナライズ方法について説明します。
+
+>[!ENDSHADEBOX]
 
 パーソナライゼーションフィールドを使用して、各受信者に設定したルールに基づいて、1 対 1 でパーソナライズされたコンテンツを配信します。
 

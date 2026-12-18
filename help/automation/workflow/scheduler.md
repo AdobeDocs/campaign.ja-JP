@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 76%
+source-wordcount: '516'
+ht-degree: 70%
 ---
 # スケジューラー {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、システムのパフォーマンス低下やデータベースの混雑を回避するために頻度を制限するなど、スケジューラーのベストプラクティスを適用する方法と、スケジューラーアクティビティのアクティブ化頻度と有効期間を設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **スケジューラー**&#x200B;は、スケジュールで指定された時間にトランジションを有効化する永続的なタスクです。
 

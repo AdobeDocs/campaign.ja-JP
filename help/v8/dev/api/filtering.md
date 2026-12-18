@@ -18,12 +18,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
+source-wordcount: '475'
 ht-degree: 0%
 ---
 # フィルタリング {#filtering}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** フィルターのメタデータの取得方法、フィルターのメタデータ構造の読み取り方法、カスタムフィルターを含むフィルターの使用方法を説明します。これにより、1つのリクエストで複数のフィルターを組み合わせることができます。
+
+>[!ENDSHADEBOX]
 
 ## フィルターのメタデータの取得
 

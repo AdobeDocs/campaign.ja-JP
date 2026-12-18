@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1185'
-ht-degree: 70%
+source-wordcount: '1220'
+ht-degree: 69%
 ---
 # 収集したデータの公開、トラッキングおよび使用{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、調査ダッシュボードの使用方法、ログやレポートでの回答の追跡、回答の書き出しを行って、後でそれらを処理し、ターゲティングワークフローで収集したデータを回復する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

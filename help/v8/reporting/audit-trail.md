@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '716'
-ht-degree: 84%
+source-wordcount: '748'
+ht-degree: 80%
 ---
 # 監査記録{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;監査記録にアクセスする方法、エンティティに対して行われた最後の変更を確認する方法、特定のアクティビティに対して有効または無効にしてデータベース上のスペースを節約する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 内の&#x200B;**[!UICONTROL 監査記録]**&#x200B;機能では、インスタンス内の重要なエンティティに対して行われたすべての変更（通常はインスタンスのスムーズな操作に大きな影響を与えるエンティティ）の詳細な記録を提供します。 リアルタイムログとして機能し、アクションとイベントが発生した際にその詳細なリストを取得します。
 

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2368'
-ht-degree: 83%
+source-wordcount: '2394'
+ht-degree: 82%
 ---
 # ワークフロー実行の監視 {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;進行状況の表示、ログの読み取り、エラーの処理、同時実行の防止、古いデータの削除を行って、データベースの急激な増加を回避する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この節では、ワークフローの実行を監視する方法について説明します。
 

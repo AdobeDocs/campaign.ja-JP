@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '504'
+ht-degree: 94%
 ---
 # ユースケース：フィールド置換の設定{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;配信の作成時に時間を節約するために、シードアドレスのランダムフィールド置換をデータスキーマを編集してパーソナライゼーションを設定することにより、シードアドレスのランダムフィールド置換を設定する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ランダムなフィールド置換は、配信時に、シードアドレスの未入力部分に当てはめる値（例えば、名前、市区町村など）を受信者リストから取得して使用する機能です。
 

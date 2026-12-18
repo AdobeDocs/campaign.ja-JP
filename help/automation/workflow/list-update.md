@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '609'
-ht-degree: 88%
+source-wordcount: '650'
+ht-degree: 82%
 ---
 # リスト更新{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;受信者のリストに母集団を保存する方法、計算名を使用してリストを作成し、それをパージまたは追加して、更新のたびにリストの内容を制御できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**リスト更新**」アクティビティは、受信者リストのトランジションに指定された母集団を保存します。
 

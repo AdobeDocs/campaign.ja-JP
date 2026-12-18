@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3332'
-ht-degree: 57%
+source-wordcount: '3364'
+ht-degree: 56%
 ---
 # Campaign セキュリティのベストプラクティス {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、セキュリティ チェックリストの使用方法、プライバシーとトラッキングの処理方法、アクセス管理とコーディングのガイドラインの適用方法について説明します。これにより、設定を推奨されるセキュアなデフォルトに合わせることができます。
+
+>[!ENDSHADEBOX]
 
 アドビでは、デジタルエクスペリエンスのセキュリティを非常に重要視しています。 セキュリティ対策は、社内のソフトウェア開発と運用プロセスおよびツールに深く根付いており、インシデントを適切な方法で防止、検出、対応するために、部門の枠を超えたチームが厳しくフォローしています。
 

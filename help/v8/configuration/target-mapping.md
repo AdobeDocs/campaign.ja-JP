@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 2%
+source-wordcount: '553'
+ht-degree: 1%
 ---
 # ターゲットマッピング{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** カスタムテーブルにリンクされたスキーマを作成し、ターゲットマッピング作成アシスタントを実行し、マッピングを配信のターゲットとして使用してカスタムテーブルを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ターゲットマッピングの作成は、次の2つの場合に必要です。
 

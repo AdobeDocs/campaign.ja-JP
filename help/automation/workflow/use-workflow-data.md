@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 78%
+source-wordcount: '950'
+ht-degree: 75%
 ---
 # ワークフローデータの使用{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** ワークフローの一時的な作業テーブルを表示および分析する方法、配信でtargetData フィールドを使用する方法、およびワークフローデータを使用してメッセージをパーソナライズできるようにリストとデータベースを更新する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ワークフローアクティビティを使用すると、複数のタスクを実行できます。 リストの作成によるデータベースの更新、購読の管理、ワークフローを介したメッセージの送信、配信とオーディエンスのエンリッチメントなどの使用例を以下に示します。
 

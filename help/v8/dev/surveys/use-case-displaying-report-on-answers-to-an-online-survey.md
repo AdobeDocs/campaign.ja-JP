@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 67%
+source-wordcount: '717'
+ht-degree: 63%
 ---
 # ユースケース：オンラインサーベイへの回答に関するレポートの表示{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、リスト内のアンケートの回答を収集するワークフローを作成し、リストからキューブを作成し、ピボットテーブルを含むレポートを作成して、回答の内訳を表示する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

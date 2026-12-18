@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1401'
-ht-degree: 82%
+source-wordcount: '1434'
+ht-degree: 80%
 ---
 # マーケティングリソースの管理{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** マーケティングリソースを追加、ロック、承認、公開し、キャンペーンにリンクする方法を説明します。これにより、各リソースのステータスと履歴をいつでも追跡できます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign を使用すると、キャンペーンライフサイクルに関連するマーケティングリソースを管理およびトラッキングできます。 これらのマーケティングリソースは、ホワイトペーパー、データファイル、ロゴまたはキャンペーンに関連するその他のアセットです。
 

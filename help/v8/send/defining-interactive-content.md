@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
-ht-degree: 85%
+source-wordcount: '1600'
+ht-degree: 83%
 ---
 # インタラクティブコンテンツの定義{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、豊富で実用的なコンテンツを使用してメール体験を向上できるように、メール コンテンツ用AMPを構築し、配信要件を満たし、AMP メールをターゲットにして送信する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、インタラクティブな[AMP for Email](https://amp.dev/ja/about/email/)形式を使用できます。これにより、特定の条件の下で動的なメールを送信できます。
 

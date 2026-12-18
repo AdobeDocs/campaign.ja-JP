@@ -26,12 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1087'
-ht-degree: 71%
+source-wordcount: '1125'
+ht-degree: 68%
 ---
 # ランディングページの作成{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** Adobe Campaign コンソールでランディングページ web アプリケーションを作成し、HTML テンプレートを読み込み、フォームフィールドをデータベース フィールドにリンクし、提供された情報を保存できるようにコンテンツを公開する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >

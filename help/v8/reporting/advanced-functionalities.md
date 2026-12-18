@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 100%
+source-wordcount: '679'
+ht-degree: 95%
 ---
 # 高度な機能{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;外部スクリプトを参照し、スクリプトアクティビティを追加し、URL パラメーターを追加して、データを処理し、複雑なクエリを作成し、レポートをよりアクセスしやすくする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 技術的ユーザーは、[一般的なプロパティ](properties-of-the-report.md)に加えて、次のような高度な機能を利用してレポートを設定できます。
 

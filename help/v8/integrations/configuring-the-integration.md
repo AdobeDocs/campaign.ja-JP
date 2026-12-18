@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 93%
+source-wordcount: '580'
+ht-degree: 88%
 ---
 # Campaign と AEM の統合の設定{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** AEM統合パッケージのインストール方法、外部アカウントの設定方法、AEM リソースのフィルタリング方法を説明します。これにより、Adobe Campaignで使用するように特別に設計されたExperience Manager コンテンツを取得できます。
+
+>[!ENDSHADEBOX]
 
 ## Adobe Campaign での設定手順 {#configuring-in-adobe-campaign}
 

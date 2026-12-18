@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '368'
-ht-degree: 67%
+source-wordcount: '401'
+ht-degree: 61%
 ---
 # スキーマの拡張{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;拡張スキーマを作成し、データベース構造を更新し、入力フォームを調整して、実装のニーズに合わせてCampaign データモデルをカスタマイズする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 テクニカルユーザーは、既存のスキーマへの要素の追加、スキーマ内の要素の変更、要素の削除など、実装のニーズに合わせて Campaign データモデルをカスタマイズできます。
 

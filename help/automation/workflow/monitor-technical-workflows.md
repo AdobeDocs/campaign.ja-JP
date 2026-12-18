@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '538'
-ht-degree: 92%
+source-wordcount: '571'
+ht-degree: 87%
 ---
 # テクニカルワークフローの監視 {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** インスタンス監視ダッシュボードの使用方法、技術的なワークフローの確認、ワークフロー監視の設定、監視の計画と自動化を説明します。これにより、効率を向上させ、リソースのオーバーヘッドを削減できます。
+
+>[!ENDSHADEBOX]
 
 テクニカルワークフローは監視が必要で、失敗した場合はアクションを実行する必要があります。
 

@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2366'
-ht-degree: 71%
+source-wordcount: '2406'
+ht-degree: 69%
 ---
 # ローカルキャンペーンの作成{#creating-a-local-campaign}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ローカルキャンペーンテンプレートの作成方法、キャンペーンパッケージの作成方法、キャンペーンの注文方法について説明します。これにより、中央エンティティが設定および設定したキャンペーンテンプレートを使用して、ローカル通信のニーズに対応できます。
+
+>[!ENDSHADEBOX]
 
 ローカルキャンペーンとは、**[!UICONTROL キャンペーンパッケージ]**&#x200B;のリストで参照されているテンプレートから作成されたインスタンスであり、**実行スケジュール**&#x200B;を指定できます。 ローカルキャンペーンの目的は、セントラルエンティティによって設定されたテンプレートを使用して、ローカルのコミュニケーションのニーズを満たすキャンペーンを展開することです。 ローカルキャンペーンの実装手順は、大きく以下の段階に分かれます。
 
@@ -161,7 +165,7 @@ Web インターフェイスには、次の 4 つのタイプがあります。
 
 必要に応じて、配信の最大サイズを設定します。
 
-「ターゲット除外を選択」タブから開いた、配信制限フィールドを含む![除外設定ダイアログ &#x200B;](assets/mkg_dist_local_op_creation4e.png)
+「配信制限」フィールドを含む![除外の設定ダイアログ。Select ターゲットの「除外」タブから開きます](assets/mkg_dist_local_op_creation4e.png)
 
 配信の HTML を特定します。 例えば、**[!UICONTROL 配信／現在のオーダー ID／追加のフィールド]**&#x200B;にある「**[!UICONTROL 年齢セグメント]**」フィールドを使用すると、ターゲットの年齢に応じて配信を特定できます。
 

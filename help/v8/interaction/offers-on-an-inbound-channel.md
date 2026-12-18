@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3055'
-ht-degree: 65%
+source-wordcount: '3098'
+ht-degree: 64%
 ---
 # インバウンドチャネルのオファー{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;匿名の訪問者にオファーを提示し、匿名の連絡先に対して匿名の環境に切り替える方法を説明します。これにより、匿名のブラウザーに対して一般的なオファーを表示したり、顧客がログインするとすぐにパーソナライズされたオファーを表示したりできます。
+
+>[!ENDSHADEBOX]
 
 ## 匿名訪問者に対するオファーの提案 {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -77,7 +81,7 @@ Neobank という会社のサイトで、ページを閲覧した匿名訪問者
    * 画像 URL
    * 宛先 URL
 
-   ![&#x200B; オファースペースのオファーコンテンツフィールドとして選択されたタイトルフィールドを含む式ダイアログを選択](assets/offer_inbound_anonymous_example_030.png)
+   ![&#x200B; オファースペースのオファーコンテンツフィールドとして選択されたタイトルフィールドを含むエクスプレッションダイアログをSelect](assets/offer_inbound_anonymous_example_030.png)
 
 1. 次の例のように、HTML レンダリング関数を編集します。
 

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 100%
+source-wordcount: '154'
+ht-degree: 77%
 ---
 # A/B テスト：最終配信の定義 {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** JavaScript コード アクティビティを残りの配信アクティビティに接続し、ワークフローを完了して、準備された配信を承認し、送信を開始できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 A/B テストの勝者を選択するスクリプトの作成後は、最終配信のパラメーターを定義できます。
 

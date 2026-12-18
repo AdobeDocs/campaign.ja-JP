@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1643'
-ht-degree: 78%
+source-wordcount: '1684'
+ht-degree: 76%
 ---
 # オファーの送信{#send}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、配信にオファーを挿入する方法、カテゴリまたはテーマを選択して、エンジンのオファーの選択肢を絞り込む方法、およびエンリッチメント、オファーエンジン、およびセルアクティビティによるオファーをワークフローに表示する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーをオファーエンジンで選択するには、そのオファーを承認し、**Live**&#x200B;環境で利用できるようにする必要があります。 [詳細情報](interaction-offer.md#approve-offers)
 
@@ -170,7 +177,7 @@ ht-degree: 78%
 
 1. ランキング用に「**[!UICONTROL @rank]**」列を追加し、オファーの重み付け用に「**[!UICONTROL @weight]**」列を追加します。
 
-   ![提案の下に「重み」と「ランキング」の出力列が追加された追加の列を選択ダイアログ &#x200B;](assets/ita_enrichment_rankweight_2.png)
+   ![Selectの追加列ダイアログ。提案の下に重みとランキングの出力列が追加されている](assets/ita_enrichment_rankweight_2.png)
 
 1. 追加を確認し、ワークフローを保存します。
 

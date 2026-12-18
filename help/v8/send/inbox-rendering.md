@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '802'
-ht-degree: 83%
+source-wordcount: '843'
+ht-degree: 79%
 ---
 # インボックスレンダリング{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;受信トレイのレンダリングの使用方法、Litmus トークンの理解、受信トレイのレンダリングレポートの読み方を説明します。これにより、様々なweb クライアント、web メール、デバイスでメッセージが最適な方法で表示されることを確認できます。
+
+>[!ENDSHADEBOX]
 
 ## 受信ボックスレンダリングについて {#about-inbox-rendering}
 

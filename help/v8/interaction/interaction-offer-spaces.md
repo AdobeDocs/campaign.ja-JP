@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 78%
+source-wordcount: '1102'
+ht-degree: 75%
 ---
 # オファースペースの作成{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファースペースを作成し、作成時および承認時に提案ステータスを設定し、オファーレポートに表示する情報が表示されるように、スペースごとにオファーをプレビューする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 オファーカタログのコンテンツは、オファースペースで設定します。 デフォルトでは、コンテンツに含めることができるフィールドは、**[!UICONTROL タイトル]**、**[!UICONTROL 宛先 URL]**、**[!UICONTROL 画像 URL]**、**[!UICONTROL HTML コンテンツ]**&#x200B;および&#x200B;**[!UICONTROL テキストコンテンツ]**&#x200B;です。 フィールドの順序は、オファースペースで設定します。
 
@@ -57,7 +64,7 @@ ht-degree: 78%
 
 1. **[!UICONTROL コンテンツ]**&#x200B;ノードに移動して、フィールドを「**[!UICONTROL タイトル]**」、「**[!UICONTROL 画像 URL]**」、「**[!UICONTROL HTML コンテンツ]**」、「**[!UICONTROL 宛先 URL]**」の順に選択します。
 
-   ![画像URL、テキストコンテンツ、タイトルなど、コンテンツフィールドを一覧表示する式ダイアログを選択](assets/offer_space_create_004.png)
+   ![画像URL、テキストコンテンツ、タイトル &#x200B;](assets/offer_space_create_004.png)など、コンテンツフィールドを一覧表示する式ダイアログ
 
 1. 各フィールドを必須にするには、「**[!UICONTROL 必須]**」オプションをオンにします。
 

@@ -30,14 +30,20 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 67%
+source-wordcount: '1097'
+ht-degree: 65%
 ---
 # Campaign と Adobe Experience Manager の操作 {#ac-aem}
 
-Adobe Campaign と Adobe Experience Manager を統合すると、メール配信のコンテンツとフォームを Adobe Experience Manager で直接管理できます。
+>[!BEGINSHADEBOX]
+
+**このページ：** Adobe Experience Manager as a Cloud Serviceを接続し、メール配信のコンテンツをAdobe Experience Managerで直接管理できるように、メール配信のコンテンツをインポートおよびアセットをインポートする方法について説明します。
+
+>[!ENDSHADEBOX]
+
+Adobe Campaign と Adobe Experience Manager の間の統合では、メール配信とフォームのコンテンツを Adobe Experience Manager で直接管理できます。
 
 ## Campaign Web ユーザーインターフェイスでのAdobe Experience Manager as a Cloud Serviceの使用 {#aem-cs-web-ui}
 
@@ -167,6 +173,6 @@ Adobe Campaign でメールまたはランディングページを編集中に�
 
 1. 選択ウィンドウで、**Adobe xperience Manager Assets ライブラリ**&#x200B;から画像を選択し、「**選択**」をクリックします。
 
-   ![jogging-newsletter.jpgが選択されたAEM Assets ライブラリファイルを一覧表示する共有アセットウィンドウを選択](assets/aem_assets_5.png)
+   ![jogging-newsletter.jpgが選択されたAEM Assets ライブラリファイルを一覧表示する共有アセットウィンドウ &#x200B;](assets/aem_assets_5.png) Select
 
 アセットがメール配信にアップロードされました。 これで、ターゲットオーディエンスを指定し、配信を確認して、送信を続行できるようになります。

@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
-ht-degree: 96%
+source-wordcount: '899'
+ht-degree: 93%
 ---
 # レポートのベストプラクティス{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** レポートの作成、使用、耐久性を向上させるために、レポートのニーズを分析し、データ量、クエリ、パフォーマンスを最適化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## ニーズを分析{#analyzing-needs}
 

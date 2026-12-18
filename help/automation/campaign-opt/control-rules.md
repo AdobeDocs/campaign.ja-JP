@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '486'
-ht-degree: 80%
+source-wordcount: '528'
+ht-degree: 73%
 ---
 # コントロールルール{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;標準ルールを使用して通常のチェックを実行する方法、制御ルールを作成する方法、SQLで制御式を入力する方法を説明します。これにより、配信前にメッセージの有効性と品質を保証できます。
+
+>[!ENDSHADEBOX]
 
 コントロールルールを使用すると、配信を実行する前に、メッセージの有効性と品質（文字の表示、SMS のサイズ、アドレスの形式など）を確認することができます。
 

@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '540'
-ht-degree: 79%
+source-wordcount: '582'
+ht-degree: 73%
 ---
 # 新しいスキーマの作成 {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データスキーマノードを開き、「編集」、「プレビュー」、「ドキュメント」タブでスキーマを確認し、データベース構造を更新して対応するテーブルを生成できるように、新しいテーブルのスキーマを作成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 スキーマを編集、作成および設定するには、Adobe Campaign クライアントコンソールの&#x200B;**[!UICONTROL 管理／設定／データスキーマ]**&#x200B;ノードをクリックします。
 

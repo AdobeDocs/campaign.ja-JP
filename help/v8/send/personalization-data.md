@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '654'
-ht-degree: 92%
+source-wordcount: '691'
+ht-degree: 87%
 ---
 # パーソナライゼーションのデータソース{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、Campaign データベース、外部ファイル、およびFDA ソースからパーソナライゼーションデータを使用する方法と、パーソナライゼーションを最適化して、大量のデータを処理する際に配信分析のパフォーマンスを向上させる方法について説明します。
+
+>[!ENDSHADEBOX]
 
 パーソナライゼーションのデータは、Campaign データベースのデータソース、外部ファイルのデータソース、外部データベースのデータソースなど、様々なタイプのソースから取得できます。
 

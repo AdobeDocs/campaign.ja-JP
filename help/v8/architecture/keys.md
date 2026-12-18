@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '701'
-ht-degree: 55%
+source-wordcount: '739'
+ht-degree: 52%
 ---
 # 鍵の管理と単一性 {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、単一性アラートワークフローの使用方法、監査単一性テーブルの読み取り、配信、データの更新、クエリのガードレールの適用方法を説明します。これにより、Enterprise （FFDA）デプロイメントに重複するキーを挿入するリスクを軽減できます。
+
+>[!ENDSHADEBOX]
 
 [エンタープライズ（FFDA）デプロイメント](enterprise-deployment.md)のコンテキストでは、プライマリキーは文字列であるユニバーサル固有識別子（UUID）です。 UUID を作成するには、スキーマのメイン要素に **autouuid** 属性と **autopk** 属性を含め、**true** に設定する必要があります。
 

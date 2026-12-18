@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 97%
+source-wordcount: '518'
+ht-degree: 90%
 ---
 # レポートのプロパティ{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、一般的なプロパティの編集、アクセスの制御、レポートの翻訳、HTML レンダリングとエラーページのパーソナライズを行い、ニーズに合わせてレポートを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 必要に応じて、レポートを完全にパーソナライズしたり、設定したりできます。 それには、レポートのプロパティを編集します。 レポートのプロパティには、アクティビティ順序チャートの上にある「**[!UICONTROL プロパティ]**」ボタンをクリックしてアクセスします。
 

@@ -21,12 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '196'
-ht-degree: 91%
+source-wordcount: '231'
+ht-degree: 77%
 ---
 # 配信コントロール{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;前のワークフローアクティビティで既に実行した手順を開始時に繰り返さないように、配信を開始、一時停止、または停止し、アウトバウンドトランジションを生成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**配信コントロール**」タイプアクションでは、配信を開始、一時停止、または中止できます。
 

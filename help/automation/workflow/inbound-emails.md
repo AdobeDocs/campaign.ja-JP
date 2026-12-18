@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '412'
-ht-degree: 90%
+source-wordcount: '449'
+ht-degree: 82%
 ---
 # インバウンドメール{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、POP3 サーバーのパラメーターを入力し、各メッセージの処理をスクリプト化し、スケジュールと有効期限を設定して、POP3 メールサーバーから電子メール メッセージをダウンロードして処理する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**インバウンドメール**」アクティビティでは、POP3 メールサーバーからメールメッセージをダウンロードして処理できます。
 

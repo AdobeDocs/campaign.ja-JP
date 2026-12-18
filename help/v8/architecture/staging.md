@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 70%
+source-wordcount: '383'
+ht-degree: 63%
 ---
 # Campaign API のステージングメカニズム
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** カスタムスキーマを作成し、ステージングメカニズムを有効にし、データベース構造を更新して、取り込みAPIをEnterprise （FFDA）デプロイメントのローカルデータベースにリダイレクトすることでパフォーマンスを向上させる方法を説明します。
+
+>[!ENDSHADEBOX]
 
 [エンタープライズ（FFDA）デプロイメント](enterprise-deployment.md)のコンテキストでは、パフォーマンス（待ち時間および同時実行性）に関して、単一呼び出しの実行はお勧めしません。 非常に少ないボリュームを送信しない限り、バッチ操作&#x200B;**を使用する必要があります**。 パフォーマンスを向上させるために、取り込み API はローカルデータベースにリダイレクトされます。
 

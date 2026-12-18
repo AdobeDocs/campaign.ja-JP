@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3231'
-ht-degree: 74%
+source-wordcount: '3264'
+ht-degree: 73%
 ---
 # web フォームへのフィールドの追加{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**このページで：** ユーザーが情報を入力してオプションを選択できるように、入力フィールド、ドロップダウンリスト、チェックボックス、ラジオボタン、グリッド、およびキャプチャーをweb フォームに追加する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Web フォームのフィールドは、ユーザーによる情報の入力とオプションの選択を可能にします。 Web フォームにより、入力フィールド、選択フィールド、静的コンテンツおよび高度なコンテンツ（Captcha、購読など）を提供できます。
 

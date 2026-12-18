@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1226'
-ht-degree: 79%
+source-wordcount: '1264'
+ht-degree: 77%
 ---
 # 共同キャンペーンの作成{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、フォーム、キャンペーン、ターゲットの承認、または簡単なキャンペーンとして共同作業キャンペーンを作成し、キャンペーンを地域のエンティティで利用できるようにキャンペーンパッケージを作成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 セントラルエンティティは、**分散型マーケティング**&#x200B;のキャンペーンテンプレートから協調キャンペーンを作成します。 [分散型マーケティングの基本を学ぶ](about-distributed-marketing.md)を参照してください。
 

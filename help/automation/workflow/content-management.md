@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '612'
-ht-degree: 84%
+source-wordcount: '646'
+ht-degree: 80%
 ---
 # コンテンツ管理{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** コンテンツを選択し、件名またはXML コンテンツを更新し、保存または生成して、コンテンツを作成および操作し、このコンテンツに基づいてファイルを生成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**コンテンツ管理**」アクティビティでは、コンテンツの作成と操作、およびこのコンテンツに基づくファイルの生成をおこなうことができます。 その後、このコンテンツを「配信」アクティビティ経由で配信できます。
 

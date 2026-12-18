@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # カスタムリソースの操作 {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** カスタムリソースエンドポイントを使用してRESTでCampaign カスタムリソースを公開し、カスタムエンティティを外部エンドポイントと統合できるようにする方法と、作成、更新、削除を実行する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **/customResources** エンドポイントを使用すると、RESTでCampaign カスタムリソースを公開できます。 このAPIに基づいて、カスタムエンティティと外部エンドポイントの統合を利用できます。
 

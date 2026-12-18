@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
-ht-degree: 100%
+source-wordcount: '331'
+ht-degree: 88%
 ---
 # 条件付きコンテンツの定義{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、レポート項目の表示条件を設定し、テスト アクティビティを使用してページの順序を変更して、条件に応じて表示される項目とページを制御する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポートの特定の項目やページの表示に条件を付けることができます。
 

@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
-ht-degree: 80%
+source-wordcount: '1220'
+ht-degree: 78%
 ---
 # 一般的なアーキテクチャ{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** パーソナライズされたクライアント環境、開発環境、およびデータベース コンテナーの機能と、Campaignを実行するサーバープロセスについて説明します。これにより、分散アーキテクチャが数千から数百万のメッセージに対して線形システムのスケーラビリティをどのように提供しているかを確認できます。
+
+>[!ENDSHADEBOX]
 
 一般的な Adobe Campaign ソリューションのデプロイメントは、次のコンポーネントで構成されます。
 

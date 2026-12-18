@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 78%
+source-wordcount: '377'
+ht-degree: 69%
 ---
 # SMS 配信の配達確認の送信 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;特定のプルーフターゲット、アドレス置換、シードアドレスを使用してSMS配信のプルーフを送信し、分析を実行して、コンテンツがオーディエンスに送信される前に承認されていることを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 アドビでは、配信の検証サイクルを設定することを強くお勧めします。 コンテンツをオーディエンスに送信する前に、必ず承認するようにしてください。
 

@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '214'
-ht-degree: 87%
+source-wordcount: '252'
+ht-degree: 74%
 ---
 # AND 結合{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;すべてのインバウンドトランジションがアクティブ化されたときにAND結合がアウトバウンドトランジションをどのようにトリガーするか、およびメインセットの選択方法を理解します。これにより、ワークフローを続行する前に特定のアクティビティが終了したことを確認できます。
+
+>[!ENDSHADEBOX]
 
 結合は、先行するすべてのアクティビティが完了しているなど、すべてのインバウンドトランジションが有効化されている場合にのみ、アウトバウンドトランジションをトリガーします。 これにより、ワークフローを続行する前に、特定のアクティビティを確実に完了させるようにできます。
 

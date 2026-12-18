@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '625'
-ht-degree: 77%
+source-wordcount: '667'
+ht-degree: 72%
 ---
 # 多対多の関係を使用したクエリ {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、演算子として存在しない、名前を大文字に切り替える、計算フィールドを追加して、定義された期間のトラッキングログがないプロファイルを抽出できるようにする、コレクション要素でフィルターを実行する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、過去 7 日間連絡されていない受信者を収集します。 このクエリは、すべての配信を対象とします。
 

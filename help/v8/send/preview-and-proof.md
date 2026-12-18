@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '878'
-ht-degree: 80%
+source-wordcount: '911'
+ht-degree: 77%
 ---
 # メールのプレビューとテスト {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;電子メールコンテンツのプレビュー、プルーフ受信者の定義、プルーフの送信、プルーフのプロパティの設定を行い、メッセージコンテンツまたはパーソナライゼーション設定で発生する可能性のあるエラーを検出する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 メッセージコンテンツを定義したら、テストプロファイルを使用してプレビューとテストを行うことができます。 [パーソナライズされたコンテンツ](personalize.md)を挿入した場合は、このコンテンツがメッセージにどのように表示されるかを、テストプロファイルデータを使用して確認できます。 さらに、メッセージのコンテンツやパーソナライズ機能の設定で発生し得るエラーを検出するには、配達確認をテストプロファイルに送信します。 変更を加えるたびに配達確認を送信して、最新のコンテンツを確認します。
 
@@ -59,7 +66,7 @@ ht-degree: 80%
 
 配達確認のターゲットは、配信テンプレート内で定義することも、配信に固有のターゲットとして定義することもできます。 どちらの場合も、**[!UICONTROL 宛先]**&#x200B;リンクからターゲット定義画面を参照し、「**[!UICONTROL 配達確認ターゲット]**」タブを選択します。
 
-![&#x200B; ターゲットダイアログ、プルーフタブの「ターゲット」を選択し、ターゲティングモードのドロップダウンと「追加」ボタン &#x200B;](assets/target-of-proofs.png)
+![Select ターゲットダイアログ、「プルーフ」タブの「ターゲット」、「ターゲティングモード」ドロップダウンおよび「追加」ボタン &#x200B;](assets/target-of-proofs.png)
 
 配達確認ターゲットのタイプは、**[!UICONTROL ターゲティングモード]**&#x200B;のドロップダウンリストから選択します。
 
@@ -72,7 +79,7 @@ ht-degree: 80%
 
   「**[!UICONTROL プロファイルを選択 (ターゲットに含める必要があります)]**」オプションを選択し、受信者を選択します。
 
-  「プロファイルを選択」オプションとリストから選択した受信者を含む![&#x200B; スタンドインのプルーフ受信者ダイアログ &#x200B;](assets/target-of-proofs-substitution.png){width="800"}
+  ![Selectのプロファイルオプションとリストから選択された受信者を含むスタンドインのプルーフ受信者ダイアログ &#x200B;](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * 「**[!UICONTROL シードアドレス]**」オプションを使用して、シードアドレスを配達確認ターゲットとして使用します。 これらのアドレスは、ファイルからインポートするか、手動で入力できます。

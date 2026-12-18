@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1354'
-ht-degree: 77%
+source-wordcount: '1387'
+ht-degree: 75%
 ---
 # フォームレンダリング{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、レンダリングテンプレートの選択、レイアウト、ヘッダー、フッターのカスタマイズ、コントロール設定の定義、既存のフォームからの要素のインポートを行って、再利用可能なブロックのライブラリを作成する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## フォームレンダリングテンプレートの選択 {#selecting-the-form-rendering-template}
 
@@ -162,7 +166,7 @@ ht-degree: 77%
 
 フィールドの選択ウィンドウで、次のデータから選択できます。
 
-![識別子、言語、オリジン、受信者および変数を含むコンテキストツリーを表示するフィールドダイアログを選択します。](assets/s_ncs_admin_survey_condition_select.png)
+![Selectは、識別子、言語、オリジン、受信者および変数を含むコンテキストツリーを表示するフィールドダイアログです。](assets/s_ncs_admin_survey_condition_select.png)
 
 * メインツリーには、フォームコンテキストのパラメーターが含まれます。 デフォルトパラメーターは、識別子（受信者の暗号化された識別子に一致）、言語および接触チャネルです。
 

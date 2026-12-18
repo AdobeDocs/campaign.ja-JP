@@ -5,6 +5,7 @@ description: Web ページでのオファーの追加方法を学ぶ
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1591'
-ht-degree: 88%
+source-wordcount: '1630'
+ht-degree: 86%
 ---
 # Web ページへのオファーの追加{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** HTML モードまたはXML モードでオファーエンジンを呼び出し、SOAPを使用して、対象となる要素でオファーコンテンツを返し、特定の連絡先のオファーを表示または更新できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Web ページでオファーエンジンを呼び出すには、ページに JavaScript コードの呼び出しを直接挿入します。 この呼び出しは、ターゲット要素のオファーコンテンツを返します。
 

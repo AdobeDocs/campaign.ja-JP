@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1407'
-ht-degree: 76%
+source-wordcount: '1446'
+ht-degree: 74%
 ---
 # Web フォームの静的要素{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、HTML コンテンツ、リンク、画像を挿入し、HTML コンテンツをパーソナライズし、テキスト変数を使用して、Web フォームのテキストを1回だけ定義し、統合翻訳ツールを使用して翻訳を管理できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ユーザーインタラクションのない要素をフォームのページに含めることができます。これらは、画像、HTML コンテンツ、横棒グラフまたはハイパーリンクなどの静的要素です。 これらの要素は、ツールバーの最初のボタンで「**[!UICONTROL 静的要素]**」を選択して作成します。
 
@@ -152,7 +156,7 @@ HTML エディターを使用すると、フォームページに挿入するコ
 
 これにより、次のような結果が導かれます。
 
-![&#x200B; フォームページ 2/2、名前とブランドで受信者に挨拶、モデルと車の年を選択](assets/s_ncs_admin_survey_tag_ctx_2.png)
+![Form page 2 of 2:Selectを使用して、名前とブランドで受信者に挨拶するモデルと車の年](assets/s_ncs_admin_survey_tag_ctx_2.png)
 
 ### テキスト変数の使用 {#using-text-variables}
 

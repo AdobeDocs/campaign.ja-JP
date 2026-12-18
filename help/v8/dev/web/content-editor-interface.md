@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '665'
-ht-degree: 77%
+source-wordcount: '695'
+ht-degree: 74%
 ---
 # コンテンツエディターのインターフェイス{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**このページで：** コンテンツの状態を表示、変更、確認できるように、編集ウィンドウ、グローバルオプション、ブロックオプション、コンテンツツールバーを使用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 編集ウィンドウ {#editing-window}
 

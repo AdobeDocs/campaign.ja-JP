@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 82%
+source-wordcount: '322'
+ht-degree: 73%
 ---
 # マーケティングキャンペーンの監視 {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;すべてのジョブとそのステータスを表示し、ターゲットとなる受信者のステータスや数などの主要指標にアクセスできるように、「トラッキング」タブと配信のリストを使用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## キャンペーンのトラッキング {#tracking-a-campaign}
 

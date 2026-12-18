@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 78%
+source-wordcount: '365'
+ht-degree: 69%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** 「プレビュー」タブで受信者を選択し、「ポイント/ルール/説明」セクションを読んで、メールをスコアリングし、メッセージがスパムと見なされるリスクを実行するかどうかを確認する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign は、メールスパムフィルタリングに使用されるサードパーティのサービスである、[SpamAssassin](https://spamassassin.apache.org){target="_blank"} と連携するように設定できます。 これを使用すると、メールを採点して、受信時に使用されるスパム対策ツールによってメッセージがスパムとみなされるリスクがあるかどうかを判断できます。
 

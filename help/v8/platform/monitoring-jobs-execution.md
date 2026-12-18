@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 82%
 ---
 # ジョブの実行の監視 {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ジョブのログメッセージと却下されたレコードを読み取り、そのステータスを確認して、インポート/エクスポート ジョブのリストからインポートとエクスポート ジョブの実行を直接追跡する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 インポートジョブとエクスポートジョブの実行は、インポート／エクスポートジョブのリストから直接追跡できます。
 

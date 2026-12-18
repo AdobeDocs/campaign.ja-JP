@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '274'
-ht-degree: 87%
+source-wordcount: '304'
+ht-degree: 79%
 ---
 # シミュレーションの範囲{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、「範囲」タブで必須の設定を設定し、「計算」タブでレポート軸を追加して、シミュレーション分析を強化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## スコープの定義 {#definition-of-the-scope}
 
@@ -66,4 +70,4 @@ ht-degree: 87%
 
 それには、「**[!UICONTROL 追加]**」ボタンをクリックし、適切なフィールドを選択します。 軸は、シミュレーションの計算に使用され、分析レポートに表示されます。 詳しくは、[シミュレーションのトラッキング](simulation-tracking.md)を参照してください。
 
-![&#x200B; オファーのレポート軸を追加する終了日を選択する式を選択ダイアログを含む「計算」タブ &#x200B;](assets/offer_simulation_011.png)
+![&#x200B; オファーのレポート軸を追加する終了日を選択するSelectと式ダイアログの「](assets/offer_simulation_011.png)

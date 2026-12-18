@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1425'
-ht-degree: 97%
+source-wordcount: '1454'
+ht-degree: 95%
 ---
 # ワークフローのベストプラクティス{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** Campaign ワークフローのパフォーマンスを最適化し、ワークフロー設計を改善するために、ワークフローの整理、名前、監視、アクティビティの設定、ワークフローの更新、実行計画を行う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 以下に、Campaign ワークフローのパフォーマンスを最適化し、ワークフローのデザインを改善し、正しい設定を選択するための一般的なガイドラインを示します。
 

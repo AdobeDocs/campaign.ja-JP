@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1289'
-ht-degree: 84%
+source-wordcount: '1326'
+ht-degree: 82%
 ---
 # オファー表示域の管理{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;で、オファーのプレゼンテーション ルールを作成および参照し、アプリケーションの条件、期間、提案をカウントするように設定する方法を説明します。これにより、既に作成された提案の履歴に基づいてオファーを除外できます。
+
+>[!ENDSHADEBOX]
 
 ## プレゼンテーションルールの概要 {#presentation-rules-overview}
 

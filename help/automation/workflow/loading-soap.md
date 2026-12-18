@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '296'
-ht-degree: 82%
+source-wordcount: '339'
+ht-degree: 71%
 ---
 # 読み込み（SOAP）{#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** XMLの例またはWSDLの使用方法を説明します。識別された列を確認し、初期化、反復および最終化のスクリプトを入力して、外部データベースでFDAを介してデータを直接収集できない場合にデータを収集できるようにします。
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

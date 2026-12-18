@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4454'
+source-wordcount: '4490'
 ht-degree: 83%
 ---
 # SMPP接続の検証 {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、SMPP設定を検証する前に、競合の外部アカウントを確認し、実世界およびPDU テストを実行し、接続、エンコーディング、パフォーマンスの問題をトラブルシューティングする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 SMPP接続が正常であることを確認するためのいくつかのチェックを次に示します。
 

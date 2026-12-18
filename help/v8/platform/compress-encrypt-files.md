@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1288'
-ht-degree: 78%
+source-wordcount: '1329'
+ht-degree: 75%
 ---
 
 # ファイルの圧縮と暗号化 {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：**&#x200B;書き出し前にファイルをzipまたは暗号化し、読み込み前に解凍または復号化する方法を説明します。これにより、暗号化されたファイルでSFTP サーバーにデータを書き出し、外部システムで暗号化されたデータを読み込むことができます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、圧縮または暗号化されたファイルを書き出したり、圧縮または暗号化されたファイルを読み込んだりできます。 ファイルを書き出す際に後処理を適用するか、ファイルを読み込む前に前処理を適用します。
 

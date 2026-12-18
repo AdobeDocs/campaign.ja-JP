@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 87%
+source-wordcount: '634'
+ht-degree: 82%
 ---
 # コンテンツ編集のベストプラクティス{#content-editing-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、HTML テンプレートに関するガイドライン、デジタルコンテンツエディターでサポートされている書式とコードページ、エディターを最適に動作させるステータスメッセージについて説明します。
+
+>[!ENDSHADEBOX]
 
 エディターの最適な操作のために、次のガイドラインを確認することをお勧めします。
 

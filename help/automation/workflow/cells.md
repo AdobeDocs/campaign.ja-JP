@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 71%
+source-wordcount: '210'
+ht-degree: 59%
 ---
 # セル{#cells}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、「セル」アクティビティを使用して、サブセットをデータ列として表示し、その入力フォームを追加のタブでカスタマイズして、サブセット操作を促進し、パーソナライゼーション機能を活用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL セル]**&#x200B;アクティビティでは、各種のサブセットをデータ列として表示します。 このアクティビティは、サブセットの操作を容易にし、パーソナライゼーション機能を活用できるように設計されています。
 

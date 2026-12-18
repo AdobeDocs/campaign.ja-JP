@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1190'
-ht-degree: 88%
+source-wordcount: '1225'
+ht-degree: 85%
 ---
 # 配信テンプレートの操作 {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;組み込みテンプレートの複製、配信の変換、テンプレートの作成、テンプレートを使用して、設定を再利用して実装を容易にし、標準化する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 配信テンプレートの基本を学ぶ
 

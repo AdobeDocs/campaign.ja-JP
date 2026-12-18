@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '363'
-ht-degree: 83%
+source-wordcount: '398'
+ht-degree: 76%
 ---
 # データ更新の調整{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;別の更新操作を実行する前に、更新プロセスが終了したことを確認できるように、スケジューラー、テスト アクティビティ、およびインスタンス変数を使用してワークフローを構築する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 このユースケースは、1 つのワークフローを複数実行する場合に同時更新を管理できるワークフローの作成の詳細を示します。
 

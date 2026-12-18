@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '730'
-ht-degree: 63%
+source-wordcount: '760'
+ht-degree: 61%
 ---
 # プレゼンテーションルール{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、受信者によって拒否されたオファーがその受信者に対して再度提供されないように、オファープレゼンテーションの種類ルールを作成して適用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## プレゼンテーションルールの作成 {#creating-a-presentation-rule}
 
@@ -54,7 +58,7 @@ ht-degree: 63%
 
 1. 「**[!UICONTROL 式を編集]**」リンクをクリックし、式として「**[!UICONTROL カテゴリ]**」ノードを選択します。
 
-   ![式を選択ダイアログが開いたクエリ ウィンドウで、カテゴリ フィールドを選択する](assets/offer_typology_example_004.png)
+   ![Selectを含むクエリ ウィンドウで、式ダイアログが開き、カテゴリ フィールドを選択します](assets/offer_typology_example_004.png)
 
 1. カナダ行き旅行のオファーに該当するカテゴリを選択し、「**[!UICONTROL OK]**」をクリックしてクエリウィンドウを閉じます。
 

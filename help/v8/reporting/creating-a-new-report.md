@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1021'
-ht-degree: 100%
+source-wordcount: '1056'
+ht-degree: 96%
 ---
 # レポートの新規作成{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、テンプレートからレポートを作成し、そのグラフをアクティビティでモデル化し、ページを作成して、テーブル、グラフ、入力フィールドを挿入し、ページの表示を条件にする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポートを作成するには、次の手順に従います。
 

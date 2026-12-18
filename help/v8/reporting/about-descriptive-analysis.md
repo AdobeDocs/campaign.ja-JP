@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 85%
 ---
 # 記述的分析とは {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、アシスタントを使用して定量的または定性的な記述的な分析レポートを作成し、それらを共有またはエクスポートして、データベース内のデータに関する統計情報を生成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 データベース内のデータに関する統計を生成するために、専用アシスタントを使用して記述的分析レポートを作成し、必要に応じて内容や表示方法を調整します。
 

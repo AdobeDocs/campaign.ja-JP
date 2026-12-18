@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 81%
+source-wordcount: '217'
+ht-degree: 64%
 ---
 # オファーエンジン{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、オファースペース、連絡日、保持するオファー数を使用してオファーエンジンへの呼び出しを定義する方法を説明します。これにより、配信前にエンジンによって計算されたオファーでインバウンド母集団データをエンリッチできます。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL オファーエンジン]**&#x200B;アクティビティを使用して、配信に先立つオファーエンジンの呼び出しを定義できます。
 

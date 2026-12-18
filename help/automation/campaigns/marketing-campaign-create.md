@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 76%
+source-wordcount: '1579'
+ht-degree: 74%
 ---
 # プログラムとキャンペーンを作成{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、計画とプログラムの階層の作成方法、キャンペーンの作成方法、およびキャンペーンダッシュボードの使用方法を説明します。これにより、マーケティングアクションを管理および調整できます。
+
+>[!ENDSHADEBOX]
 
 キャンペーンオーケストレーションのコンポーネントは、「**[!UICONTROL キャンペーン]**」タブにあります。ここでは、マーケティングプログラムとキャンペーン、およびそれらに関連する要素の概要を確認できます。
 

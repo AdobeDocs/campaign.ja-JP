@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '791'
-ht-degree: 83%
+source-wordcount: '831'
+ht-degree: 79%
 ---
 # ファイル転送{#file-transfer}
+
+>[!BEGINSHADEBOX]
+
+**このページでは：** ファイル転送アクティビティを使用して、Azure Blob Storage、S3、FTP、またはSFTPを使用してサーバー上でファイルを受信または送信できるように、ファイルのダウンロード、アップロード、ファイルの有無のテスト、およびファイルの一覧表示を行う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 「**ファイル転送**」アクティビティでは、ファイルの送受信、ファイルの有無の確認、サーバー上のファイルのリストアップが可能です。 Azure Blob Storage、Amazon Simple Storage Service (S3)、FTP、SFTP のいずれかのプロトコルを使用します。
 S3、Azure Blob Storage、SFTP 接続のいずれかを使用すると、Adobe のリアルタイム顧客データプラットフォームで、セグメントデータを Adobe Campaign にインポートすることもできます。 詳しくは、[このドキュメント](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=ja){target="_blank"}を参照してください。

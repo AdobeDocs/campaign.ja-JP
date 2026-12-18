@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 5%
 ---
 # SMS コネクタタイプについて {#sms-connectors}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;従来のSMS コネクタとSMS コネクタ v2の違い、v2に切り替える理由、およびパフォーマンスと信頼性の向上からメリットを得られるようにアクティブ化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignでは、お客様にSMS メッセージを送信するために使用される2つのSMS コネクタをサポートしています。
 

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '398'
-ht-degree: 78%
+source-wordcount: '438'
+ht-degree: 71%
 ---
 # BCC アドレスに対するメッセージのコピーの送信 {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;配信テンプレートでメール BCCを有効にし、送信されたメールのコピーをBCC アドレスに保持し、外部システムが処理してアーカイブできるようにするガードレールに従う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]

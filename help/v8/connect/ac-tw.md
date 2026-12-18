@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1228'
-ht-degree: 80%
+source-wordcount: '1266'
+ht-degree: 77%
 ---
 # Campaign と X（Twitter）の連携 {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** X開発者アカウントとアプリケーションを設定し、CampaignでTwitter サービスを作成し、X アカウントを同期して、メッセージを投稿し、フォロワーにダイレクトメッセージを送信する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この&#x200B;**ソーシャルネットワーク管理（ソーシャルマーケティング）**&#x200B;モジュールを使用すると、X（旧 Twitter）を介して顧客とやり取りできます。 この機能を使用すると、次のことができます。
 

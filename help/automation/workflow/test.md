@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 85%
+source-wordcount: '248'
+ht-degree: 74%
 ---
 # テスト{#test}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、テスト アクティビティで条件をJavaScript式として定義し、初期化スクリプトで結果を計算して、異なる条件で結果を再利用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**テスト**」タイプのアクティビティは、自身に関連付けられている条件を最初に満たしたトランジションを有効化します。 条件が 1 つも満たされず、「**[!UICONTROL デフォルト分岐を使用]**」オプションが有効化されている場合、デフォルトのトランジションが有効化されます。
 

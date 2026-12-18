@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '834'
-ht-degree: 71%
+source-wordcount: '873'
+ht-degree: 68%
 ---
 # ミッドソーシングインフラストラクチャでの SMS {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、SMS オペレーター、SMS外部アカウント、およびSMPP外部アカウントを作成する方法と、外部アカウントを参照する配信テンプレートを設定して、ミッドソーシングインフラストラクチャでの送信プロセスを合理化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ミッドソーシングインフラストラクチャでの SMS 配信の送信には、以下が必要です。
 

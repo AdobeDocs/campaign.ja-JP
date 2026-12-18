@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 89%
+source-wordcount: '1543'
+ht-degree: 87%
 ---
 # Campaign と Microsoft Dynamics 365 の連携{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;連絡先をAdobe Campaignに渡してキャンペーンのパフォーマンス データを元に戻すことができるように、Microsoft Dynamics 365を設定し、Campaign外部アカウントを作成し、同期するテーブルを選択し、列挙を同期する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 クロスチャネル通信で CRM データをアクティブ化します。**Microsoft Dynamics 365** から Adobe Campaign に連絡先を渡し、キャンペーンパフォーマンスデータ（送信、開封、クリックおよびバウンス）を Adobe Campaign に戻り Microsoft Dynamics 365 に共有する方法を学びます。
 

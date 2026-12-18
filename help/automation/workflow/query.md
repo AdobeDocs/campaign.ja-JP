@@ -27,14 +27,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1975'
-ht-degree: 80%
+source-wordcount: '2014'
+ht-degree: 78%
 ---
 # クエリ{#query}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ターゲットを選択するクエリを作成し、そのクエリにデータを追加し、結合とインデックスのベストプラクティスを適用して、データベースのワークロードを制限し、ユーザーエクスペリエンスを向上させる方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## クエリを作成します。 {#creating-a-query}
 

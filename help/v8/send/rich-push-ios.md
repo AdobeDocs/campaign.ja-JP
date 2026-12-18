@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 79%
+source-wordcount: '1541'
+ht-degree: 77%
 ---
 # iOS のリッチプッシュ配信の設計 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、iOS リッチ プッシュ コンテンツをDefault テンプレート、Basic テンプレート、Carousel テンプレート、Timer テンプレートで定義する方法と、プッシュ通知をさらにカスタマイズできるようにサウンド、バッジ、詳細オプションを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

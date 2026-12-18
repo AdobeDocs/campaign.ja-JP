@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
-ht-degree: 2%
+source-wordcount: '424'
+ht-degree: 1%
 ---
 # スキーマの特性{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** ビュー属性を設定し、テーブルと列のSQL名を強制し、インデックス付きフィールドを宣言して、クライアントコンソールからリストのレコードを並べ替える際のパフォーマンスを向上させる方法を説明します。
+
+>[!ENDSHADEBOX]
 
 既存のテーブルを参照するスキーマの特性は次のとおりです。
 

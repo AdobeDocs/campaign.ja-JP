@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '582'
-ht-degree: 57%
+source-wordcount: '622'
+ht-degree: 53%
 ---
 # 配信品質の監視{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、受信トレイのレンダリング、ブロードキャスト統計、スパムアサシンのテストなどの配信品質モニタリング ツールの使用方法を説明します。また、監視ガイドラインを適用して、配信品質に影響を与える可能性のあるデータ品質とレピュテーション指標を追跡できるようにします。
+
+>[!ENDSHADEBOX]
 
 以下に、Adobe Campaign に用意されている様々な監視ツールの詳細と、Adobe Campaign で提供される機能を活用してプラットフォームの配信品質を監視する方法に関するその他のガイドラインを示します。
 

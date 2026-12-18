@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # 新しいSMS コネクタ v2への移行
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;新しいSMS コネクタ v2に移行する理由について説明します。これにより、遅延の低減、スループットの向上、トラブルシューティングの簡素化を実現するSMS プロセスを利用できます。また、AdobeとManaged Cloud Servicesの間で移行をリクエストする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8では、新しい&#x200B;**専用SMS プロセスコネクタ** （v2）が導入されました。これにより、従来のMTA ベースのSMS コネクタと比較してパフォーマンスと信頼性が向上しました。
 

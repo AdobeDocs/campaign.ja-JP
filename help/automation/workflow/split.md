@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2337'
-ht-degree: 83%
+source-wordcount: '2377'
+ht-degree: 82%
 ---
 # 分割{#split}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、サブセットを作成する方法、ランダムサンプリング、データグループ化、または分散型マーケティングアドオンを使用してサブセットレコードの数を制限する方法、データ配布、および補集合を生成して残りの母集団を使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**分割**」タイプのアクティビティはターゲットを複数のサブセットに分割します。 ターゲットは、受信したすべての結果から構築されます。したがって、すべての先行アクティビティは、このアクティビティが実行される前に完了している必要があります。
 

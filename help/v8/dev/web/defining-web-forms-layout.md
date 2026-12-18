@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 72%
+source-wordcount: '742'
+ht-degree: 68%
 ---
 # web フォームレイアウトの定義{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、コンテナを作成し、列とセルにフィールドを配置し、ラベルの位置を定義して、ページのフィールドを組み合わせてレイアウトを設定できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## コンテナの作成 {#creating-containers}
 

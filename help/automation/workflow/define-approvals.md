@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 93%
+source-wordcount: '952'
+ht-degree: 90%
 ---
 # 承認の定義 {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;電子メールまたはコンソールで承認に対応する方法、オペレーターグループを割り当てる方法、有効期限を設定する方法を説明します。これにより、オペレーターがワークフローを管理する決定を下したり、その継続的な実行を確認したりできるようにします。
+
+>[!ENDSHADEBOX]
 
 承認により、オペレーターはワークフロー管理に関する意思決定をおこなったり、実行の継続を確定したりできます。
 

@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '577'
-ht-degree: 100%
+source-wordcount: '606'
+ht-degree: 95%
 ---
 # 命令の前処理 {#pre-processing-instructions}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、トラッキング対象の電子メールのURLをスクリプト化できるように、配信コンテンツで含める、値、前処理の手順を使用する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 配信コンテンツで特定の構文を使用して、命令を追加し、トラッキングされるメールの URL をスクリプト化できます。 &lt;%@ 命令は JavaScript ではありません。Adobe Campaign 固有の構文です。
 

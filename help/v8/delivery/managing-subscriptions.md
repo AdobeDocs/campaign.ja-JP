@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1256'
-ht-degree: 96%
+source-wordcount: '1287'
+ht-degree: 93%
 ---
 # 購読を管理{#managing-subscriptions}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;情報サービスの作成、購読者の追加と削除、購読者への配信、購読および購読解除メカニズムの設定を行って、プロセスと購読者の管理を自動化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## 情報サービスについて {#about-information-services}
 

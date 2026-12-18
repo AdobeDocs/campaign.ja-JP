@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '908'
-ht-degree: 75%
+source-wordcount: '944'
+ht-degree: 72%
 ---
 # アセットとドキュメントの管理 {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ドキュメントをキャンペーンに関連付け、ダイレクトメールの配信の概要を作成して、ドキュメントやプロモーションクーポンなどの要素をグループ化し、配信に添付する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポート、写真、web ページ、図など、様々なドキュメントをキャンペーンに関連付けることができます。これらの文書は任意の形式にすることができます。
 

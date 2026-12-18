@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 88%
+source-wordcount: '840'
+ht-degree: 85%
 ---
 # 配信分析 {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;配信分析を開始する方法、結果を読み取る方法、分析設定と承認モードを設定する方法を説明します。これにより、リスクを回避しながら分析を開始またはキャンセルできます。
+
+>[!ENDSHADEBOX]
 
 分析は配信の準備段階です。 ターゲットオーディエンスが定義され、メッセージコンテンツの準備とテストが完了したら、開始できます。 配信分析時に、ターゲット母集団が計算され、配信コンテンツが準備されます。 この段階が完了すると、配信は送信できる状態になります。
 

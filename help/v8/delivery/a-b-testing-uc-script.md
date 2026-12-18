@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '340'
-ht-degree: 100%
+source-wordcount: '377'
+ht-degree: 90%
 ---
 # A/B テスト：スクリプトの作成 {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、開封率が最も高い配信が復元され、そのコンテンツが最終的な配信にコピーされるように、スクリプトを作成および実装し、その選択条件を調整する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 その他の母集団用の配信コンテンツを、スクリプトで割り出します。 このスクリプトでは、最も開封率の高い配信について情報を復元し、その内容を最終の配信にコピーします。
 

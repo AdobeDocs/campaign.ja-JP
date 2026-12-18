@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1237'
-ht-degree: 76%
+source-wordcount: '1271'
+ht-degree: 74%
 ---
 # プッシュ通知の作成と送信{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、iOSとAndroidのプッシュ通知を配信テンプレートから作成し、アプリケーション変数値を入力して、通知の動作を定義し、配信をテスト、送信、監視する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 モバイルアプリ配信を使用すると、iOS デバイスや Android デバイスに通知を送信できます。
 
@@ -76,7 +82,7 @@ iOS デバイスで通知を送信するには、次の手順に従います。
 
 1. 通知のターゲットを定義するには、**[!UICONTROL 宛先]**&#x200B;リンク／**[!UICONTROL 追加]**&#x200B;をクリックします。
 
-   ![配信ターゲット母集団のサブスクライバーのアプリケーション マッピングと「追加」ボタンを使用したターゲットダイアログを選択](assets/push_ios_2.png)
+   ![配信ターゲット母集団のサブスクライバーアプリケーション マッピングと「追加」ボタンを使用したSelect ターゲットダイアログ &#x200B;](assets/push_ios_2.png)
 
 1. 「**[!UICONTROL iOS モバイルアプリケーション (iPhone、iPad) の購読者]**」を選択してモバイルアプリケーションに関連するサービス、アプリケーションの iOS バージョンの順に選択します。
 
@@ -169,7 +175,7 @@ Android デバイスで通知を送信するには、次の手順に従います
 
 1. 通知のターゲットを定義するには、**[!UICONTROL 宛先]**&#x200B;リンク／**[!UICONTROL 追加]**&#x200B;をクリックします。
 
-   ![購読者アプリケーションのマッピングとAndroid配信の「追加」ボタンを含むターゲットダイアログを選択](assets/push-android-select-target.png)
+   ![Selectのターゲットダイアログ。購読者アプリケーションのマッピングとAndroid配信の「追加」ボタン &#x200B;](assets/push-android-select-target.png)
 
 1. 「**[!UICONTROL Android モバイルアプリケーションの購読者]**」を選択してモバイルアプリケーション（この場合は Neotrips）に関連するサービスを選択し、アプリケーションの Android バージョンを選択します。
 

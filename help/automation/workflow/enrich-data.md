@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1143'
-ht-degree: 70%
+source-wordcount: '1177'
+ht-degree: 68%
 ---
 # データのエンリッチメント{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;受信者をターゲットにする方法、エンリッチメントアクティビティで最高の競合スコアを追加する方法、およびスコアで分割して、最高スコアに応じてパーソナライズされた配信を送信する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 ## データのエンリッチメントについて {#about-enriching-data}
 

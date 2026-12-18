@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '451'
-ht-degree: 91%
+source-wordcount: '493'
+ht-degree: 83%
 ---
 # 積集合{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、積集合アクティビティを設定し、残りの母集団に対する補集合を生成し、複数のクエリの結果からリストを作成して、すべてのインバウンドアクティビティの結果に共通する母集団を抽出する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**積集合**」タイプのアクティビティは、受信したターゲットの積集合からターゲットを作成します。
 

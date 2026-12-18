@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 68%
+source-wordcount: '181'
+ht-degree: 55%
 ---
 # テンプレート管理{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ランディングページタイプのWeb アプリケーションの標準テンプレートを選択し、配信をテンプレートとして保存して、今後の配信に再利用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 デジタルコンテンツエディターは、Web アプリケーションおよび配信用の&#x200B;**標準テンプレート**&#x200B;を提供します。
 

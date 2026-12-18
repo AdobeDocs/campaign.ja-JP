@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 78%
+source-wordcount: '682'
+ht-degree: 73%
 ---
 # Adobe Experience Platform でのオーディエンスの共有と同期 {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、Adobe Experience Platform オーディエンスをCampaignに送信する方法、配信とトラッキングのログをAdobe Experience Platformに送り返して分析する方法、およびプロファイル属性を同期して定期的に更新できるようにする方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Managed Cloud Service の宛先とソースコネクターを使用すると、Adobe Campaign と Adobe Experience Platform をシームレスに統合できます。 この統合により、次のことができます。
 
@@ -44,7 +50,7 @@ Adobe Experience Platform オーディエンスを Adobe Campaign に送信し�
   1. Adobe Experience Platform 宛先カタログにアクセスし、新しい **[!UICONTROL Adobe Campaign Managed Cloud Services]** 接続を作成します。
   1. 使用する Campaign インスタンスの詳細を指定し、同期タイプとして「**[!UICONTROL オーディエンスの同期]**」を選択します。
 
-     ![Select sync typeがAudience sync](assets/aep-audience-sync.png){width="800" align="center"}に設定されたExperience Platformで新しい宛先ページを設定する
+     ![Selectの同期タイプがAudience sync](assets/aep-audience-sync.png){width="800" align="center"}に設定された状態で、Experience Platformで新しい宛先ページを設定する
 
   1. Adobe Campaign に送信するセグメントを選択します。
   1. オーディエンスにエクスポートする属性を設定します。
@@ -75,7 +81,7 @@ Adobe Experience Platform プロファイル属性を Adobe Campaign と同期�
 1. Adobe Experience Platform 宛先カタログにアクセスし、新しい **[!UICONTROL Adobe Campaign Managed Cloud Services]** 接続を作成します。
 1. 使用する Campaign インスタンスの詳細を指定し、同期タイプとして「**[!UICONTROL プロファイルの同期（更新のみ）]**」を選択します。
 
-   ![Select sync typeがProfile syncに設定されたExperience Platformで新しい宛先ページを設定する（更新のみ） &#x200B;](assets/aep-profile-sync.png){width="800" align="center"}
+   ![Experience Platformで新しい宛先ページを設定し、Selectの同期タイプをプロファイル同期に設定します（更新のみ） &#x200B;](assets/aep-profile-sync.png){width="800" align="center"}
 
 1. Adobe Campaign データベースに更新するプロファイルをターゲティングするセグメントを選択します。
 1. Adobe Campaign に更新するプロファイル属性を設定します。

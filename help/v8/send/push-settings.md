@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2046'
-ht-degree: 83%
+source-wordcount: '2083'
+ht-degree: 82%
 ---
 # プッシュ通知チャネルを設定 {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;権限の設定方法、モバイルタグプロパティの設定方法、Campaignでのモバイルサービスの設定方法、Adobe Campaign拡張機能の設定方法について説明します。Adobe Campaignでプッシュ通知を送信できるようにします。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign でプッシュ通知を送信するには、このページで詳しく説明するように、まず環境とアプリを設定する必要があります。 Adobe Campaignでは、プッシュ通知を送信するためのチャネルはモバイルアプリチャネルです。
 
@@ -236,7 +242,7 @@ iOS デバイス用のアプリを作成するには、次の手順に従いま�
    >
    > アプリケーションの開発バージョン（サンドボックス）と実稼動バージョンに同じ証明書を使用することはできません。
 
-1. **[!UICONTROL アプリケーションアイコン]** フィールドからアイコンを選択して、サービスでモバイルアプリケーションをパーソナライズします。
+1. **[!UICONTROL アプリケーションアイコン]** フィールドのアイコンをSelectして、サービス内のモバイルアプリケーションをパーソナライズします。
 
 1. 「**[!UICONTROL 認証モード]**」を選択します。 次の 2 つのモードを使用できます。
 
@@ -274,7 +280,7 @@ Android デバイス用のアプリを作成するには、次の手順に従い
    >
 
 1. 「**[!UICONTROL アプリケーションアイコン]**」フィールドからアイコンを選択して、サービス内のモバイルアプリケーションをパーソナライズします。
-1. 「**[!UICONTROL API バージョン]**」ドロップダウンリストで「**HTTP v1**」を選択します。
+1. **[!UICONTROL API バージョン]** ドロップダウンリストのSelect **HTTP v1**。
 1. 「**[!UICONTROL プロジェクトの詳細を抽出するプロジェクトの json ファイルを読み込む...]**」リンクをクリックして、JSON キーファイルを読み込みます。 JSON ファイルの抽出方法について詳しくは、[Google Firebase ドキュメント](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}を参照してください。
 
    次の詳細を手動で入力することもできます。

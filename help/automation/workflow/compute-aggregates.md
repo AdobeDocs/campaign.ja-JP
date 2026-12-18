@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 84%
+source-wordcount: '331'
+ht-degree: 74%
 ---
 # 集計計算の実行 {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、抽出するデータのカウントとグループ化を定義し、条件に基づいてデータをフィルタリングし、結果をプレビューして、性別などのフィールドに従って受信者をカウントできるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この例では、横浜市に住む受信者の数を性別に基づいてカウントします。
 

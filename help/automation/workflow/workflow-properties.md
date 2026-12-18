@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 94%
+source-wordcount: '802'
+ht-degree: 89%
 ---
 # ワークフローのプロパティ{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;優先度またはアクティビティの少ない期間でキャンペーンワークフローをスケジュールする方法、ジャーナルにSQL クエリを記録する方法、エラー管理を設定する方法を説明します。ワークフローのステータスが「失敗」に変更されたときにスーパーバイザーに電子メールで通知できるようにします。
+
+>[!ENDSHADEBOX]
 
 ## 「実行」タブ {#execution-tab}
 

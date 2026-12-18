@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4732'
+source-wordcount: '4770'
 ht-degree: 82%
 ---
 # タスクの作成と管理{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** タスクの作成、参加者とレビュー担当者の割り当て、様々なタイプのタスクの使用方法について説明します。これにより、プログラムとキャンペーンの実装を、オペレーターまたは外部サービスプロバイダーに割り当てられたタスクに分割できます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、タスクを作成し、タスクのライフサイクル全体をアプリケーション内で直接管理できます。 プログラムとキャンペーンの実装をタスクに分割し、Adobe Campaign のオペレーターや外部サービスプロバイダーに割り当てることができます。 このようにタスクを処理することで、あらゆるプログラム参加者と外部参加者を含むオープンなコラボレーション環境の構築が可能になります。
 

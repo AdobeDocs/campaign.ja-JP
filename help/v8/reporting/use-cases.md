@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1434'
-ht-degree: 100%
+source-wordcount: '1469'
+ht-degree: 97%
 ---
 # 分析レポートのユースケース {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、記述的分析アシスタントを使用して、母集団を探索し、定性データと定量データを分析し、受信者のトラッキングログを分析して、他の作業テーブルに関するレポートを生成する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 母集団の分析 {#analyzing-a-population}
 
@@ -148,7 +154,7 @@ ht-degree: 100%
    「**[!UICONTROL 次へ]**」ボタンをクリックして、この段階の作業を承認します。
 
 1. **[!UICONTROL 会社]**&#x200B;変数を列として、**[!UICONTROL メールドメイン]**&#x200B;変数を行として、それぞれ選択します。
-1. 統計の方向の「**[!UICONTROL 行別]**」オプションをそのまま使用します。統計の計算はメールドメイン&#x200B;]**変数の右に表示されます。**[!UICONTROL 
+1. 統計の方向の「**[!UICONTROL 行別]**」オプションをそのまま使用します。統計の計算はメールドメイン&#x200B;**変数の右に表示されます。**
 
    ![](assets/s_ncs_user_report_wizard_03b.png)
 

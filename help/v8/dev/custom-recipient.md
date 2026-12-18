@@ -36,12 +36,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '662'
+source-wordcount: '698'
 ht-degree: 10%
 ---
 # カスタム受信者テーブルの使用{#gs-ac-custom-recipient}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** Campaign データベースとの間で更新ストリームを回避できるように、カスタム受信者テーブルを使用するタイミング、インスタンスの設定方法、および適用される推奨事項と制限事項について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign には、ビルトインのプロファイルテーブル **nmsRecipient** が付属しています。 このテーブルには、拡張が容易な定義済みのフィールドとテーブルが多数含まれています。 このテーブルについて詳しくは、[組み込みプロファイルテーブル &#x200B;](datamodel.md#ootb-profiles)を参照してください。
 

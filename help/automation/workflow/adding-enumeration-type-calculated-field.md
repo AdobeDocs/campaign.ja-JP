@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 78%
+source-wordcount: '685'
+ht-degree: 74%
 ---
 # 列挙タイプ計算フィールドの追加 {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;列挙型の計算フィールドをクエリに追加し、欠落している列挙値を警告またはエラーで処理して、クエリ結果を読みやすくする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ここでは、「**[!UICONTROL 列挙]**」タイプの計算フィールドを使用してクエリを作成します。 このフィールドでは、データのプレビューウィンドウに追加の列が生成されます。 この列では、各受信者について結果として返される数値（0、1 および 2）を指定します。 新しい列の各値に性別を割り当てます。「1」は「男性」、「2」は「女性」、値が「0」の場合は「不明」です。
 

@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 79%
+source-wordcount: '1563'
+ht-degree: 77%
 ---
 # 配信の設定と送信 {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、負荷のバランスを取り、母集団の過剰な勧誘を避けるために、配信の優先度を設定する方法、複数のウェーブを使用して送信する方法、配信を確認する方法、送信をスケジュールする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信パラメーターにアクセスしてさらに設定を行い、メッセージの送信方法を定義します。 配信の[優先度](#delivery-priority)を定義し、[ウェーブ](#sending-using-multiple-waves)設定し、配信の送信をテストできます。 この設定が完了したら、[配信の確認](#confirm-delivery)の説明に従って送信を確認できます。 その後、メッセージは直ちに送信されるか、配信[スケジュール](#schedule-delivery-sending)に基づいて送信されます。
 

@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1315'
-ht-degree: 70%
+source-wordcount: '1350'
+ht-degree: 68%
 ---
 # キューブを使用したデータの調査{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、キューブに基づいてレポートを作成し、レポートセルからターゲット母集団を作成し、ピボットテーブルを挿入して、データベースからデータを識別して選択できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 キューブを使用すると、レポートを作成したり、データベースからデータを特定して選択したりできます。 以下を行うことができます。
 

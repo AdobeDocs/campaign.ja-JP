@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 62%
+source-wordcount: '1520'
+ht-degree: 61%
 ---
 # 強制隔離 {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;強制隔離がWebブロックリストと異なる理由、電子メール、電話、デバイスが強制隔離される理由、およびインターネット アクセス プロバイダーによって強制隔離されたアドレスにアクセスして削除する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign は、オンラインチャネル（メール、SMS、プッシュ通知）の強制隔離されたアドレスのリストを管理します。 一部のインターネットアクセスプロバイダーは、無効なアドレスの割合が高すぎる場合、メールを自動的にスパムと見なします。 したがって、検疫により、これらのプロバイダーによってブロックリストに加えるに追加されるのを避けることができます。 また、強制隔離は、誤りのある電話番号を配信から除外することで、SMS の送信コスト削減にも貢献します。
 

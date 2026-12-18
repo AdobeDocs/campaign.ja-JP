@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 78%
+source-wordcount: '476'
+ht-degree: 71%
 ---
 # データ抽出（ファイル）{#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;出力ファイルの名前を付け、データを選択して集計関数を含む列を追加し、ファイルをzipまたは暗号化する後処理を追加して、外部ファイルのワークフローテーブルからデータを抽出できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL データ抽出 (ファイル)]**」アクティビティを使用して、ワークフローテーブルから外部ファイルにデータを抽出できます。
 

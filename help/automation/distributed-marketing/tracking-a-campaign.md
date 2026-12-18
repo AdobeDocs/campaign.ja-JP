@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '605'
-ht-degree: 72%
+source-wordcount: '634'
+ht-degree: 69%
 ---
 # キャンペーンのトラッキング{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** パッケージのフィルター、パッケージの編集、パッケージのキャンセル、パッケージの再初期化を行って、ローカルエンティティとステータスでキャンペーンの注文を追跡する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 セントラルエンティティのオペレーターは、キャンペーンパッケージのリストに含まれているキャンペーンのオーダーをトラッキングできます。
 

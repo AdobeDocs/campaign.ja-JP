@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 78%
+source-wordcount: '472'
+ht-degree: 73%
 ---
 # web アプリケーションの翻訳{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** DCEでHTML ブロックにフラグを付け、翻訳する文字列を収集し、翻訳および承認する方法を説明します。これにより、目的の言語を選択して翻訳をプレビューできます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign デジタルコンテンツエディター（DCE）で作成した Web アプリケーションページを翻訳できます。
 
@@ -62,7 +66,7 @@ Web アプリケーションの&#x200B;**[!UICONTROL プロパティ]**&#x200B;�
 
    * 既にフラグが設定されたブロックに含まれている文字列からフラグを削除する場合、文字列翻訳オプションを直接修正することはできません。 ただし、変更するために、文字列を含むブロックにアクセスすることはできます。
 
-     ![&#x200B; ローカライゼーションセクションで、要素が既に翻訳されるブロック内にあることを警告し、「ブロックを選択」ボタン &#x200B;](assets/dce_translation_2.png)
+     ![&#x200B; ローカライゼーションセクションで、要素が既に翻訳されるブロック内にあり、Select ブロックボタンが付いていることを警告しています](assets/dce_translation_2.png)
 
 1. 文字列のフラグ設定が終了したら、Web アプリケーションに戻って、「**[!UICONTROL 翻訳]**」タブを選択します。
 1. 「**[!UICONTROL 翻訳する文字列を収集]**」を選択します。 DCE でフラグを設定した文字列は、Web アプリケーションの文字列に追加されます。

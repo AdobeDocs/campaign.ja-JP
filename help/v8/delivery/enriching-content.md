@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '668'
-ht-degree: 100%
+source-wordcount: '702'
+ht-degree: 95%
 ---
 # コンテンツのエンリッチメント{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** アグリゲーターを使用して汎用クエリを追加し、コンテンツまたは外部テーブルをリンクし、JavaScript スクリプトでリンクを強化して、外部データでコンテンツを充実させる方法を説明します。
+
+>[!ENDSHADEBOX]
 
 集約機能を利用すると、コンテンツを外部データでエンリッチメントできます。 このデータは、汎用クエリまたはリンクされたテーブルから取得します。
 

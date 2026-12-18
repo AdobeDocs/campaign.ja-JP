@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2413'
+source-wordcount: '2443'
 ht-degree: 33%
 ---
 # 外部アカウントの設定 {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;外部システムとの接続を設定できるように、Campaign固有の外部アカウント、外部データベースのアカウント、データを転送するアカウントを設定する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignには、事前に定義された一連の外部アカウントが付属しています。 外部システムとの接続を設定するには、新しい外部アカウントを作成します。
 

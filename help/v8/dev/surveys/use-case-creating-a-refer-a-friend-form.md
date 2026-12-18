@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 74%
+source-wordcount: '867'
+ht-degree: 70%
 ---
 # ユースケース：リファラルフォームの作成{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;紹介ブロックを使用してWeb フォームを作成する方法を説明します。スクリプト内の紹介者に紹介者をリンクし、受信者がメール アドレスで友人を紹介できるように、紹介者にメッセージを配信します。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -101,7 +107,7 @@ ht-degree: 74%
 
    * ターゲットマッピングとして訪問者テーブルを選択します。
 
-     ![配信のターゲットマッピングとして訪問者（nms:visitor）が選択されたターゲットダイアログを選択](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     配信のターゲットマッピングとして選択された訪問者（nms:visitor）との![Select ターゲットダイアログ &#x200B;](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * 被紹介者の連絡先情報および紹介者に関する情報は、訪問者テーブルから取得されます。 パーソナライゼーションボタンを使用して挿入されます。
 

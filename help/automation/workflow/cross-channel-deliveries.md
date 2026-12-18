@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 76%
+source-wordcount: '387'
+ht-degree: 67%
 ---
 # クロスチャネル配信{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、受信者が一度に多すぎる配信を受け取らないように、受信者をクエリアクティビティでターゲットとし、分割アクティビティで分割し、待機アクティビティを使用して配信を選択するキャンペーンワークフローを構築する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 クロスチャネル配信は、キャンペーンワークフローアクティビティの「**[!UICONTROL 配信]**」タブから使用可能です。[&#128279;](campaign-workflows.md)
 

@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '586'
-ht-degree: 82%
+source-wordcount: '623'
+ht-degree: 77%
 ---
 # キャンペーンパッケージの公開{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、レビュアーの割り当て、他のレビュアーの追加、リマインダーによる承認タイムラインの設定、クライアントコンソールを介した承認の方法について説明します。これにより、ローカルエンティティに提供するキャンペーンを公開できます。
+
+>[!ENDSHADEBOX]
 
 セントラルエンティティのオペレーターは、ローカルエンティティに提供するキャンペーンを&#x200B;**[!UICONTROL キャンペーンパッケージのリスト]**&#x200B;にパブリッシュします。
 

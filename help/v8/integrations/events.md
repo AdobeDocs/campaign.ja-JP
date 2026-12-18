@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1210'
-ht-degree: 99%
+source-wordcount: '1247'
+ht-degree: 96%
 ---
 # カスタム実装用のイベントの設定 {#events}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、JavaScriptでイベントを処理し、パイプラインのイベントテーブルに保存し、受信者と照合する方法を説明します。これにより、マーケティングキャンペーンを有効にして顧客をターゲットにし、トリガーを使用してメールを充実させることができます。
+
+>[!ENDSHADEBOX]
 
 この設定の一部はカスタム開発であり、以下が必要です。
 

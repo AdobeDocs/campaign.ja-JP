@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '641'
-ht-degree: 79%
+source-wordcount: '683'
+ht-degree: 74%
 ---
 # リスト読み込み{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、「リストを読み取り」アクティビティを使用して、リストからデータをワークフローワークテーブルにコピーし、フィルタリングして配信ターゲットからメールアドレスを除外して、ワークフロー全体でデータを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ワークフローで処理されるデータは、（前回のセグメント化またはファイルアップロード後に）あらかじめデータが準備されたか構造化されたリストから取得されます。
 

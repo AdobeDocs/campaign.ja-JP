@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 76%
+source-wordcount: '863'
+ht-degree: 73%
 ---
 # フォルダーとビューの管理 {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、フォルダーのベストプラクティスを適用し、フォルダーを作成し、フォルダーをビューに変換して、同じタイプの他のフォルダーに物理的に保存されているデータを表示する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign フォルダーは、エクスプローラーツリー内のノードです。 タイプに基づいて、特定のタイプのデータが含まれます。
 

@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1260'
-ht-degree: 97%
+source-wordcount: '1294'
+ht-degree: 94%
 ---
 # ワークフローの開始、一時停止、停止 {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** アクション ツールバーからワークフローを開始、一時停止、停止、再起動する方法を説明します。ワークフロー実行のベストプラクティスに従って、インスタンスの安定性を向上させ、右クリックメニューを使用します。
+
+>[!ENDSHADEBOX]
 
 ワークフローは、必ず手動で開始します。 開始しても、スケジューラー（[スケジューラー](scheduler.md)を参照）経由で指定された情報またはアクティビティのスケジュール設定に基づいて、ワークフローが非アクティブのままになることもあります。
 

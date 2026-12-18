@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '531'
-ht-degree: 84%
+source-wordcount: '570'
+ht-degree: 78%
 ---
 # サブワークフロー{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、** ジャンプ アクティビティを使用してサブワークフローを作成し、プライマリワークフローから呼び出し、実行した後に何が起こるかを確認して、簡素化されたインターフェイスを使用しながら複雑なワークフローを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL サブワークフロー]**&#x200B;を使用すれば、別のワークフローの実行をトリガーし、結果を取得できます。 このアクティビティにより、簡素化されたインターフェイス経由で、複雑なワークフローを使用できます。
 

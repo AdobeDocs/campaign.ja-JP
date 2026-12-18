@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 94%
+source-wordcount: '606'
+ht-degree: 88%
 ---
 # 詳細設定パラメーター{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、「詳細」タブを使用して実行を制御し、ワークフロー操作に影響を与えずにタスクに時間がかかり過ぎた場合に警告を設定し、アクティビティにエラーがある場合に実行するアクションを定義する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 アクティビティのプロパティ画面にある「**[!UICONTROL 詳細]**」タブでは、エラーが発生した場合の動作や、アクティビティの実行期間を定義できるほか、初期化スクリプトを入力することも可能です。 このタブには、次の 2 つのバージョンがあります。
 

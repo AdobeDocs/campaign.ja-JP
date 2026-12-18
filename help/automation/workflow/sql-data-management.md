@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '468'
-ht-degree: 84%
+source-wordcount: '503'
+ht-degree: 78%
 ---
 # SQL データ管理{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;前提条件を確認する方法を説明します。SQL データ管理アクティビティを設定し、スクリプトサンプルを使用して、独自のSQL スクリプトを作成して作業テーブルを作成および設定できるようにします。
+
+>[!ENDSHADEBOX]
 
 「**SQL データ管理**」アクティビティでは、独自の SQL スクリプトを記述して、ワークテーブルを作成および設定する独自の SQL クエリを記述できます。
 

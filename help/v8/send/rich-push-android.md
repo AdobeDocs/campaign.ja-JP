@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2806'
-ht-degree: 82%
+source-wordcount: '2843'
+ht-degree: 81%
 ---
 # Android のリッチプッシュ配信の設計 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** Android リッチ プッシュ コンテンツをカルーセル、入力ボックス、タイマーなどのテンプレートで定義する方法を説明します。プッシュ通知をさらにパーソナライズできるように、通知オプションとHTTPv1のその他のオプションを設定します。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >

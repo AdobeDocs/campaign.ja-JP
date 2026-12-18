@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '137'
-ht-degree: 10%
+source-wordcount: '177'
+ht-degree: 8%
 ---
 # ワークフローの管理{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**このページ：** カスタム受信者テーブルに基づいてワークフローテンプレートを作成し、テンプレートに基づいて新しいワークフローで使用されるすべてのアクティビティが、追加の手動設定を必要とせずにカスタムテーブルを使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 デフォルトでは、新しいワークフローは、事前設定され、受信者テーブル（nms:recipient）に基づくワークフローテンプレートに基づいています。 **Nms_DefaultRcpSchema** オプションで参照されている受信者のカスタムテーブルに基づいて自動的に作成するには、「[&#x200B; インターフェイス &#x200B;](configuring-the-interface.md)」セクションの設定を参照してください）、新しいワークフローテンプレートを作成する必要があります。
 

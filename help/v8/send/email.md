@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '717'
-ht-degree: 73%
+source-wordcount: '753'
+ht-degree: 69%
 ---
 # メールのデザインと送信
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、パーソナライズされたデータ、追跡されたリンク、ミラーページを使用してメール配信を作成し、テストおよび検証して、ターゲット母集団にパーソナライズされたメールを送信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign を使用すると、メール配信を作成して、パーソナライズされたメールをターゲット母集団に送信できます。 [詳細情報](../send/send.md)
 

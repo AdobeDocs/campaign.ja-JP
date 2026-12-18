@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 85%
+source-wordcount: '228'
+ht-degree: 72%
 ---
 # 拡張の例{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;新しい属性を使用してnms:interaction スキーマを拡張し、それらを適格基準で使用し、SOAP呼び出しで参照して、オファーの適格基準を強化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 インバウンドコンタクト先（コールセンターや Web サイト）の場合、一連の実施要件ルールを使用して、コンタクト先に対して最も関連度の高いオファーが提案されます。 オファーの実施要件の基準をエンリッチメントさせるには、**nms:interaction** スキーマを拡張します。
 

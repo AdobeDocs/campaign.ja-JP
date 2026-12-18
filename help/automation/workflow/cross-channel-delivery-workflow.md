@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 75%
+source-wordcount: '921'
+ht-degree: 72%
 ---
 # クロスチャネル配信ワークフロー{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、グループにメールを送信し、別のグループにSMS メッセージを送信できるように、オーディエンスを作成する方法、オファーを含むメールを作成する方法、および行動によって受信者をセグメント化する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、クロスチャネル配信ワークフローに関する例を示します。 クロスチャネル配信の一般的な概念については、[この節](cross-channel-deliveries.md)で説明しています。
 

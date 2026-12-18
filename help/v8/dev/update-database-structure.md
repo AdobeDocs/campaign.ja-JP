@@ -5,6 +5,7 @@ feature: Configuration
 role: Developer
 level: Intermediate, Experienced
 exl-id: fc64f3ca-67f1-47b7-b154-9c9dd044192c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/1UBvvvkN-05BqOe4aOMpYFtKEMp0Yf-q9ECtbtmHzb0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 61%
+source-wordcount: '189'
+ht-degree: 51%
 ---
 # データベース構造の更新 {#updating-the-database-structure}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、** データベース更新ウィザードを起動し、SQL更新スクリプトを確認して更新を開始し、スキーマに加えた変更を適用する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 スキーマに加えた変更を適用するには、データベース更新ウィザードを起動します。 このアシスタント機能は、**[!UICONTROL ツール／詳細／データベース構造を更新]**&#x200B;から利用できます。 データベースの物理構造が論理的な記述と一致するかどうかを確認し、SQL 更新スクリプトを実行します。
 

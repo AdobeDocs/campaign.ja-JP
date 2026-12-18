@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 61%
+source-wordcount: '610'
+ht-degree: 58%
 ---
 # 配信ステータス {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**このページで：**&#x200B;配信ステータスを読み取り、配信が保留中ステータスのままである理由を確認して、送信が成功したかどうかを監視できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 配信の送信が完了すると、配信ダッシュボードにステータスが表示され、送信が成功したかどうかを監視できます。 可能なステータスについては、次の節で詳しく説明します。
 

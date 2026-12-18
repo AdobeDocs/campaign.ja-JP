@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2493'
-ht-degree: 70%
+source-wordcount: '2532'
+ht-degree: 69%
 ---
 # フィルターの操作{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;定義済みフィルター、クイックフィルター、および高度なフィルターを使用して、定義済みサブセットにすばやくアクセスし、特定のフィールドに対してカスタムフィルターを作成し、高度なフィルターを他のCampaign ユーザーと保存して共有できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 データのフィルタリングとは、特定の条件に一致するレコードのみにデータセットを絞り込むプロセスです。 その後、このサブセットを、ターゲット設定されたアクション（更新やオーディエンスの作成など）や分析に使用できます。
 

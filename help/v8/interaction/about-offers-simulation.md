@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 74%
+source-wordcount: '411'
+ht-degree: 68%
 ---
 # オファーのシミュレーションについて{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;実行設定、スコープ、レポート軸を使用してシミュレーションを作成し、ターゲットを要求する際にオファーの提案をテストおよび調整する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 **シミュレーション**&#x200B;モジュールを使用すると、提案を受信者に送信する前に、1 つのカテゴリまたは環境に属するオファーの配分をテストできます。
 

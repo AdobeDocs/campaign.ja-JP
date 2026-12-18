@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 91%
+source-wordcount: '1564'
+ht-degree: 89%
 ---
 # スキーマの構造{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、要素と属性の説明、データ型、ラベル、デフォルト値の設定、列挙型の使用方法を説明します。これにより、簡単な入力と一貫性のあるデータを実現するためのドロップダウンリストを提供できます。
+
+>[!ENDSHADEBOX]
 
 `<srcschema>` の基本的な構造は次のとおりです。
 

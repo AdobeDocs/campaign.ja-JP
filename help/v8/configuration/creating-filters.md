@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '106'
-ht-degree: 3%
+source-wordcount: '139'
+ht-degree: 2%
 ---
 # フィルターの作成{#creating-filters}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;新しい受信者テーブルの定義済みフィルターを作成して、受信者のセグメントと同じ機能を持つターゲット選択ウィンドウで使用できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaignで提供される組み込みの受信者テーブルと同様に、新しい受信者テーブルには、事前に定義されたフィルターのバッチが送信される場合があります。
 

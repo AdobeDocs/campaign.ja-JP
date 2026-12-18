@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1299'
-ht-degree: 75%
+source-wordcount: '1340'
+ht-degree: 73%
 ---
 # Campaign と Adobe Target の連携
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;受信者がメールを開いたときにコンテンツの動的バージョンを表示できるように、Adobe Targetから動的な画像を挿入し、リダイレクトオファーとオーディエンスを作成し、エクスペリエンスターゲティングアクティビティを構築する方法について説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign と Target を接続すると、Adobe Target からのオファーを Adobe Campaign のメール配信に組み込むことができます。
 
@@ -163,7 +170,7 @@ Adobe Target では、「エクスペリエンスのターゲット設定」ア�
 
 1. Adobe Campaign でダイナミックオファーを挿入する際に選択した場所名を選択します。
 
-   ![場所を選択リストでv_rawboxの場所が選択されたエクスペリエンスのターゲット設定アクティビティ &#x200B;](assets/target_15.png)
+   ![Selectの場所リストでv_rawboxの場所が選択されたエクスペリエンスのターゲット設定アクティビティ &#x200B;](assets/target_15.png)
 
 1. ドロップダウンボタンをクリックして、「**[!UICONTROL リダイレクトオファーを変更]**」を選択します。
 
@@ -171,7 +178,7 @@ Adobe Target では、「エクスペリエンスのターゲット設定」ア�
 
 1. 前の手順で作成したリダイレクトオファーを選択します。
 
-   ![&#x200B; フランスのオーディエンスオファーを選択し、保存ボタンをクリックした状態で、リダイレクトオファーダイアログを選択](assets/target_content_2.png)
+   ![Select リダイレクトのオファーダイアログ。フランスのオーディエンスオファーが選択され、「保存」ボタンが表示されている](assets/target_content_2.png)
 
 1. 2 番目のエクスペリエンスについても同じ手順を繰り返します。
 

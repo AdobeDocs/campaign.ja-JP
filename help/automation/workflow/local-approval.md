@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
-ht-degree: 80%
+source-wordcount: '918'
+ht-degree: 76%
 ---
 # ローカルの承認{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、ターゲット承認通知および配信フィードバックレポート用のローカル承認アクティビティを設定し、ワークフロー配信を承認する方法を説明します。これにより、配信を送信する前に受信者の承認プロセスを設定できます。
+
+>[!ENDSHADEBOX]
 
 ターゲティングワークフローに統合する場合、「**[!UICONTROL ローカルの承認]**」アクティビティでは、配信が送信される前に受信者の承認プロセスを設定できます。
 

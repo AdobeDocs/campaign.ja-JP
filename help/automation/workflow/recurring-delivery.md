@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 93%
+source-wordcount: '342'
+ht-degree: 81%
 ---
 # 繰り返し配信{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、配信テンプレートから定期的な配信アクティビティを設定する方法を説明します。配信テンプレートが実行されるたびに新しい配信インスタンスが作成されることを理解し、キャンペーンをキャンセルするか、ワークフローを停止して、さらにインスタンスを作成しないようにします。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL 繰り返し配信]**」アクティビティでは、キャンペーン固有の配信テンプレートの発生件数を設定できます。
 

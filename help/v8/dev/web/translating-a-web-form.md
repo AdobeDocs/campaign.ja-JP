@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1920'
-ht-degree: 85%
+source-wordcount: '1953'
+ht-degree: 84%
 ---
 # web フォームの翻訳{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**このページでは：** Adobe Campaign以外のツールを使用して、言語の選択、エディターでの文字列の収集と翻訳、および文字列の書き出しと読み込みを行う方法について説明します。
+
+>[!ENDSHADEBOX]
 
 1 つの Web アプリケーションを多言語にローカライズすることができます。
 

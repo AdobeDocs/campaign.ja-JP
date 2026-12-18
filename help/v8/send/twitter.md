@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '972'
-ht-degree: 80%
+source-wordcount: '1014'
+ht-degree: 77%
 ---
 # Adobe Campaign を使用して X（Twitter）でメッセージを投稿 {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**このページで：** X投稿を作成して公開する方法、プルーフで確認する方法、フォロワーにダイレクトメッセージを送信する方法、トラッキングデータにアクセスする方法を説明します。これにより、投稿前にプライベート X テストページで正確なレンダリングを行うことができます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign には、X（旧 Twitter）を介して顧客や見込み客とやり取りできる&#x200B;**ソーシャルマーケティング**&#x200B;モジュールが付属しています。
 
@@ -56,7 +62,7 @@ X アカウントでメッセージを投稿するには、次の手順に従い
 
    投稿の送信先アカウントを選択します。
 
-   ![Twitter アカウントのターゲットと「追加」ボタンがハイライト表示されたメインのターゲットタブのターゲットダイアログを選択](assets/tw-define-target.png)
+   ![Twitter アカウントのターゲットと「追加」ボタンがハイライト表示されたメインターゲットタブのSelect ターゲットダイアログ &#x200B;](assets/tw-define-target.png)
 
    1. 「**[!UICONTROL 宛先]**」リンクをクリックします。
    1. 「**[!UICONTROL 追加]**」ボタンをクリックします。
@@ -118,7 +124,7 @@ X アカウントでメッセージを投稿するには、次の手順に従い
 
 1. メインターゲットの選択
 
-   ![訪問者の購読マッピングとダイレクトメッセージ用にハイライト表示された「追加」ボタンを含むターゲットダイアログを選択](assets/tw-dm-define-target.png)
+   ![訪問者のサブスクリプションマッピングを含むSelect ターゲットダイアログと、ダイレクトメッセージ用にハイライト表示された「追加」ボタン &#x200B;](assets/tw-dm-define-target.png)
 
    1. **[!UICONTROL 宛先]**&#x200B;リンクと「**[!UICONTROL 追加]** 」ボタンを選択します。
 

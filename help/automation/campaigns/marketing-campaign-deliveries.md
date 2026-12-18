@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '910'
-ht-degree: 80%
+source-wordcount: '943'
+ht-degree: 78%
 ---
 # マーケティングキャンペーン配信 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、配信をキャンペーンに追加する方法、メールまたはモバイル配信を開始する方法、およびダイレクトメール配信を開始して、承認が付与されたら配信できるようにする方法を説明します。
+
+>[!ENDSHADEBOX]
 
 キャンペーンでクロスチャネル配信のオーケストレーションを行います。パーソナライズされたメール、SMS、プッシュ通知およびアプリ内メッセージを通じて、Adobe Campaign とのコミュニケーションを効率化します。 ビデオ、絵文字、GIF などのリッチメディアを使用して、直接統合できます。
 

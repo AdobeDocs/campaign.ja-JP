@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '432'
-ht-degree: 86%
+source-wordcount: '462'
+ht-degree: 81%
 ---
 # Campaign と SFDC の連携{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**このページ：** Salesforce データをAdobe Campaignにインポートおよびエクスポートできるように、Salesforce外部アカウントを作成し、同期するテーブルを選択し、列挙を同期する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Campaign v8 を **Salesforce.com** に接続するように Campaign CRM コネクタを設定する方法を説明します。
 

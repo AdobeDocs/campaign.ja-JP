@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '735'
-ht-degree: 91%
+source-wordcount: '774'
+ht-degree: 86%
 ---
 # 集計の使用{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**このページでは、**&#x200B;集計を使用して最後の既知の作成日を計算し、各受信者にリンクし、分割アクティビティでフィルタリングして、データベースに追加された最後の受信者を自動的に特定する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 この使用例では、データベースに追加された最新の受信者を自動的に特定する方法を詳しく説明します。
 

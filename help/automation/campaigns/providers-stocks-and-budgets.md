@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2262'
-ht-degree: 85%
+source-wordcount: '2300'
+ht-degree: 83%
 ---
 # プロバイダー、在庫、予算{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;配信に関連するコストを決定し、関連する在庫を管理できるように、サービスプロバイダーとそのコスト構造を作成する方法、在庫と注文管理を設定する方法、予算を計算する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、キャンペーン内で実行されるジョブに関与するサービスプロバイダーを定義できます。 サービスプロバイダーに関する情報と、関連付けられたコスト構造は、Adobe Campaign 管理者がメインビューから定義します。 サービスプロバイダーを配信から参照し、そのコスト構造を使用して、この配信に関連付けられたコストを計算したり、関連する在庫を管理したりできます。
 

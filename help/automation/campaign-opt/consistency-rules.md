@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1012'
-ht-degree: 76%
+source-wordcount: '1044'
+ht-degree: 73%
 ---
 # 一貫性ルール{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、キャパシティタイポロジルールの作成方法、最大負荷の定義方法、過剰なメッセージの除外を説明します。これにより、メッセージの配信に関係するプラットフォームの過負荷を回避できます。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign では、キャンペーンタイポロジに含まれる一連のルールによって、コミュニケーションの一貫性を実現しています。 一貫性ルールの目的は、受信者に送信される配信のボリューム、特性、関連性などをコントロールすることです。
 

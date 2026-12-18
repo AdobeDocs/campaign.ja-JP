@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 70%
+source-wordcount: '182'
+ht-degree: 56%
 ---
 # 集計の更新{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;計算アップデートの頻度を設定できるように、更新するキューブと集計を選択し、完全または部分的な更新を設定し、スケジューラーアクティビティを追加する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 レポート目的で[キューブ](../../v8/reporting/gs-cubes.md)に定義された集計は、特定のアクティビティで更新できます。 集計の設定は、「**[!UICONTROL ワークフロー]**」タブで行います。
 

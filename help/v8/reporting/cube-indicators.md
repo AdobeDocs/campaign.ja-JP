@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1041'
-ht-degree: 71%
+source-wordcount: '1078'
+ht-degree: 69%
 ---
 # キューブの作成{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**このページ：**&#x200B;では、キューブの作業テーブルの選択、ディメンションの定義、および指標の構築方法を説明します。これにより、レポートで直接データを書き出したり、キューブに基づいてピボットテーブルを挿入したりできます。
+
+>[!ENDSHADEBOX]
 
 ## キューブワークスペース {#cube-workspace}
 

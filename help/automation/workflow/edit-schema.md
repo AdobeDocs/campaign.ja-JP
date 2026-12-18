@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '152'
-ht-degree: 77%
+source-wordcount: '187'
+ht-degree: 63%
 ---
 # スキーマの編集{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、ワークフローでデータ構造を正規化できるように、「スキーマを編集」アクティビティを使用して、出力列の名前変更、コンテンツの変更、リンクの作成を行う方法を説明します。
+
+>[!ENDSHADEBOX]
 
 「**[!UICONTROL スキーマを編集]**」アクティビティを使用して、データをワークフロー内で変換、正規化および必要に応じてエンリッチメントできます。 このアクティビティは通常はデータ構造の正規化に使用されます。例えば、フィールドまたは集計の平均値を算出することで、出力列の名前を変更するか、出力列のコンテンツを変更できます。
 

@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1957'
-ht-degree: 78%
+source-wordcount: '1993'
+ht-degree: 76%
 ---
 # 仮説テンプレート{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**このページ：**&#x200B;では、仮説テンプレートを作成し、その実行設定、トランザクション、およびスコープを設定して、配信またはオファーの場合を問わず、反応を測定するためのコンテキストを定義する方法を説明します。
+
+>[!ENDSHADEBOX]
 
 ## 仮説モデルの作成 {#creating-a-hypothesis-model}
 

@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1080'
-ht-degree: 79%
+source-wordcount: '1119'
+ht-degree: 76%
 ---
 # リストでのオーディエンスの作成 {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**このページでは、**&#x200B;連絡先のリストを作成する方法、フィルターされた連絡先をリストに変換する方法、ワークフローを使用してリストを作成する方法を説明します。これにより、配信アクションでターゲットとする連絡先の静的なセットを作成できます。
+
+>[!ENDSHADEBOX]
 
 Campaign リストを使用すると、オーディエンスを作成および整理できます。
 
@@ -87,7 +94,7 @@ Adobe Campaign でのリスト管理について詳しくは、このビデオ�
 
 1. 既存のリストを選択するか、新しいリストを作成して、「**[!UICONTROL 次へ]**」をクリックします。
 
-   ![&#x200B; リストを選択し、「次へ」ボタンをクリックした受信者とリスト ウィザードのリスト手順を選択](assets/select-the-list.png)
+   リストを選択し、「次へ」ボタンをクリックした受信者とリストウィザードの![Select リストステップ &#x200B;](assets/select-the-list.png)
 
 1. 「**[!UICONTROL 開始]**」ボタンをクリックします。
 
